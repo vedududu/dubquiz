@@ -11,12 +11,14 @@ from google import genai
 from google.genai import errors, types
 
 load_dotenv(Path(__file__).parent / ".env")
-# Tried in this order. If one is overloaded, we move to the next for the rest of the run.
-MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
+# Full-strength models only. If one is busy we try the other, and keep waiting if we must.
+# We never use the lighter "flash-lite" model, because it wrote weaker clues.
+MODELS = ["gemini-3.8-flash", "gemini-3.6-flash"]
+WAIT_UP_TO = 20 * 60                  # seconds before giving up completely
 TEMPORARY = (429, 500, 503, 504)      # error codes for "busy" or "asking too fast"
+_used_up = set()                      # models that have reached today's free limit
 _client = None
 _lock = Lock()                        # so two requests at once share one connection
-_too_busy = set()
 
 
 def get_client():
@@ -27,7 +29,7 @@ def get_client():
             if not key:
                 raise SystemExit("GEMINI_API_KEY is empty in .env")
             _client = genai.Client(api_key=key, http_options=types.HttpOptions(
-                timeout=45_000, retry_options=types.HttpRetryOptions(attempts=1)))
+                timeout=90_000, retry_options=types.HttpRetryOptions(attempts=1)))
         return _client
 
 
@@ -37,26 +39,29 @@ def ask_ai(prompt, answer_shape):
     settings = types.GenerateContentConfig(
         response_mime_type="application/json", response_json_schema=answer_shape,
         thinking_config=types.ThinkingConfig(thinking_level="low"))
-    for model in MODELS:
-        is_last = model == MODELS[-1]
-        if model in _too_busy and not is_last:
-            continue
-        for wait in ((5, 15, 30, None) if is_last else (None,)):
-            problem_name = None
-            try:
-                reply = client.models.generate_content(model=model, contents=prompt, config=settings)
-                return json.loads(reply.text), model
-            except errors.APIError as problem:
-                if problem.code not in TEMPORARY:
-                    raise
-                problem_name = f"error {problem.code}"
-            except httpx2.TimeoutException:
-                problem_name = "too slow"
-            except (json.JSONDecodeError, TypeError):
-                problem_name = "unreadable answer"
-            if wait:
-                print(f"  {model}: {problem_name}, trying again in {wait} seconds")
-                time.sleep(wait)
-        print(f"  {model}: {problem_name}, giving up on it for this run")
-        _too_busy.add(model)
-    raise SystemExit("Gemini is not answering right now. Please try again in a few minutes.")
+    start, pause, attempt = time.time(), 5, 0
+    while time.time() - start < WAIT_UP_TO:
+        available = [m for m in MODELS if m not in _used_up]
+        if not available:
+            raise SystemExit("Today's free Gemini limit is used up. It resets at midnight US Pacific time.")
+        model = available[attempt % len(available)]
+        attempt += 1
+        try:
+            reply = client.models.generate_content(model=model, contents=prompt, config=settings)
+            return json.loads(reply.text), model
+        except errors.APIError as problem:
+            if problem.code not in TEMPORARY:
+                raise
+            if problem.code == 429 and "PerDay" in str(problem.details):
+                print(f"  {model}: today's free limit is used up", flush=True)
+                _used_up.add(model)
+                continue
+            reason = f"error {problem.code}"
+        except httpx2.TimeoutException:
+            reason = "too slow"
+        except (json.JSONDecodeError, TypeError):
+            reason = "unreadable answer"
+        print(f"  {model} is busy ({reason}), waiting {pause} seconds", flush=True)
+        time.sleep(pause)
+        pause = min(pause * 2, 60)
+    raise SystemExit("Gemini has been busy for 20 minutes. Nothing was saved. Please try again later.")

@@ -87,10 +87,10 @@ def search_tavily(query, day):
     key = os.getenv("TAVILY_API_KEY")
     if not key:
         raise SourceFailed("no key in .env")
-    # Tavily needs an end date one day later. We still check each story's Indian date ourselves.
+    # We still check each story's Indian date ourselves afterwards.
     data = ask("https://api.tavily.com/search", {"Authorization": f"Bearer {key}"}, {
         "query": query, "topic": "news", "max_results": RESULTS_PER_SEARCH,
-        "start_date": str(day), "end_date": str(day + timedelta(days=1)),
+        "start_date": str(day), "end_date": str(day),
         "include_raw_content": "markdown"})
     return [{"title": r.get("title"), "url": r.get("url"), "published": r.get("published_date"),
              "text": r.get("raw_content"), "found_by": "tavily"} for r in data["results"]]
