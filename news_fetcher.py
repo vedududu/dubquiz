@@ -25,6 +25,7 @@ load_dotenv(HERE / ".env")
 INDIA_TIME = timezone(timedelta(hours=5, minutes=30))
 MIN_WORDS = 120          # shorter pages are usually photo captions or score cards
 RESULTS_PER_SEARCH = 20
+WORDS_PER_STORY = 350     # how much of each article the AI writer and reviewer read
 
 # What we search for. Each line is one search (1 Tavily credit).
 SEARCHES = {
@@ -266,6 +267,11 @@ def tidy(raw, day):
             "title": title, "url": url, "published_date": str(day),
             "words": len(text.split()), "found_by": item["found_by"], "text": text})
     return stories, dropped
+
+
+def opening(story):
+    """The first part of an article. Everyone who works on clues sees the same part."""
+    return " ".join(story["text"].split()[:WORDS_PER_STORY])
 
 
 def get_news(day, refresh=False):

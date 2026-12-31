@@ -14,11 +14,10 @@ from ai import ask_ai
 from check_puzzle import check
 from clue_reviewer import review
 from grid_maker import make_grid
-from news_fetcher import get_news
+from news_fetcher import get_news, opening
 
 HERE = Path(__file__).parent
 STORIES_PER_TOPIC = {"sports": 15, "entertainment": 15, "current_affairs": 15, "other": 3}
-WORDS_PER_STORY = 350                  # how much of each article the AI reads
 # How many ideas we ask for: single words for each topic, plus full names from any topic.
 SINGLE_WORDS = {"sports": 7, "entertainment": 7, "current_affairs": 9, "other": 2}
 FULL_NAMES = 12
@@ -40,7 +39,7 @@ KINDS = ["person", "film_or_show", "team", "company", "place", "event", "not_a_p
 # Words next to a name that describe it but do not give it away.
 JOB_TITLES = set("""CHAIRMAN CHAIRPERSON GOVERNOR MINISTER PRIME CHIEF PRESIDENT DIRECTOR CAPTAIN COACH
     CAPITAL FINANCIAL GROUP TRADE REPRESENTATIVE OBSERVATORY LEADER ACTOR ACTRESS SINGER UNION STATE
-    SECRETARY TEAM CLUB BANK COMPANY FOUNDER EDITOR JUSTICE SENATOR MANAGER""".split())
+    SECRETARY ODI RBI BJP FILMMAKER PRODUCER SPINNER PACER BATTER TEAM CLUB BANK COMPANY FOUNDER EDITOR JUSTICE SENATOR MANAGER""".split())
 
 
 def answer_form(names):
@@ -63,7 +62,8 @@ in the section for their topic, and {fulls} full names (at least 4 from current_
 
 Rules for answers:
 - Single words: ONE word of 3 to 9 letters, A-Z only, never two words. For a person, use the
-  one part of the name they are best known by.
+  one part of the name they are best known by. Never use a piece of a longer title: PATI
+  is not a fair answer for the film "Pati Patni Aur Woh Do".
 - full_names: copied exactly from that story's "NAMES THAT FIT" list, with the spaces.
   Choose the best-known people, films, teams, companies and places. For each, say what kind
   of name it is. Loose phrases such as "Part Three" or "Indian ODI" are not_a_proper_name.
@@ -109,10 +109,6 @@ def choose_stories(stories):
         group.sort(key=lambda s: bool(LOOKING_BACK.search(s["title"])))
         chosen += group[:limit]
     return chosen
-
-
-def opening(story):
-    return " ".join(story["text"].split()[:WORDS_PER_STORY])
 
 
 def describe(story):
@@ -182,7 +178,7 @@ def check_words(ideas, stories):
         if len(parts) > 1:                       # "ALIABHATT" gets the hint (4,5)
             clue += f" ({','.join(str(len(p)) for p in parts)})"
         good.append({"answer": answer, "clue": clue, "topic": story["topic"], "story_id": story["id"],
-                     "word_count": len(parts),
+                     "word_count": len(parts), "display": " ".join(parts),
                      "found_in": "headline" if appears_in(parts, story["title"]) else "deep",
                      "source": {"title": story["title"], "url": story["url"],
                                 "published_date": story["published_date"]}})
