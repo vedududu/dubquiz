@@ -11,6 +11,10 @@ desktop.ini
 
 # Private planning notes
 claude-code-prompt-crossword.md
+REVIEW_NOTES.md
 
 # Saved news (full articles belong to their publishers, so they stay on this laptop)
 cache/
+
+# Practice puzzles (only the final ones are shared)
+puzzles/draft-*
