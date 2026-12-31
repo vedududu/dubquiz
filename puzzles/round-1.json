@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "###I##A##",
+    "##ANAND##",
+    "###F##A#R",
+    "T##L##N#A",
+    "I#SAINI#H",
+    "L##T####A",
+    "AAMIRKHAN",
+    "K##O####E",
+    "#KING####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "INFLATION",
+      "clue": "Persistent economic threat prompting warnings of additional policy rate increases",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Repo rate can be raised further to 6.50% to rein in inflation: RBI December bulletin",
+        "url": "https://www.news9live.com/business/biz-news/repo-rate-can-be-raised-further-to-6-50-to-rein-in-inflation-rbi-december-bulletin-3036789",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ADANI",
+      "clue": "Conglomerate pledging 120 billion dollars over five years across domestic infrastructure",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India PMI Hits 58.2 in Dec 2026 as AI & Capex Surge",
+        "url": "https://www.dailyhuntline.com/news/indias-private-sector-pmi-hits-582-in-december-2026-as-adani-reliance-anchor-record-capex-wave",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "ANAND",
+      "clue": "Director who announced the removal of objectionable scenes to avoid hurting religious sentiments (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "King to delete Durga Puja scene after controversy: ‘Don’t want to hurt religious sentiments’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-siddharth-anand-delete-durga-puja-scene-after-controversy-11021808",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "RAHANE",
+      "clue": "Former Test vice-captain who blamed rank turners for India's recent home slide (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Good wicket and not rank-turners: Ajinkya Rahane reveals why India's Test performance at home has gone down - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/good-wicket-not-rank-turners-181528724.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "TILAK",
+      "clue": "Young left-handed T20I vice-captain eager to secure a middle-order World Cup slot (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "'I have worked hard enough': Tilak Varma expresses ambition of playing 2027 ODI World Cup amid India's middle-order dilemma",
+        "url": "https://www.cricketnews.com/en/cricket/news/tilak-varma-ambition-2027-odi-world-cup-india-middle-order-dilemma/9b71e7b34673af1cb57f27fc",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "SAINI",
+      "clue": "Haryana Chief Minister who announced special trains running to Patna Sahib (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Two trains to be flagged off from Haryana to Patna Sahib on Guru Gobind Singh birth anniversary - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/two-trains-to-be-flagged-off-from-haryana-to-patna-sahib-on-guru-gobind-singh-birth-anniversary-20061020.htm",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "AAMIRKHAN",
+      "clue": "Bollywood star whose decade-old Christmas box office milestone was newly eclipsed (5,4)",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection worldwide till now: Shah Rukh Khan’s film in ₹300 cr club soon? Dangal record shatter",
+        "url": "https://www.livemint.com/entertainment/king-box-office-collection-worldwide-till-now-shah-rukh-khan-s-film-in-300-cr-club-soon-dangal-record-shatter-11798307572459.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "KING",
+      "clue": "Action film starring Shah Rukh Khan trimmed by nearly nine minutes after controversy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan’s King gets 8 cuts: Durga Puja scene deleted, Suhana’s fight sequence trimmed",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-8-cuts-durga-puja-scene-deleted-shah-rukh-khan-suhana-khan-fight-scene-trimmed-11021947",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "4D",
+          "guess": "RAHANE"
+        },
+        {
+          "word": "5D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "8A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "3A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "4D",
+          "guess": "RAHANE"
+        },
+        {
+          "word": "7A",
+          "guess": "AAMIRKHAN"
+        },
+        {
+          "word": "8A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "2D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "3A",
+          "guess": "KHANS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    }
+  ]
+}

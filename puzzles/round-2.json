@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#####W###",
+    "#TRIBAL#G",
+    "#####R##I",
+    "C#GOLMAAL",
+    "A#O#####L",
+    "N#L######",
+    "CODYGAKPO",
+    "E########",
+    "RAMAYANA#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "WARM",
+      "clue": "Unusual December condition felt in northern plains, making mornings resemble March rather than midwinter.",
+      "topic": "other",
+      "source": {
+        "title": "Why Is North India Experiencing Unusually Warm December? What The Weather Outlook Says",
+        "url": "https://news.abplive.com/news/india/why-is-north-india-experiencing-unusually-warm-december-what-the-weather-outlook-says-1881900",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "TRIBAL",
+      "clue": "Community rights triggering a heated parliamentary showdown after major demonstrations in Chhattisgarh.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP's Tribal MPs Vs Congress: Parliament Set For Major Showdown Over Tribal Rights On Monday",
+        "url": "https://www.news18.com/india/bjps-tribal-mps-vs-congress-parliament-set-for-major-showdown-over-tribal-rights-on-monday-ws-rt-10485395.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "GILL",
+      "clue": "India captain who noted the team preferred a left-handed batter in the top four. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "'Who Doesn't Want To Play?' Tilak Varma Eyes Place In India's ODI World Cup 2027 Squad",
+        "url": "https://www.news18.com/amp/cricket/who-doesnt-want-to-play-tilak-varma-eyes-place-in-indias-odi-world-cup-2027-squad-ws-l-10484748.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "CANCER",
+      "clue": "Metaphorical disease PM Modi used when claiming the nation was freed from Maoist terror.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "2026 has been full of achievements for India: PM Modi in Mann Ki Baat",
+        "url": "https://www.business-standard.com/india-news/2026-has-been-full-of-achievements-for-india-pm-modi-in-mann-ki-baat-126122700220_1.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "GOLMAAL",
+      "clue": "Rohit Shetty's comedy franchise returning in January with an orphan who possesses supernatural gifts.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bollywood Movies Releasing In January 2027: Ajay's Golmaal 5, Ranbir-Alia-Vicky's Love And War And More",
+        "url": "https://www.timesnownews.com/entertainment-news/bollywood/bollywood-movies-releasing-in-january-2027-ajay-devgn-golmaal-5-ranbir-kapoor-alia-bhatt-vicky-kaushal-love-and-war-and-more-article-156728915",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "GOLD",
+      "clue": "Asian Games prize won by the Men in Blue after beating Pakistan by 19 runs.",
+      "topic": "sports",
+      "source": {
+        "title": "When will Vaibhav Sooryavanshi play for India again? Men in Blues' next T20I match date & opponent",
+        "url": "https://www.cricketnews.com/en/cricket/news/vaibhav-sooryavanshi-india-next-t20i-2027-schedule-opponent-date-venue/d2096be88ce6dcc5ca58689a",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CODYGAKPO",
+      "clue": "Dutch forward battling illness and injury before Liverpool's Premier League trip to Birmingham. (4,5)",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool XI vs Aston Villa: Confirmed team news, predicted lineup, injury latest for Premier League - AOL",
+        "url": "https://www.aol.com/articles/liverpool-xi-vs-aston-villa-165047000.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "RAMAYANA",
+      "clue": "Epic film directed by Nitesh Tiwari eyeing the ₹2000-crore mark through an uncut Japan release.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana locks Japan release date: Ranbir Kapoor, Yash film guns for ₹2000-crore mark with second phase",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/ramayana-locks-japan-release-date-ranbir-kapoor-yash-film-guns-for-2000-crore-mark-with-second-phase-nitesh-tiwari-namit-malhotra-101798340190926-amp.html",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "WARM"
+        },
+        {
+          "word": "2A",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "3D",
+          "guess": "GILL"
+        },
+        {
+          "word": "5A",
+          "guess": "GOLMAAL"
+        },
+        {
+          "word": "5D",
+          "guess": "GOLD"
+        },
+        {
+          "word": "6A",
+          "guess": "CODYGAKPO"
+        },
+        {
+          "word": "7A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "5A",
+          "guess": "GOLMAAL"
+        },
+        {
+          "word": "7A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "4D",
+          "guess": "CANCER"
+        },
+        {
+          "word": "5A",
+          "guess": "GOLMAAL"
+        },
+        {
+          "word": "7A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

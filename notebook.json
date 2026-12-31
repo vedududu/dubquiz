@@ -1,0 +1,26 @@
+{
+  "headline_words": 5,
+  "clue_rules": [
+    "Avoid adding background biographical details or roles that do not appear directly in the headline.",
+    "Ensure clue phrasing accurately reflects headline assertions rather than inverting them or misstating the speaker's actual argument.",
+    "Include only specific facts, proper nouns, or quotes that are explicitly present in the headline."
+  ],
+  "played": {
+    "own topic, headline": {
+      "solved": 25,
+      "out_of": 25
+    },
+    "own topic, deep": {
+      "solved": 11,
+      "out_of": 12
+    },
+    "other topic, headline": {
+      "solved": 45,
+      "out_of": 56
+    },
+    "other topic, deep": {
+      "solved": 1,
+      "out_of": 27
+    }
+  }
+}

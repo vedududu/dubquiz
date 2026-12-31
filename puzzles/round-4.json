@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#########",
+    "##B#P##D#",
+    "#VIJAY#A#",
+    "##R#N##L#",
+    "K#L#TABLE",
+    "U#A##N#A#",
+    "M####A#K#",
+    "ASHWIN#E#",
+    "R####D###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "BIRLA",
+      "clue": "Parliamentary presiding officer who urged lawmakers to avoid baseless allegations (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Birla pulls up Rahul Gandhi for making unsubstantiated allegations in LS",
+        "url": "https://www.business-standard.com/politics/birla-pulls-up-rahul-gandhi-for-making-unsubstantiated-allegations-in-ls-126122900437_1.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "PANT",
+      "clue": "Wicketkeeper whose memorable Brisbane heroics were recalled ahead of the series (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Sunil Gavaskar Recalls Rishabh Pant's Gabba Heroics Ahead Of BGT 2027",
+        "url": "https://www.news18.com/cricket/sunil-gavaskar-recalls-rishabh-pants-gabba-heroics-ahead-of-bgt-2027-ws-l-10488132.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "DALLAKE",
+      "clue": "Scenic Srinagar body of water partially frozen following heavy winter snowfall (3,4)",
+      "topic": "other",
+      "source": {
+        "title": "Watch",
+        "url": "https://www.cnbctv18.com/india/environment/srinagar-records-winters-coldest-night-dal-lake-freezes-and-post-office-sinks-20062100.htm",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "VIJAY",
+      "clue": "Star who confessed fear of being excessively objectified by the public (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Vijay Deverakonda says he worries about being objectified, opens up about vulnerability : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/south-cinema/vijay-deverakonda-says-he-worries-about-being-objectified-opens-up-about-vulnerability",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "KUMAR",
+      "clue": "Leading man who called his marriage a lucky jackpot win (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Akshay Kumar says he ‘hit a jackpot’ with Twinkle Khanna as wife in romantic post for her 53rd birthday",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/akshay-kumar-says-he-hit-a-jackpot-with-twinkle-khanna-as-wife-in-romantic-post-for-her-53rd-birthday-101798528230407-amp.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "TABLE",
+      "clue": "League standings that the Manchester United manager deliberately avoided checking",
+      "topic": "sports",
+      "source": {
+        "title": "Pochettino not looking at Premier League table amid Man Utd strife - Yahoo Sports",
+        "url": "https://ca.sports.yahoo.com/news/pochettino-not-looking-premier-league-141215111.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "ANAND",
+      "clue": "Five-time world champion pleased with new tournament qualifying points (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Steel Chess India gets major boost with FIDE Circuit inclusion - CNBC TV18",
+        "url": "https://www.cnbctv18.com/business/tata-steel-chess-india-gets-major-boost-with-fide-circuit-inclusion-20062316.htm",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "ASHWIN",
+      "clue": "Spinner who warned that basic mistakes will make beating Australia five-nil very hard (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs AUS 2027 Test series: R Ashwin makes BGT prediction, points out key mistake in Indian team",
+        "url": "https://www.cricketnews.com/en/cricket/news/ind-vs-aus-2027-test-series-ashwin-bgt-prediction-weakness-india/1207e142c468ab157158d775",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "2D",
+          "guess": "PANT"
+        },
+        {
+          "word": "4A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "5D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "6A",
+          "guess": "TABLE"
+        },
+        {
+          "word": "8A",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "2D",
+          "guess": "PANT"
+        },
+        {
+          "word": "4A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "5D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "6A",
+          "guess": "TABLE"
+        },
+        {
+          "word": "7D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "8A",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "2D",
+          "guess": "PANT"
+        },
+        {
+          "word": "4A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "5D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "6A",
+          "guess": "TABLE"
+        },
+        {
+          "word": "7D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
