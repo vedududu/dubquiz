@@ -83,9 +83,11 @@ def try_once(candidates, rng):
                     break
     if len(placed) < WORDS_NEEDED:
         return None
-    # Best grid: all three main topics well covered, then more crossing letters.
+    # Best grid: all three main topics well covered, then some full names
+    # (such as ALIABHATT), then more crossing letters.
     coverage = sum(min(topics[t], 2) for t in ("sports", "entertainment", "current_affairs"))
-    return coverage * 10 + total_shared, placed, cells
+    full_names = min(sum(w.get("word_count", 1) > 1 for w in placed), 3)
+    return coverage * 10 + full_names * 5 + total_shared, placed, cells
 
 
 def number_words(placed):
@@ -96,11 +98,16 @@ def number_words(placed):
     return sorted(numbered, key=lambda w: (int(w["id"][:-1]), w["id"][-1]))
 
 
-def make_grid(candidates, seconds=2, seed=None):
-    """Return (grid rows, numbered words), or None if no grid was found in the time given."""
+def make_grid(candidates, seconds=2, patience=8, seed=None):
+    """Return (grid rows, numbered words), or None.
+
+    Looks for the best grid for `seconds`. If it has found none by then, keeps trying
+    until `patience` seconds have passed.
+    """
     rng = random.Random(seed)
-    best, stop_at = None, time.time() + seconds
-    while len(candidates) >= WORDS_NEEDED and time.time() < stop_at:
+    best, start = None, time.time()
+    while len(candidates) >= WORDS_NEEDED and (
+            time.time() - start < (seconds if best else patience)):
         result = try_once(candidates, rng)
         if result and (best is None or result[0] > best[0]):
             best = result
