@@ -80,18 +80,19 @@ def possible_moves(cells, placed, candidates, rng):
     return sorted(moves, key=lambda m: m[:2], reverse=True)
 
 
-def score(placed, cells, total_shared):
-    """Best grid: clues that are fun and well known, then some full names (such as ALIABHATT),
-    then more crossing letters."""
+def score(placed, total_shared, headline_words):
+    """Best grid: the number of headline words the notebook asks for, then clues that are fun and
+    well known, then some full names (such as ALIABHATT), then more crossing letters."""
+    from_headlines = sum(w["found_in"] == "headline" for w in placed)
     full_names = min(sum(w.get("word_count", 1) > 1 for w in placed), 3)
     enjoyment = sum(w.get("fun", 3) + w.get("well_known", 3) for w in placed)
-    return full_names * 5 + enjoyment * 2 + total_shared
+    return full_names * 5 + enjoyment * 2 + total_shared - 20 * abs(from_headlines - headline_words)
 
 
 def search(cells, placed, total_shared, candidates, rng, budget):
     """Add words one by one. When stuck, take the last word back and try another (backtrack)."""
     if len(placed) == WORDS_NEEDED:
-        return score(placed, cells, total_shared), placed, cells
+        return total_shared, placed, cells
     for _, _, word, (row, col, d), shared in possible_moves(cells, placed, candidates, rng)[:4]:
         if budget[0] <= 0:
             return None
@@ -123,8 +124,9 @@ def number_words(placed):
     return sorted(numbered, key=lambda w: (int(w["id"][:-1]), w["id"][-1]))
 
 
-def make_grid(candidates, seconds=3, patience=20, seed=None):
-    """Return (grid rows, numbered words), or None.
+def make_grid(candidates, headline_words, seconds=3, patience=20, seed=None):
+    """Return (grid rows, numbered words), or None. headline_words is how many of the 8 answers
+    should come from headlines; if that many do not fit together, it gets as close as it can.
 
     Looks for the best grid for `seconds`. If it has found none by then, keeps trying
     until `patience` seconds have passed.
@@ -134,8 +136,11 @@ def make_grid(candidates, seconds=3, patience=20, seed=None):
     while len(candidates) >= WORDS_NEEDED and (
             time.time() - start < (seconds if best else patience)):
         result = try_once(candidates, rng)
-        if result and (best is None or result[0] > best[0]):
-            best = result
+        if result:
+            total_shared, placed, cells = result
+            points = score(placed, total_shared, headline_words)
+            if best is None or points > best[0]:
+                best = points, placed, cells
     if best is None:
         return None
     _, placed, cells = best
