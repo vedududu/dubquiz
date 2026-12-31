@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "baseline-5",
+  "news_date": "2026-12-30",
+  "grid": [
+    "AXARPATEL",
+    "I########",
+    "RMADHAVAN",
+    "T#S####N#",
+    "E#H##R#A#",
+    "L#W#MANN#",
+    "##I##A#D#",
+    "##N##K###",
+    "###KHARGE"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "AXARPATEL",
+      "clue": "Indian spinner who claimed 40 wickets to break a calendar-year bowling record (4,5)",
+      "topic": "sports",
+      "source": {
+        "title": "Arshdeep Singh & Gurnoor Brar Top Indian Bowlers",
+        "url": "https://www.bhaskarenglish.in/sports/cricket/news/arshdeep-singh-gurnoor-brar-top-india-bowlers-2026-stats-140141396.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "AIRTEL",
+      "clue": "Telecom giant cited as an example of a startup growing to dominate its sector",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IPO market outlook 2027: Domestic investors to drive India's next fundraising boom, says Equirus Capital MD Ajay Garg",
+        "url": "https://www.livemint.com/market/stock-market-news/ipo-market-outlook-2027-domestic-investors-to-drive-indias-next-fundraising-boom-says-equirus-capital-md-ajay-garg-11798599123832.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "RMADHAVAN",
+      "clue": "Actor reuniting with Kangana Ranaut in the upcoming psychological thriller Circle (1,8)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kangana Ranaut, R Madhavan Reunite After 10 Years For 'Circle'; Film To Release In January 2027",
+        "url": "https://www.news18.com/movies/bollywood/kangana-ranaut-r-madhavan-reunite-after-10-years-for-circle-film-to-release-in-january-2027-ws-l-10488798.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "ASHWIN",
+      "clue": "Former spinner who insists Bumrah should not choose his own Test matches (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "‘He shouldn’t have that power’: Ashwin on who decides the Tests Jasprit Bumrah can skip",
+        "url": "https://indianexpress.com/article/sports/cricket/jasprit-bumrah-injury-ashwin-india-vs-australia-test-series-11026771",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "ANAND",
+      "clue": "Director who removed an objectionable festive scene from his action film (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection: Shah Rukh Khan film nears Rs 4 billion worldwide, trails 2026's biggest hits",
+        "url": "https://gulfnews.com/entertainment/king-box-office-collection-shah-rukh-khan-film-nears-rs-4-billion-worldwide-trails-2026s-biggest-hits-1.500800134",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "RAAKA",
+      "clue": "Upcoming Atlee film starring Allu Arjun and Deepika Padukone",
+      "topic": "entertainment",
+      "source": {
+        "title": "Janhvi Kapoor wishes to spend every New Year on a film set: “I wouldn’t have it any other way” : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/janhvi-kapoor-wishes-to-spend-every-new-year-on-a-film-set-i-wouldnt-have-it-any-other-way",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "MANN",
+      "clue": "Punjab Chief Minister who compared the SAD-BJP alliance to multiplying zero by zero (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'No Roadmap With Any Party': Bhagwant Mann Hits Out At Opposition Ahead Of Punjab Polls, Takes 'Zero' Dig At SAD-BJP Alliance",
+        "url": "https://www.news18.com/india/no-roadmap-with-any-party-bhagwant-mann-takes-on-oppn-ahead-of-punjab-polls-takes-zero-dig-at-sad-bjp-alliance-10489558.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "KHARGE",
+      "clue": "Congress president engaged in a heated debate over Sanatan Dharma in Parliament (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi targets Opposition over ‘lies’ during tribal welfare debate in Parliament",
+        "url": "https://www.hindustantimes.com/india-news/pm-modi-targets-opposition-over-lies-during-tribal-welfare-debate-in-parliament-101798606750330-amp.html",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "RMADHAVAN"
+        },
+        {
+          "word": "3D",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "6A",
+          "guess": "MANN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "RMADHAVAN"
+        },
+        {
+          "word": "3D",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "4D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "5D",
+          "guess": "RAAKA"
+        },
+        {
+          "word": "6A",
+          "guess": "MANN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "AIRTEL"
+        },
+        {
+          "word": "2A",
+          "guess": "RMADHAVAN"
+        },
+        {
+          "word": "3D",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "6A",
+          "guess": "MANN"
+        },
+        {
+          "word": "7A",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-4",
+  "news_date": "2026-12-29",
+  "grid": [
+    "ARIJIT###",
+    "N########",
+    "A###S####",
+    "N#R#H####",
+    "DRAVID##B",
+    "##N#K###I",
+    "#VIJAY##R",
+    "####R###L",
+    "###RABADA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "ARIJIT",
+      "clue": "Popular singer who took a scooter to beat heavy traffic in Vagator (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "WATCH: Arijit Singh ditches the car for a scooter ride to beat Goa traffic before his Vagator concert · Business Upturn",
+        "url": "https://businessupturn.com/entertainment/celebrity/watch-arijit-singh-ditches-the-car-for-a-scooter-ride-to-beat-goa-traffic-before-his-vagator-concert",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "ANAND",
+      "clue": "Five-time world champion pleased about his home event joining the FIDE Circuit (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Steel Chess India gets major boost with FIDE Circuit inclusion - CNBC TV18",
+        "url": "https://www.cnbctv18.com/business/tata-steel-chess-india-gets-major-boost-with-fide-circuit-inclusion-20062316.htm",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "SHIKARA",
+      "clue": "Traditional boat service severely affected as parts of Srinagar's lake froze",
+      "topic": "other",
+      "source": {
+        "title": "Watch: Srinagar records winter's coldest night, Dal Lake freezes and post office sinks - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/environment/srinagar-records-winters-coldest-night-dal-lake-freezes-and-post-office-sinks-20062100.htm",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "RANI",
+      "clue": "Actor set to reprise her role as Shivani Shivaji Roy in May (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rani Mukerji To Return As Shivani Shivaji Roy For Mardaani 4, Film To Go On Floors In May 2027",
+        "url": "https://www.news18.com/movies/bollywood/rani-mukerji-to-return-as-shivani-shivaji-roy-for-mardaani-4-film-to-go-on-floors-in-may-2027-ws-kl-10488057.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DRAVID",
+      "clue": "Batter whose iconic 2001 Eden Gardens partnership was recalled by a current opener (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Sunil Gavaskar Recalls Rishabh Pant's Gabba Heroics Ahead Of BGT 2027",
+        "url": "https://www.news18.com/cricket/sunil-gavaskar-recalls-rishabh-pants-gabba-heroics-ahead-of-bgt-2027-ws-l-10488132.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "BIRLA",
+      "clue": "Lok Sabha Speaker reprimanding members for making unsubstantiated claims (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Birla pulls up Rahul Gandhi for making unsubstantiated allegations in LS",
+        "url": "https://www.business-standard.com/politics/birla-pulls-up-rahul-gandhi-for-making-unsubstantiated-allegations-in-ls-126122900437_1.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "VIJAY",
+      "clue": "Actor expressing concern about being objectified and protecting his vulnerability (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Vijay Deverakonda says he worries about being objectified, opens up about vulnerability : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/south-cinema/vijay-deverakonda-says-he-worries-about-being-objectified-opens-up-about-vulnerability",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "RABADA",
+      "clue": "Proteas paceman who took four for 59 alongside Nortje to crush England (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Updated WTC Points Table after South Africa beat England in 2nd Test: What it means for India",
+        "url": "https://indianexpress.com/article/sports/cricket/updated-wtc-points-table-england-south-africa-india-scenario-11025912",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ARIJIT"
+        },
+        {
+          "word": "3D",
+          "guess": "RANI"
+        },
+        {
+          "word": "4A",
+          "guess": "DRAVID"
+        },
+        {
+          "word": "5D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "6A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "7A",
+          "guess": "RABADA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ARIJIT"
+        },
+        {
+          "word": "1D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "3D",
+          "guess": "RANI"
+        },
+        {
+          "word": "5D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "6A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ARIJIT"
+        },
+        {
+          "word": "1D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "3D",
+          "guess": "RANI"
+        },
+        {
+          "word": "5D",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "6A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

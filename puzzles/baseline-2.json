@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "###F#####",
+    "###C####T",
+    "DURGAPUJA",
+    "###O####T",
+    "#I#A##W#A",
+    "#Y##K#H#S",
+    "EETHA#I#O",
+    "#R##JAPAN",
+    "####U###S"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "FCGOA",
+      "clue": "ISL football club whose foreign roster consists exclusively of Spanish players. (2,3)",
+      "topic": "sports",
+      "source": {
+        "title": "ISL 2026-27: List of Foreign Players by Nationality",
+        "url": "https://khelnow.com/football/indian-football-isl-2026-27-list-of-foreign-players-by-nationality",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "TATASONS",
+      "clue": "Conglomerate holding firm whose controversial IPO listing decision is facing legal challenge. (4,4)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts seeks to challenge Tata Sons IPO listing decision in Bombay High Court: Report - Companies",
+        "url": "https://www.etnownews.com/companies/tata-trusts-seeks-to-challenge-tata-sons-ipo-listing-decision-in-bombay-high-court-report-article-156729898",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "DURGAPUJA",
+      "clue": "Festive celebration backdrop cut from Shah Rukh Khan's thriller King. (5,4)",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Nearly 20% films undergo post-certification modifications’: CBFC chief after King row",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/nearly-20-films-undergo-post-certification-modifications-cbfc-chief-after-king-row-11022738",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "IYER",
+      "clue": "Indian skipper who struck 51 off 26 in Pune to seal a 3-0 sweep. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "India wins high-scoring 3rd T20 to sweep cricket series against Sri Lanka - ABC News",
+        "url": "https://abcnews.com/Sports/wireStory/india-wins-high-scoring-3rd-t20-sweep-cricket-139197726",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "WHIP",
+      "clue": "Strict three-line instruction issued to ensure party MPs attend the parliamentary discussion.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP's Tribal MPs Vs Congress: Parliament Set For Major Showdown Over Tribal Rights On Monday",
+        "url": "https://www.news18.com/india/bjps-tribal-mps-vs-congress-parliament-set-for-major-showdown-over-tribal-rights-on-monday-ws-rt-10485395.html",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "KAJU",
+      "clue": "Nutty-sounding proactive AI agent launched to automate daily Indian chores.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bengaluru founders launch Kaju, a YC-backed AI agent that runs daily errands for Indians",
+        "url": "https://startupnewsroom.in/news/bengaluru-founders-launch-kaju-a-yc-backed-ai-agent-that-runs-daily-errands-for-indians",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "EETHA",
+      "clue": "Shraddha Kapoor vehicle that managed to register collection growth on Saturday.",
+      "topic": "entertainment",
+      "source": {
+        "title": "All India Box Office – 26 December: Saturday collections drop 12% to Rs. 80.84 crores despite Christmas weekend; King falls 22%, Avengers declines 14%, Eetha grows : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/all-india-box-office-26-december-saturday-collections-drop-12-to-rs-80-84-crores-despite-christmas-weekend-king-falls-22-avengers-declines-14-eetha-grows",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "JAPAN",
+      "clue": "East Asian country where Tiwari's mythological epic releases uncut in January.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana locks Japan release date: Ranbir Kapoor, Yash film guns for ₹2000-crore mark with second phase",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/ramayana-locks-japan-release-date-ranbir-kapoor-yash-film-guns-for-2000-crore-mark-with-second-phase-nitesh-tiwari-namit-malhotra-101798340190926-amp.html",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FCGOA"
+        },
+        {
+          "word": "2D",
+          "guess": "TATASONS"
+        },
+        {
+          "word": "4D",
+          "guess": "IYER"
+        },
+        {
+          "word": "6D",
+          "guess": "KAJU"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "TATASONS"
+        },
+        {
+          "word": "3A",
+          "guess": "DURGAPUJA"
+        },
+        {
+          "word": "6D",
+          "guess": "KAJU"
+        },
+        {
+          "word": "7A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "8A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "TATASONS"
+        },
+        {
+          "word": "6D",
+          "guess": "KAJU"
+        },
+        {
+          "word": "5D",
+          "guess": "WHIP"
+        },
+        {
+          "word": "7A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

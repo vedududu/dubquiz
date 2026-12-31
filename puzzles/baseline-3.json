@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "baseline-3",
+  "news_date": "2026-12-28",
+  "grid": [
+    "##N###R##",
+    "#KASHMIR#",
+    "##G###J##",
+    "Y#P###I##",
+    "A#U###J#S",
+    "DURGAPUJA",
+    "A###H###R",
+    "V##HASINA",
+    "####N####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "NAGPUR",
+      "clue": "Venue opening the five-Test series against Australia on 21 January 2027",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs AUS Border-Gavaskar Trophy 2027: Full Schedule, Venues And IST Start Times",
+        "url": "https://news.abplive.com/sports/cricket/ind-vs-aus-border-gavaskar-trophy-2027-full-schedule-venues-ist-start-times-1881933",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "RIJIJU",
+      "clue": "Parliamentary affairs minister who claimed the Congress kept adivasis deprived for decades (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Debate on tribal welfare today in Parliament weeks after Chhattisgarh assembly protests",
+        "url": "https://www.hindustantimes.com/india-news/debate-on-tribal-welfare-today-as-parliament-session-resumes-weeks-after-chhattisgarh-assembly-protests-bjp-101798421102955.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "KASHMIR",
+      "clue": "Himalayan region recording its heaviest December precipitation in 35 years",
+      "topic": "other",
+      "source": {
+        "title": "Kashmir Records Heaviest December Snowfall in 35 Years; Rain and Fog Alerts Across India",
+        "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-kashmir-records-heaviest-december-precipitation-in-35-years-rain-and-dense-fog-alerts-across-india",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "YADAV",
+      "clue": "T20 World Cup-winning captain who promised to call a teenager for six-hitting tips (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "'The character defines the team': Gautam Gambhir makes strong statement after India completes ODI and T20I series win vs SL",
+        "url": "https://www.cricketnews.com/en/cricket/news/gambhir-tatement-india-completes-odi-t20i-series-win-vs-sl/0fe82782a0b057bc77685538",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "SARA",
+      "clue": "Actress who shared glimpses of her first home featuring a custom pool floor design (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sara Ali Khan buys her first home; shares glimpses of Griha Pravesh with Amrita Singh : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/sara-ali-khan-buys-her-first-home-shares-glimpses-of-griha-pravesh-with-amrita-singh",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "DURGAPUJA",
+      "clue": "Hindu festival featured during a controversial fight scene in King (5,4)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bollywood Film ‘King’ Sparks Religious Backlash; Star Shah Rukh Khan Gives Response - NewsBreak",
+        "url": "https://www.newsbreak.com/mxdwn-com-335519640/5095459999397-bollywood-film-king-sparks-religious-backlash-star-shah-rukh-khan-gives-response",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "AHAN",
+      "clue": "Actor starring in a love story featuring the quote about breaking a bow (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sanki makers drop new poster featuring Ahan Shetty in rugged avatar amid smoke and destruction on his birthday : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/sanki-makers-drop-new-poster-featuring-ahan-shetty-in-rugged-avatar-amid-smoke-and-destruction-on-his-birthday",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "HASINA",
+      "clue": "Former premier turned back at the Petrapole-Benapole immigration lounge (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina acted on her own, says India after border turn-back; cites ‘legitimate precautions’",
+        "url": "https://www.hindustantimes.com/india-news/sheikh-hasina-acted-on-her-own-says-india-after-border-turn-back-cites-legitimate-precautions-101798449991340-amp.html",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NAGPUR"
+        },
+        {
+          "word": "3A",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "4D",
+          "guess": "YADAV"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "5D",
+          "guess": "SARA"
+        },
+        {
+          "word": "6A",
+          "guess": "DURGAPUJA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RIJIJU"
+        },
+        {
+          "word": "3A",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "5D",
+          "guess": "SARA"
+        },
+        {
+          "word": "8A",
+          "guess": "HASINA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}
