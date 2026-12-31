@@ -18,8 +18,8 @@ Round 1 is the same puzzle for both, because nothing has been learned yet.
 
 | | Learns | Never learns |
 |---|---|---|
-| Scores on target | 5 of 12 | 6 of 12 |
 | Average distance from the target | 0.8 words | 0.8 words |
+| Scores on target | 5 of 12 | 6 of 12 |
 | Average words solved | 6.2 | 4.3 |
 | Misses: the fan never read the answer | 14 | 33 |
 | Misses: the clue did not lead there | 8 | 11 |

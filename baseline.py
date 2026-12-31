@@ -7,6 +7,9 @@ Everything is the same for both creators: the code, the news, the fans and the A
 difference is the notebook. This creator starts every round with the empty one. Before learning starts
 the two are the same creator, so round 1 is shared and the comparison covers the rounds after it.
 
+Then:    python baseline.py --unseen
+Result:  unseen_test.md: the finished creator against the one that never learns, on 4 days neither has seen.
+
 If it stops halfway, run it again and it continues from the last finished step.
 """
 import sys
@@ -23,6 +26,7 @@ from notebook import START
 from report_card import CLUE_FAILED, NEVER_READ, TARGET, report_card
 
 HERE = Path(__file__).parent
+UNSEEN_DAYS = ["2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
 
 
 def learning_run():
@@ -38,17 +42,18 @@ def learning_run():
     return run, rounds
 
 
-def play_without_learning(number, day, fingerprint):
-    """One puzzle by the creator with the empty notebook, played by the same three fans."""
-    name = f"baseline-{number}"
+def make_and_play(name, day, notebook, fingerprint):
+    """One puzzle by a creator with this notebook, played by the same three fans. Each finished step is saved."""
     file = HERE / "cache" / "baseline" / f"{name}-{fingerprint}.json"
-    done = read(file) or {"round": number, "day": day}
+    done = read(file) or {"name": name, "day": day, "notebook": notebook}
+    if done.get("notebook", notebook) != notebook:
+        raise SystemExit(f"{name} was made with another notebook. Move {file} away to make it again.")
     if "puzzle" not in done:
-        print(f"\nROUND {number}, never learns: making a puzzle from the news of {day}", flush=True)
-        done["puzzle"], done["notes"] = creator.make_puzzle(date.fromisoformat(day), name, START)
+        print(f"\n{name}: making a puzzle from the news of {day}", flush=True)
+        done["puzzle"], done["notes"] = creator.make_puzzle(date.fromisoformat(day), name, notebook)
         save(file, done)
     if "report_card" not in done:
-        print(f"ROUND {number}, never learns: the three fans are playing", flush=True)
+        print(f"{name}: the three fans are playing", flush=True)
         edition = make_edition(get_news(date.fromisoformat(day)))
         done["play_notes"] = player.play_all(done["puzzle"], edition)
         problems = check(done["puzzle"])
@@ -59,7 +64,7 @@ def play_without_learning(number, day, fingerprint):
         save(HERE / "cache" / "ideas" / f"{name}.json", done["notes"])
         save(HERE / "cache" / "plays" / f"{name}.json", done["play_notes"])
         save(file, done)
-    print(f"ROUND {number}, never learns: solved " + ", ".join(f"{f} {s}" for f, s in zip(FANS.values(), scores(done))), flush=True)
+    print(f"{name}: solved " + ", ".join(f"{f} {s}" for f, s in zip(FANS.values(), scores(done))), flush=True)
     return done
 
 
@@ -67,41 +72,75 @@ def misses(rounds, why):
     return sum(x["why"] == why for r in rounds for x in r["report_card"])
 
 
-def write_comparison(learned, plain, fingerprint):
-    """Both creators side by side. Only the rounds after the first are compared."""
-    rows = [f"| {a['round']} | {a['day']} | {' / '.join(map(str, scores(a)))} | {' / '.join(map(str, scores(b)))} | "
-            f"{headline_count(a)} | {headline_count(b)} |" for a, b in zip(learned, plain)]
-    a, b = learned[1:], plain[1:]
+def summary(a, b):
+    """The totals for the creator that learns (a) and the one that never learns (b), and a plain conclusion."""
     average = lambda rounds: sum(sum(scores(r)) for r in rounds) / (len(rounds) * len(FANS))
     gap = average_miss(b) - average_miss(a)
     result = (f"The creator that learns was closer to the target, by {gap:.1f} words per fan." if gap >= 0.05 else
               f"The creator that learns was further from the target, by {-gap:.1f} words per fan." if gap <= -0.05 else
               "Both creators were equally close to the target.")
+    return ["| | Learns | Never learns |", "|---|---|---|",
+            f"| Average distance from the target | {average_miss(a):.1f} words | {average_miss(b):.1f} words |",
+            f"| Scores on target | {on_target(a)} | {on_target(b)} |",
+            f"| Average words solved | {average(a):.1f} | {average(b):.1f} |",
+            f"| Misses: the fan never read the answer | {misses(a, NEVER_READ)} | {misses(b, NEVER_READ)} |",
+            f"| Misses: the clue did not lead there | {misses(a, CLUE_FAILED)} | {misses(b, CLUE_FAILED)} |", "",
+            f"**{result}** This is {len(a)} puzzles for each creator, and luck alone can move one score by about 1 word, "
+            "so it is evidence and not proof.", ""]
+
+
+def write_comparison(learned, plain, fingerprint):
+    """Both creators side by side. Only the rounds after the first are compared."""
+    rows = [f"| {a['round']} | {a['day']} | {' / '.join(map(str, scores(a)))} | {' / '.join(map(str, scores(b)))} | "
+            f"{headline_count(a)} | {headline_count(b)} |" for a, b in zip(learned, plain)]
     out = ["# Does the learning help?", "",
            "Written by `baseline.py`. Two creators made puzzles from the same news days, for the same three fans, with the same "
            f"code (fingerprint `{fingerprint}`). One keeps a notebook. The other never learns.", "",
            f"Scores are words solved out of 8: {' / '.join(FANS.values())}. Target: {TARGET[0]} or {TARGET[1]}.", "",
            "| Round | News day | Learns | Never learns | Headline words, learns | Headline words, never learns |", "|---|---|---|---|---|---|", *rows, "",
            "Round 1 is the same puzzle for both, because nothing has been learned yet.", "",
-           f"## Rounds 2 to {len(learned)}", "", "| | Learns | Never learns |", "|---|---|---|",
-           f"| Scores on target | {on_target(a)} | {on_target(b)} |",
-           f"| Average distance from the target | {average_miss(a):.1f} words | {average_miss(b):.1f} words |",
-           f"| Average words solved | {average(a):.1f} | {average(b):.1f} |",
-           f"| Misses: the fan never read the answer | {misses(a, NEVER_READ)} | {misses(b, NEVER_READ)} |",
-           f"| Misses: the clue did not lead there | {misses(a, CLUE_FAILED)} | {misses(b, CLUE_FAILED)} |", "",
-           f"**{result}** This is {len(a)} puzzles for each creator, and luck alone can move one score by about 1 word, "
-           "so it is evidence and not proof.", ""]
+           f"## Rounds 2 to {len(learned)}", "", *summary(learned[1:], plain[1:])]
     save(HERE / "comparison.md", "\n".join(out))
 
 
 def run():
     learning, learned = learning_run()
-    plain = [learned[0]] + [play_without_learning(n, day, learning["fingerprint"]) for n, day in enumerate(learning["days"][1:], 2)]
+    plain = [learned[0]] + [make_and_play(f"baseline-{n}", day, START, learning["fingerprint"]) for n, day in enumerate(learning["days"][1:], 2)]
     write_comparison(learned, plain, learning["fingerprint"])
     print("\nFinished. Read comparison.md")
     return learned, plain
 
 
+def run_unseen():
+    """The finished creator against the one that never learns, on news days that neither has seen.
+    The notebook is not updated here: this only measures what was learned in the 5 rounds."""
+    learning, learned = learning_run()
+    fingerprint, notebook = learning["fingerprint"], learned[-1]["notebook_after"]
+    if set(UNSEEN_DAYS) & set(learning["days"]):
+        raise SystemExit("These days were used for learning, so they are not unseen.")
+    results = {"learned": [], "never-learned": []}
+    for i, day in enumerate(UNSEEN_DAYS):
+        both = [("learned", notebook), ("never-learned", START)]
+        # They take turns to go first, so a slow or busy hour at the AI service cannot favour one of them.
+        for label, book in both if i % 2 == 0 else both[::-1]:
+            results[label].append(make_and_play(f"unseen-{label}-{day}", day, book, fingerprint))
+        a, b = results["learned"], results["never-learned"]
+        rows = [f"| {x['day']} | {' / '.join(map(str, scores(x)))} | {' / '.join(map(str, scores(y)))} | "
+                f"{headline_count(x)} | {headline_count(y)} |" for x, y in zip(a, b)]
+        save(HERE / "unseen_test.md", "\n".join([
+            "# Is the finished creator better on new days?", "",
+            "Written by `baseline.py --unseen`. The finished creator uses the notebook from the end of the 5 learning rounds. "
+            f"The other starts with an empty one. Same code (fingerprint `{fingerprint}`), same news and same three fans. "
+            "None of these days was used for learning, and the days and the measure below were fixed before the test was run.", "",
+            f"Scores are words solved out of 8: {' / '.join(FANS.values())}. Target: {TARGET[0]} or {TARGET[1]}.", "",
+            "| News day | Finished creator | Never learns | Headline words, finished | Headline words, never learns |", "|---|---|---|---|---|", *rows, "",
+            f"## After {len(a)} of {len(UNSEEN_DAYS)} days", "", *summary(a, b)]))
+    print("\nFinished. Read unseen_test.md")
+    return results
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    run()
+    if sys.argv[1:] not in ([], ["--unseen"]):
+        sys.exit("Run it like this: python baseline.py   or   python baseline.py --unseen")
+    run_unseen() if "--unseen" in sys.argv else run()
