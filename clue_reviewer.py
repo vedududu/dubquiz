@@ -71,6 +71,8 @@ def review(words, stories):
         f"ARTICLE: {passage_for(w['answer'], by_id[w['story_id']])}" for i, w in enumerate(words))
     reply, model = ask_ai(PROMPT.format(clues=text), FORM)
     reviews = {r["number"]: r for r in reply["reviews"]}
+    for r in reviews.values():             # the AI sometimes writes "none" instead of an empty list
+        r["wrong_details"] = [d for d in r["wrong_details"] if squash(d) not in ("", "none", "na", "nothing")]
     approved, rejected = [], []
     for i, word in enumerate(words):
         r = reviews.get(i)

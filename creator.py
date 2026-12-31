@@ -10,6 +10,7 @@ from collections import Counter
 from datetime import date
 from pathlib import Path
 
+import ai
 from ai import ask_ai
 from check_puzzle import check
 from clue_reviewer import review
@@ -19,8 +20,9 @@ from news_fetcher import get_news, opening
 HERE = Path(__file__).parent
 STORIES_PER_TOPIC = {"sports": 15, "entertainment": 15, "current_affairs": 15, "other": 3}
 # How many ideas we ask for: single words for each topic, plus full names from any topic.
-SINGLE_WORDS = {"sports": 7, "entertainment": 7, "current_affairs": 9, "other": 2}
-FULL_NAMES = 12
+# We ask for many at once, because the free plan limits requests, not the size of each one.
+SINGLE_WORDS = {"sports": 12, "entertainment": 12, "current_affairs": 14, "other": 3}
+FULL_NAMES = 18
 PERSONAS = ["sports_fan", "entertainment_fan", "current_affairs_fan"]
 LOOKING_BACK = re.compile(r"year[- ]?end|in review|review 2026|2026 review|looking back|"
                           r"\b(?:of|in) 2026\b|2026:|top \d+|\bof 2027\b|in 2027", re.I)
@@ -194,7 +196,7 @@ def make_puzzle(day, puzzle_id):
     for attempt in range(3):
         print(f"Asking Gemini for {sum(SINGLE_WORDS.values()) + FULL_NAMES} word ideas from {len(stories)} stories")
         reply, model = ask_ai(PROMPT.format(day=day, singles=", ".join(f"{n} {t}" for t, n in SINGLE_WORDS.items()), fulls=FULL_NAMES,
-                                            stories=story_text), answer_form(names))
+                                            stories=story_text), answer_form(names), attempt)
         good, broke_rule = check_words([idea for part in reply.values() for idea in part], stories)
         print(f"  {model}: {len(good)} good ideas, {len(broke_rule)} broke a rule")
         have = {w["answer"] for w in approved}
@@ -229,9 +231,11 @@ def show(puzzle, notes):
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    if len(sys.argv) != 2:
-        sys.exit("Give one date, like this: python creator.py 2026-12-30")
-    day = date.fromisoformat(sys.argv[1])
+    dates = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if len(dates) != 1:
+        sys.exit("Give one date, like this: python creator.py 2026-12-30  (add --fresh for a new puzzle)")
+    ai.USE_SAVED = "--fresh" not in sys.argv
+    day = date.fromisoformat(dates[0])
     puzzle, notes = make_puzzle(day, f"draft-{day}")
     show(puzzle, notes)
     for folder, content in (("puzzles", puzzle), ("cache/ideas", notes)):
