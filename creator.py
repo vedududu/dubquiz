@@ -19,7 +19,8 @@ from news_fetcher import get_news
 HERE = Path(__file__).parent
 STORIES_PER_TOPIC = {"sports": 15, "entertainment": 15, "current_affairs": 15, "other": 3}
 WORDS_PER_STORY = 350                  # how much of each article the AI reads
-SINGLE_WORDS = 22                      # how many ideas of each kind we ask for
+# How many ideas we ask for: single words for each topic, plus full names from any topic.
+SINGLE_WORDS = {"sports": 7, "entertainment": 7, "current_affairs": 9, "other": 2}
 FULL_NAMES = 12
 PERSONAS = ["sports_fan", "entertainment_fan", "current_affairs_fan"]
 LOOKING_BACK = re.compile(r"year[- ]?end|in review|review 2026|2026 review|looking back|"
@@ -47,18 +48,21 @@ def answer_form(names):
     def section(answer_rule, **extra):
         fields = {"story_id": {"type": "string"}, "answer": answer_rule, **extra, "clue": {"type": "string"}}
         return {"type": "array", "items": {"type": "object", "required": list(fields), "properties": fields}}
-    return {"type": "object", "required": ["single_words", "full_names"], "properties": {
-        "single_words": section({"type": "string", "description": "ONE word, 3-9 letters, no spaces"}),
+    one_word = {"type": "string", "description": "ONE word, 3-9 letters, no spaces"}
+    parts = [f"{topic}_words" for topic in SINGLE_WORDS] + ["full_names"]
+    # A separate section per topic, because the AI sometimes skipped a whole topic.
+    return {"type": "object", "required": parts, "properties": {
+        **{f"{topic}_words": section(one_word) for topic in SINGLE_WORDS},
         "full_names": section({"type": "string", "enum": names},
                               kind={"type": "string", "enum": KINDS})}}
 
 
 PROMPT = """You write a fun daily news crossword for readers in India.
-Below are news stories, all published on {day}. Suggest {singles} single-word answers and {fulls} full-name answers,
-each with a clue.
+Below are news stories, all published on {day}. Suggest answers, each with a clue: {singles} single words
+in the section for their topic, and {fulls} full names (at least 4 from current_affairs).
 
 Rules for answers:
-- single_words: ONE word of 3 to 9 letters, A-Z only, never two words. For a person, use the
+- Single words: ONE word of 3 to 9 letters, A-Z only, never two words. For a person, use the
   one part of the name they are best known by.
 - full_names: copied exactly from that story's "NAMES THAT FIT" list, with the spaces.
   Choose the best-known people, films, teams, companies and places. For each, say what kind
@@ -68,7 +72,7 @@ Rules for answers:
   Avoid dull or vague words (such as REPORT, YEAR, TODAY, SAFETY, OFFICER, AGENDA).
 - Keep it fun: never use deaths, violent crime, abuse or personal tragedies.
 - Use a different story for every word, and never repeat an answer.
-- About 9 words each from sports, entertainment and current_affairs, and up to 3 from other.
+- Fill every section. Each story's topic is shown beside it.
 - About half the answers should appear in the headline. The other half should be found only
   inside the article.
 
@@ -192,10 +196,10 @@ def make_puzzle(day, puzzle_id):
     names = sorted({n for s in stories for n in names_that_fit(opening(s))})
     approved, rejected = [], []            # approved ideas are kept if we need to ask again
     for attempt in range(3):
-        print(f"Asking Gemini for {SINGLE_WORDS + FULL_NAMES} word ideas from {len(stories)} stories")
-        reply, model = ask_ai(PROMPT.format(day=day, singles=SINGLE_WORDS, fulls=FULL_NAMES,
+        print(f"Asking Gemini for {sum(SINGLE_WORDS.values()) + FULL_NAMES} word ideas from {len(stories)} stories")
+        reply, model = ask_ai(PROMPT.format(day=day, singles=", ".join(f"{n} {t}" for t, n in SINGLE_WORDS.items()), fulls=FULL_NAMES,
                                             stories=story_text), answer_form(names))
-        good, broke_rule = check_words(reply["full_names"] + reply["single_words"], stories)
+        good, broke_rule = check_words([idea for part in reply.values() for idea in part], stories)
         print(f"  {model}: {len(good)} good ideas, {len(broke_rule)} broke a rule")
         have = {w["answer"] for w in approved}
         good, refused, reviewer = review([w for w in good if w["answer"] not in have], stories)

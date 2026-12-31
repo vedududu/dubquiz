@@ -11,6 +11,8 @@ from collections import Counter
 SIZE = 9
 WORDS_NEEDED = 8
 MAX_PER_TOPIC = 3
+MIN_PER_TOPIC = 2                      # for each main topic, so every fan gets a fair share
+MAIN_TOPICS = ("sports", "entertainment", "current_affairs")
 STEP = {"across": (0, 1), "down": (1, 0)}
 
 
@@ -51,12 +53,16 @@ def possible_moves(cells, placed, candidates, rng):
     """Every legal way to add one more word, most promising first."""
     stories = {w["story_id"] for w in placed}
     topics = Counter(w["topic"] for w in placed)
+    still_owed = {t: max(0, MIN_PER_TOPIC - topics[t]) for t in MAIN_TOPICS}
+    no_spare_room = sum(still_owed.values()) >= WORDS_NEEDED - len(placed)
     by_letter = {}
     for spot, (letter, _) in cells.items():
         by_letter.setdefault(letter, []).append(spot)
     moves = []
     for word in candidates:
         if word["story_id"] in stories or topics[word["topic"]] >= MAX_PER_TOPIC:
+            continue
+        if no_spare_room and not still_owed.get(word["topic"]):
             continue
         answer, seen = word["answer"], set()
         for i, letter in enumerate(answer):
@@ -75,13 +81,11 @@ def possible_moves(cells, placed, candidates, rng):
 
 
 def score(placed, cells, total_shared):
-    """Best grid: all three main topics covered, then clues that are fun and well known,
-    then some full names (such as ALIABHATT), then more crossing letters."""
-    topics = Counter(w["topic"] for w in placed)
-    coverage = sum(min(topics[t], 2) for t in ("sports", "entertainment", "current_affairs"))
+    """Best grid: clues that are fun and well known, then some full names (such as ALIABHATT),
+    then more crossing letters."""
     full_names = min(sum(w.get("word_count", 1) > 1 for w in placed), 3)
     enjoyment = sum(w.get("fun", 3) + w.get("well_known", 3) for w in placed)
-    return coverage * 10 + full_names * 5 + enjoyment * 2 + total_shared
+    return full_names * 5 + enjoyment * 2 + total_shared
 
 
 def search(cells, placed, total_shared, candidates, rng, budget):
