@@ -1,4 +1,4 @@
-"""One small helper for talking to the AI model (Gemini).
+"""Small helpers for talking to the AI models: Gemini for clues, Groq for the players.
 
 Every answer is saved in cache/ai/. If a run stops halfway (for example, because the free
 daily limit is used up), running it again reuses the saved answers and continues from there.
@@ -11,6 +11,7 @@ from pathlib import Path
 from threading import Lock
 
 import httpx2
+import requests
 from dotenv import load_dotenv
 from google import genai
 from google.genai import errors, types
@@ -40,22 +41,30 @@ def get_client():
         return _client
 
 
-def ask_ai(prompt, answer_shape, attempt=0):
-    """Send a prompt. Returns (data in the JSON shape we asked for, name of the model used).
-
-    The same prompt and attempt number gives back the saved answer without using a request.
-    """
+def _saved_or_new(prompt, answer_shape, attempt, ask):
+    """Reuse the saved answer for the same prompt and attempt number, or ask and save it."""
     question = json.dumps([prompt, answer_shape, attempt], sort_keys=True)
     file = SAVED / f"{hashlib.sha256(question.encode()).hexdigest()[:20]}.json"
     if USE_SAVED and file.exists():
         saved = json.loads(file.read_text(encoding="utf-8"))
         print("  (using a saved AI answer, no request used)")
         return saved["reply"], saved["model"]
-    reply, model = _ask_gemini(prompt, answer_shape)
+    reply, model = ask(prompt, answer_shape)
     SAVED.mkdir(parents=True, exist_ok=True)
     file.write_text(json.dumps({"model": model, "attempt": attempt, "reply": reply, "prompt": prompt},
                                ensure_ascii=False, indent=1), encoding="utf-8")
     return reply, model
+
+
+def ask_ai(prompt, answer_shape, attempt=0):
+    """Ask Gemini (the clue writer and reviewer). Returns (data in our JSON shape, model name)."""
+    return _saved_or_new(prompt, answer_shape, attempt, _ask_gemini)
+
+
+def ask_player(prompt, answer_shape, attempt=0):
+    """Ask the player model on Groq. A different company's model plays, so it is not simply
+    solving clues written by itself. Returns (data in our JSON shape, model name)."""
+    return _saved_or_new(prompt, answer_shape, attempt, _ask_groq)
 
 
 def _ask_gemini(prompt, answer_shape):
@@ -89,3 +98,52 @@ def _ask_gemini(prompt, answer_shape):
         time.sleep(pause)
         pause = min(pause * 2, 60)
     raise SystemExit("Gemini has been busy for 20 minutes. Nothing was saved. Please try again later.")
+
+
+# ---------- Groq, for the three players ----------
+
+PLAYER_MODEL = "openai/gpt-oss-120b"   # the same model in every round, so scores can be compared
+TOKENS_PER_MINUTE = 8000               # the free plan's limit
+ANSWER_TOKENS = 1500
+_next_free = 0.0                       # when there will be room for another request
+
+
+def _ask_groq(prompt, answer_shape):
+    global _next_free
+    key = os.getenv("GROQ_API_KEY") or os.getenv("GROQ_API_KEY1")
+    if not key:
+        raise SystemExit("GROQ_API_KEY is empty in .env")
+    body = {"model": PLAYER_MODEL, "temperature": 0, "seed": 7, "reasoning_effort": "low",
+            "max_completion_tokens": ANSWER_TOKENS, "messages": [{"role": "user", "content": prompt}],
+            "response_format": {"type": "json_schema", "json_schema": {
+                "name": "answers", "strict": True, "schema": answer_shape}}}
+    for _ in range(6):
+        wait = _next_free - time.time()
+        if wait > 0:
+            print(f"  waiting {wait:.0f} seconds for Groq's per-minute limit", flush=True)
+            time.sleep(wait)
+        try:
+            r = requests.post("https://api.groq.com/openai/v1/chat/completions", json=body,
+                              headers={"Authorization": f"Bearer {key}"}, timeout=90)
+        except requests.RequestException as problem:
+            print(f"  Groq did not answer ({type(problem).__name__}), trying again")
+            _next_free = time.time() + 10
+            continue
+        if r.status_code == 200:
+            # A full-size request uses most of a minute's allowance, so leave a gap before the next.
+            used = r.json()["usage"]["total_tokens"]
+            _next_free = time.time() + 60 * used / TOKENS_PER_MINUTE + 2
+            try:
+                return json.loads(r.json()["choices"][0]["message"]["content"]), PLAYER_MODEL
+            except (json.JSONDecodeError, TypeError):
+                print("  Groq gave an unreadable answer, trying again")
+                continue
+        message = r.text[:300].replace(key, "[key]")
+        pause = float(r.headers.get("retry-after") or 20)
+        if r.status_code == 429 and pause > 600:
+            raise SystemExit(f"Today's free Groq limit is used up. Try again in {pause / 60:.0f} minutes.")
+        if r.status_code not in (400, 429, 500, 502, 503) or "too large" in message:
+            raise SystemExit(f"Groq refused the request ({r.status_code}): {message}")
+        print(f"  Groq is busy ({r.status_code}), waiting {pause:.0f} seconds")
+        _next_free = time.time() + pause
+    raise SystemExit("Groq is not answering. Please try again later.")

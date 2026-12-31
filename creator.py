@@ -14,34 +14,28 @@ import ai
 from ai import ask_ai
 from check_puzzle import check
 from clue_reviewer import review
+from edition import TOO_SAD, make_edition
 from grid_maker import make_grid
 from news_fetcher import get_news, opening
 
 HERE = Path(__file__).parent
-STORIES_PER_TOPIC = {"sports": 15, "entertainment": 15, "current_affairs": 15, "other": 3}
 # How many ideas we ask for: single words for each topic, plus full names from any topic.
 # We ask for many at once, because the free plan limits requests, not the size of each one.
-SINGLE_WORDS = {"sports": 12, "entertainment": 12, "current_affairs": 14, "other": 3}
-FULL_NAMES = 18
+SINGLE_WORDS = {"sports": 15, "entertainment": 15, "current_affairs": 17, "other": 3}
+FULL_NAMES = 10
 PERSONAS = ["sports_fan", "entertainment_fan", "current_affairs_fan"]
-LOOKING_BACK = re.compile(r"year[- ]?end|in review|review 2026|2026 review|looking back|"
-                          r"\b(?:of|in) 2026\b|2026:|top \d+|\bof 2027\b|in 2027", re.I)
 # If one of these is in a run of capital words, it is the start of a sentence, not a name.
 SMALL_WORDS = set("""a an the in on at of for from to by with and but or if as is it its he she his her
     they we i you this that these those when while after before then there here also so not no what who how
-    why all both each one two three four five first second third part new indian mr mrs ms dr sir day said has had was were are meanwhile""".split())
-
-# A fun quiz should not be built on someone's tragedy.
-TOO_SAD = re.compile(r"\b(?:dead|deaths?|dies|died|killed|kills?|murder\w*|suicide|rape\w*|assault\w*|"
-                     r"stabbed|funeral|massacre|abus\w+|molest\w*)\b", re.I)
+    why all both each one two three four five first second third part new indian mr mrs ms dr sir day
+    said has had was were are meanwhile""".split())
 
 KINDS = ["person", "film_or_show", "team", "company", "place", "event", "not_a_proper_name"]
-
-
 # Words next to a name that describe it but do not give it away.
 JOB_TITLES = set("""CHAIRMAN CHAIRPERSON GOVERNOR MINISTER PRIME CHIEF PRESIDENT DIRECTOR CAPTAIN COACH
     CAPITAL FINANCIAL GROUP TRADE REPRESENTATIVE OBSERVATORY LEADER ACTOR ACTRESS SINGER UNION STATE
-    SECRETARY ODI RBI BJP FILMMAKER PRODUCER SPINNER PACER BATTER TEAM CLUB BANK COMPANY FOUNDER EDITOR JUSTICE SENATOR MANAGER""".split())
+    SECRETARY ODI RBI BJP FILMMAKER PRODUCER SPINNER PACER BATTER
+    TEAM CLUB BANK COMPANY FOUNDER EDITOR JUSTICE SENATOR MANAGER""".split())
 
 
 def answer_form(names):
@@ -60,7 +54,7 @@ def answer_form(names):
 
 PROMPT = """You write a fun daily news crossword for readers in India.
 Below are news stories, all published on {day}. Suggest answers, each with a clue: {singles} single words
-in the section for their topic, and {fulls} full names (at least 4 from current_affairs).
+in the section for their topic, and {fulls} full names.
 
 Rules for answers:
 - Single words: ONE word of 3 to 9 letters, A-Z only, never two words. For a person, use the
@@ -73,7 +67,7 @@ Rules for answers:
 - Choose words people enjoy finding: people, teams, films, places, companies, key things.
   Avoid dull or vague words (such as REPORT, YEAR, TODAY, SAFETY, OFFICER, AGENDA).
 - Keep it fun: never use deaths, violent crime, abuse or personal tragedies.
-- Use a different story for every word, and never repeat an answer.
+- Take 2 or 3 answers from each story so that every story is used, and never repeat an answer.
 - Fill every section. Each story's topic is shown beside it.
 - About half the answers should appear in the headline. The other half should be found only
   inside the article.
@@ -101,16 +95,6 @@ def names_that_fit(text):
     counts = Counter(r for r in runs if len(r.split()) <= 3 and 5 <= len(r.replace(" ", "")) <= 9
                      and not SMALL_WORDS & set(r.lower().split()))
     return [name for name, _ in counts.most_common(8)]
-
-
-def choose_stories(stories):
-    """Pick a balanced set of stories, putting fresh news ahead of year-end look-backs."""
-    chosen = []
-    for topic, limit in STORIES_PER_TOPIC.items():
-        group = [s for s in stories if s["topic"] == topic and not TOO_SAD.search(s["title"])]
-        group.sort(key=lambda s: bool(LOOKING_BACK.search(s["title"])))
-        chosen += group[:limit]
-    return chosen
 
 
 def describe(story):
@@ -189,7 +173,7 @@ def check_words(ideas, stories):
 
 def make_puzzle(day, puzzle_id):
     """Make one crossword. Returns the puzzle and our private notes on every word idea."""
-    stories = choose_stories(get_news(day))
+    stories = make_edition(get_news(day))
     story_text = "\n\n".join(describe(s) for s in stories)
     names = sorted({n for s in stories for n in names_that_fit(opening(s))})
     approved, rejected = [], []            # approved ideas are kept if we need to ask again
@@ -216,7 +200,7 @@ def make_puzzle(day, puzzle_id):
               "words": [{k: w[k] for k in keep} for w in words],
               # Nobody has played yet; the player agent fills this in.
               "plays": [{"persona": p, "attempts": [], "gave_up": False, "words_solved": 0} for p in PERSONAS]}
-    notes = {"model": model, "candidates": approved, "rejected": rejected, "found_in": {w["id"]: w["found_in"] for w in words}}
+    notes = {"model": model, "edition": [s["url"] for s in stories], "candidates": approved, "rejected": rejected, "found_in": {w["id"]: w["found_in"] for w in words}}
     return puzzle, notes
 
 

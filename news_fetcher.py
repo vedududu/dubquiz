@@ -25,7 +25,7 @@ load_dotenv(HERE / ".env")
 INDIA_TIME = timezone(timedelta(hours=5, minutes=30))
 MIN_WORDS = 120          # shorter pages are usually photo captions or score cards
 RESULTS_PER_SEARCH = 20
-WORDS_PER_STORY = 350     # how much of each article the AI writer and reviewer read
+WORDS_PER_STORY = 700     # how much of each article the AI writer and reviewer read
 
 # What we search for. Each line is one search (1 Tavily credit).
 SEARCHES = {
