@@ -65,7 +65,7 @@ Rules for answers:
   of name it is. Loose phrases such as "Part Three" or "Indian ODI" are not_a_proper_name.
 - The exact answer must appear in that story's headline or article.
 - Choose words people enjoy finding: people, teams, films, places, companies, key things.
-  Avoid dull or vague words (such as REPORT, YEAR, TODAY).
+  Avoid dull or vague words (such as REPORT, YEAR, TODAY, SAFETY, OFFICER, AGENDA).
 - Keep it fun: never use deaths, violent crime, abuse or personal tragedies.
 - Use a different story for every word, and never repeat an answer.
 - About 9 words each from sports, entertainment and current_affairs, and up to 3 from other.
@@ -73,7 +73,8 @@ Rules for answers:
   inside the article.
 
 Rules for clues:
-- At most 15 words, clear and lively, with exactly one fair answer.
+- At most 15 words, clear and lively, with exactly one fair answer. Use the surprising,
+  funny or striking detail of the story, in the voice of a witty quizmaster, not a report.
 - Built on a fact from that story, and correct according to it.
 - Make sense alone: name enough detail that a reader of the story would know the answer.
 - Never include the answer, or any word of the answer, in the clue.
