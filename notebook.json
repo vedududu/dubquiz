@@ -1,26 +1,27 @@
 {
   "headline_words": 5,
   "clue_rules": [
-    "Avoid adding background biographical details or roles that do not appear directly in the headline.",
-    "Ensure clue phrasing accurately reflects headline assertions rather than inverting them or misstating the speaker's actual argument.",
-    "Include only specific facts, proper nouns, or quotes that are explicitly present in the headline."
+    "For headline-only readers, ensure all key clue details match information present directly in the headline.",
+    "Make the answer a prominent proper noun or main subject rather than a secondary common noun or subtitle format.",
+    "When a headline mentions multiple people, ensure defining descriptors in the clue do not inadvertently match or favor another named individual.",
+    "Use the headline's exact phrasing or location cues rather than regional aliases not mentioned in the headline."
   ],
   "played": {
     "own topic, headline": {
-      "solved": 25,
-      "out_of": 25
+      "solved": 23,
+      "out_of": 24
     },
     "own topic, deep": {
       "solved": 11,
       "out_of": 12
     },
     "other topic, headline": {
-      "solved": 45,
-      "out_of": 56
+      "solved": 52,
+      "out_of": 60
     },
     "other topic, deep": {
-      "solved": 1,
-      "out_of": 27
+      "solved": 2,
+      "out_of": 24
     }
   }
 }

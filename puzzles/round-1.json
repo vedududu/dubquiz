@@ -2,80 +2,24 @@
   "puzzle_id": "round-1",
   "news_date": "2026-12-26",
   "grid": [
-    "###I##A##",
-    "##ANAND##",
-    "###F##A#R",
-    "T##L##N#A",
-    "I#SAINI#H",
-    "L##T####A",
-    "AAMIRKHAN",
-    "K##O####E",
-    "#KING####"
+    "##T###W#K",
+    "#KING#A#O",
+    "K#L###N#H",
+    "AXARPATEL",
+    "T#K#U#E#I",
+    "R###N#D##",
+    "A###J####",
+    "###NAIDU#",
+    "####B####"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 4,
-      "answer": "INFLATION",
-      "clue": "Persistent economic threat prompting warnings of additional policy rate increases",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Repo rate can be raised further to 6.50% to rein in inflation: RBI December bulletin",
-        "url": "https://www.news9live.com/business/biz-news/repo-rate-can-be-raised-further-to-6-50-to-rein-in-inflation-rbi-december-bulletin-3036789",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 7,
-      "answer": "ADANI",
-      "clue": "Conglomerate pledging 120 billion dollars over five years across domestic infrastructure",
-      "topic": "current_affairs",
-      "source": {
-        "title": "India PMI Hits 58.2 in Dec 2026 as AI & Capex Surge",
-        "url": "https://www.dailyhuntline.com/news/indias-private-sector-pmi-hits-582-in-december-2026-as-adani-reliance-anchor-record-capex-wave",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 2,
       "col": 3,
-      "answer": "ANAND",
-      "clue": "Director who announced the removal of objectionable scenes to avoid hurting religious sentiments (last name)",
-      "topic": "entertainment",
-      "source": {
-        "title": "King to delete Durga Puja scene after controversy: ‘Don’t want to hurt religious sentiments’",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-siddharth-anand-delete-durga-puja-scene-after-controversy-11021808",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 9,
-      "answer": "RAHANE",
-      "clue": "Former Test vice-captain who blamed rank turners for India's recent home slide (last name)",
-      "topic": "sports",
-      "source": {
-        "title": "Good wicket and not rank-turners: Ajinkya Rahane reveals why India's Test performance at home has gone down - Yahoo Sports",
-        "url": "https://sports.yahoo.com/cricket/articles/good-wicket-not-rank-turners-181528724.html",
-        "published_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 1,
       "answer": "TILAK",
-      "clue": "Young left-handed T20I vice-captain eager to secure a middle-order World Cup slot (first name)",
+      "clue": "Young batter eager to break into the fifty-over lineup against Zimbabwe (first name)",
       "topic": "sports",
       "source": {
         "title": "'I have worked hard enough': Tilak Varma expresses ambition of playing 2027 ODI World Cup amid India's middle-order dilemma",
@@ -84,44 +28,100 @@
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
-      "col": 3,
-      "answer": "SAINI",
-      "clue": "Haryana Chief Minister who announced special trains running to Patna Sahib (last name)",
-      "topic": "current_affairs",
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "WANTED",
+      "clue": "Earlier violent hit compared with the upcoming Salman Khan vigilante action film",
+      "topic": "entertainment",
       "source": {
-        "title": "Two trains to be flagged off from Haryana to Patna Sahib on Guru Gobind Singh birth anniversary - CNBC TV18",
-        "url": "https://www.cnbctv18.com/india/two-trains-to-be-flagged-off-from-haryana-to-patna-sahib-on-guru-gobind-singh-birth-anniversary-20061020.htm",
+        "title": "SCOOP: Monster locks a May 27, 2027 release; Salman Khan returns to Post IPL slot after Ready : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-monster-locks-a-may-27-2027-release-salman-khan-returns-to-post-ipl-slot-after-ready",
         "published_date": "2026-12-26"
       }
     },
     {
-      "id": "7A",
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "KOHLI",
+      "clue": "Star batter chasing an elusive milestone of one hundred international centuries (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Can Virat Kohli achieve 100 centuries milestone before retiring? Former India colleague Ajinkya Rahane weighs in",
+        "url": "https://www.cricketnews.com/en/cricket/news/can-virat-kohli-100-centuries-ajinkya-rahane-weighs/81fd70e8cf6c131740bb9d38",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
       "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "AAMIRKHAN",
-      "clue": "Bollywood star whose decade-old Christmas box office milestone was newly eclipsed (5,4)",
+      "row": 2,
+      "col": 2,
+      "answer": "KING",
+      "clue": "Mass action spectacle collecting over forty-nine crore rupees on day one",
       "topic": "entertainment",
       "source": {
-        "title": "King box office collection worldwide till now: Shah Rukh Khan’s film in ₹300 cr club soon? Dangal record shatter",
-        "url": "https://www.livemint.com/entertainment/king-box-office-collection-worldwide-till-now-shah-rukh-khan-s-film-in-300-cr-club-soon-dangal-record-shatter-11798307572459.html",
+        "title": "King Box Office: A Look At All The Major Milestones Achieved By Shah Rukh Khan, Suhana Khan's Film So Far",
+        "url": "https://www.news18.com/movies/bollywood/king-box-office-a-look-at-all-the-major-milestones-achieved-by-shah-rukh-khan-suhana-khans-film-so-far-10483887.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "KATRA",
+      "clue": "Pilgrimage railhead receiving special train passengers stranded by Kashmir weather disruptions",
+      "topic": "other",
+      "source": {
+        "title": "Special train ferries 1,100 passengers from Srinagar to Katra amid bad weather - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/environment/special-train-ferries-1100-passengers-from-srinagar-to-katra-amid-bad-weather-20061017.htm",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "AXARPATEL",
+      "clue": "All-rounder who claimed four wickets for twenty-six runs in Rajkot (4,5)",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs SL 3rd T20I predicted XI: Will India make changes in starting lineup in Pune after sealing series at Cuttack - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/ind-vs-sl-3rd-t20i-175127571.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "PUNJAB",
+      "clue": "Northern state holding early 2027 polls across 117 assembly constituencies",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Politics 2027: Assembly Election Dates, States, Rajya Sabha Seats and Presidential Poll Rules",
+        "url": "https://www.linkedin.com/pulse/indian-politics-2027-assembly-election-dates-states-rajya-koqaf",
         "published_date": "2026-12-26"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 9,
-      "col": 2,
-      "answer": "KING",
-      "clue": "Action film starring Shah Rukh Khan trimmed by nearly nine minutes after controversy",
-      "topic": "entertainment",
+      "row": 8,
+      "col": 4,
+      "answer": "NAIDU",
+      "clue": "Andhra Pradesh Chief Minister present at the Tirupati rocket facility groundbreaking (last name)",
+      "topic": "current_affairs",
       "source": {
-        "title": "Shah Rukh Khan’s King gets 8 cuts: Durga Puja scene deleted, Suhana’s fight sequence trimmed",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/king-8-cuts-durga-puja-scene-deleted-shah-rukh-khan-suhana-khan-fight-scene-trimmed-11021947",
+        "title": "India's first space unicorn Skyroot to build ₹400 crore rocket campus in Andhra Pradesh: What's inside?",
+        "url": "https://www.livemint.com/companies/news/indias-first-space-unicorn-skyroot-to-build-400-crore-rocket-campus-in-andhra-pradesh-whats-inside-11798288832269.html",
         "published_date": "2026-12-26"
       }
     }
@@ -132,65 +132,108 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "INFLATION"
-        },
-        {
-          "word": "4D",
-          "guess": "RAHANE"
-        },
-        {
-          "word": "5D",
           "guess": "TILAK"
         },
         {
-          "word": "8A",
+          "word": "3D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "4A",
           "guess": "KING"
+        },
+        {
+          "word": "5D",
+          "guess": "KATRA"
+        },
+        {
+          "word": "6A",
+          "guess": "AXARPATEL"
+        },
+        {
+          "word": "8A",
+          "guess": "READY"
         },
         {
           "word": "2D",
           "guess": ""
         },
         {
-          "word": "3A",
-          "guess": ""
-        },
-        {
-          "word": "6A",
+          "word": "7D",
           "guess": ""
         }
       ],
       "gave_up": true,
-      "words_solved": 4
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "INFLATION"
+          "word": "2D",
+          "guess": "DANGAL"
         },
         {
-          "word": "3A",
-          "guess": "ANAND"
+          "word": "3D",
+          "guess": "KOHLI"
         },
         {
-          "word": "4D",
-          "guess": "RAHANE"
-        },
-        {
-          "word": "7A",
-          "guess": "AAMIRKHAN"
-        },
-        {
-          "word": "8A",
+          "word": "4A",
           "guess": "KING"
         },
         {
-          "word": "2D",
+          "word": "5D",
+          "guess": "KATRA"
+        },
+        {
+          "word": "8A",
+          "guess": "READY"
+        },
+        {
+          "word": "1D",
           "guess": ""
         },
         {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "3D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
           "word": "5D",
+          "guess": "KATRA"
+        },
+        {
+          "word": "7D",
+          "guess": "PUNJAB"
+        },
+        {
+          "word": "8A",
+          "guess": "NAIDU"
+        },
+        {
+          "word": "2D",
           "guess": ""
         },
         {
@@ -199,46 +242,7 @@
         }
       ],
       "gave_up": false,
-      "words_solved": 5
-    },
-    {
-      "persona": "current_affairs_fan",
-      "attempts": [
-        {
-          "word": "1D",
-          "guess": "INFLATION"
-        },
-        {
-          "word": "2D",
-          "guess": "ADANI"
-        },
-        {
-          "word": "3A",
-          "guess": "KHANS"
-        },
-        {
-          "word": "4D",
-          "guess": ""
-        },
-        {
-          "word": "5D",
-          "guess": ""
-        },
-        {
-          "word": "6A",
-          "guess": ""
-        },
-        {
-          "word": "7A",
-          "guess": ""
-        },
-        {
-          "word": "8A",
-          "guess": ""
-        }
-      ],
-      "gave_up": true,
-      "words_solved": 2
+      "words_solved": 6
     }
   ]
 }

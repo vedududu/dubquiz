@@ -2,52 +2,24 @@
   "puzzle_id": "round-5",
   "news_date": "2026-12-30",
   "grid": [
-    "T###A###V",
-    "A#Z#R###I",
-    "N#E#Y#D#J",
-    "DURGAPUJA",
-    "O#O#N#B#Y",
-    "N###K#A##",
-    "##ASHWIN#",
-    "####A####",
-    "VIRENDER#"
+    "#####T###",
+    "RMADHAVAN",
+    "#O###M###",
+    "#DUBAI##K",
+    "#I#U#L##O",
+    "Y##M#N##H",
+    "AXARPATEL",
+    "S##A#D##I",
+    "H##H#U###"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "TANDON",
-      "clue": "Actress who denied calling Naseeruddin Shah's film criticisms cheap (last name)",
-      "topic": "entertainment",
-      "source": {
-        "title": "Saumya Tandon denies calling Naseeruddin Shah's Dhurandhar remarks ‘cheap’, says podcast interview is fabricated",
-        "url": "https://www.hindustantimes.com/entertainment/bollywood/saumya-tandon-denies-calling-naseeruddin-shah-dhurandhar-remarks-cheap-says-podcast-interview-is-fabricated-101798617726436-amp.html",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "ARYANKHAN",
-      "clue": "Celebrity son whose luxury brand collection with Golden Goose sold out rapidly (5,4)",
-      "topic": "entertainment",
-      "source": {
-        "title": "Rs 72k shoes, Rs 41k T-shirt: Amid King’s mediocre run, Aryan Khan’s brand sells out in 24 hours",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/king-mediocre-run-shah-rukh-khan-aryan-brand-rs-72000-shoes-rs-41000-tshirt-24-hours-11027186",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 1,
-      "col": 9,
-      "answer": "VIJAY",
-      "clue": "Tamil Nadu Chief Minister who allocated 3,000 crore rupees for rural employment (last name)",
+      "col": 6,
+      "answer": "TAMILNADU",
+      "clue": "Southern state declaring all its districts drought-affected due to monsoon failure (5,4)",
       "topic": "current_affairs",
       "source": {
         "title": "Tamil Nadu: CM Vijay's government allocates ₹3,000 crore for rural employment under VB-G RAM G scheme",
@@ -56,26 +28,40 @@
       }
     },
     {
-      "id": "4D",
-      "direction": "down",
+      "id": "2A",
+      "direction": "across",
       "row": 2,
-      "col": 3,
-      "answer": "ZERO",
-      "clue": "Number multiplied by itself in Bhagwant Mann's dig at the SAD-BJP alliance",
-      "topic": "current_affairs",
+      "col": 1,
+      "answer": "RMADHAVAN",
+      "clue": "Actor reuniting with Kangana Ranaut in the psychological thriller Circle (1,8)",
+      "topic": "entertainment",
       "source": {
-        "title": "'No Roadmap With Any Party': Bhagwant Mann Hits Out At Opposition Ahead Of Punjab Polls, Takes 'Zero' Dig At SAD-BJP Alliance",
-        "url": "https://www.news18.com/india/no-roadmap-with-any-party-bhagwant-mann-takes-on-oppn-ahead-of-punjab-polls-takes-zero-dig-at-sad-bjp-alliance-10489558.html",
+        "title": "Kangana Ranaut, R Madhavan Reunite After 10 Years For 'Circle'; Film To Release In January 2027",
+        "url": "https://www.news18.com/movies/bollywood/kangana-ranaut-r-madhavan-reunite-after-10-years-for-circle-film-to-release-in-january-2027-ws-l-10488798.html",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "5D",
+      "id": "3D",
       "direction": "down",
-      "row": 3,
-      "col": 7,
+      "row": 2,
+      "col": 2,
+      "answer": "MODI",
+      "clue": "Prime Minister who accused the Opposition of spreading lies during Parliament debates (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi targets Opposition over ‘lies’ during tribal welfare debate in Parliament",
+        "url": "https://www.hindustantimes.com/india-news/pm-modi-targets-opposition-over-lies-during-tribal-welfare-debate-in-parliament-101798606750330-amp.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
       "answer": "DUBAI",
-      "clue": "Gulf airport where the struggling Indian carrier lost all eleven flight slots",
+      "clue": "Airport where 11 flight slots were reassigned away from a struggling carrier",
       "topic": "current_affairs",
       "source": {
         "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
@@ -84,26 +70,12 @@
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
+      "id": "5D",
+      "direction": "down",
       "row": 4,
-      "col": 1,
-      "answer": "DURGAPUJA",
-      "clue": "Festival pandal setting of a fight scene deleted from Shah Rukh Khan's King (5,4)",
-      "topic": "entertainment",
-      "source": {
-        "title": "King box office collection: Shah Rukh Khan film nears Rs 4 billion worldwide, trails 2026's biggest hits",
-        "url": "https://gulfnews.com/entertainment/king-box-office-collection-shah-rukh-khan-film-nears-rs-4-billion-worldwide-trails-2026s-biggest-hits-1.500800134",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 3,
-      "answer": "ASHWIN",
-      "clue": "Former India spinner who argued Jasprit Bumrah should not decide which Tests to skip (last name)",
+      "col": 4,
+      "answer": "BUMRAH",
+      "clue": "Ace fast bowler whose Test workload management sparked recent debates (last name)",
       "topic": "sports",
       "source": {
         "title": "‘He shouldn’t have that power’: Ashwin on who decides the Tests Jasprit Bumrah can skip",
@@ -112,16 +84,44 @@
       }
     },
     {
-      "id": "8A",
-      "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "VIRENDER",
-      "clue": "Former Indian cricket star whose youngest son topped tournament bowling charts (first name)",
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "KOHLI",
+      "clue": "Star batter who confirmed the 2027 ODI World Cup will be his last (last name)",
       "topic": "sports",
       "source": {
-        "title": "Vedant Sehwag dominates in Cooch Behar Trophy 2026-27: How did Ex-India star Virender Sehwag's youngest son perform?",
-        "url": "https://www.livemint.com/sports/cricket-news/vedant-sehwag-dominates-in-cooch-behar-trophy-2026-27-how-did-ex-india-star-virender-sehwags-youngest-son-perform-11798626929295.html",
+        "title": "'I don't think they have the team to reach or win the final': Badrinath on India's chances at 2027 World Cup",
+        "url": "https://indianexpress.com/article/sports/cricket/subramaniam-badrinath-india-2027-odi-world-cup-semi-final-prediction-virat-kohli-11027420",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "YASH",
+      "clue": "Actor portraying Ravana in Nitesh Tiwari's Rs 1900 crore grosser",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana grosses ₹1,900 cr, still trails its reported budget - Bollywood Chronicle",
+        "url": "https://bollywoodchronicle.com/ramayana-part-1-box-office-budget",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "AXARPATEL",
+      "clue": "Left-arm spinner who set a record for most T20I wickets by a spinner in 2026 (4,5)",
+      "topic": "sports",
+      "source": {
+        "title": "Arshdeep Singh & Gurnoor Brar Top Indian Bowlers",
+        "url": "https://www.bhaskarenglish.in/sports/cricket/news/arshdeep-singh-gurnoor-brar-top-india-bowlers-2026-stats-140141396.html",
         "published_date": "2026-12-30"
       }
     }
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "TANDON"
+          "word": "2A",
+          "guess": "RMADHAVAN"
         },
         {
           "word": "3D",
-          "guess": "VIJAY"
-        },
-        {
-          "word": "4D",
-          "guess": "ZERO"
-        },
-        {
-          "word": "7A",
-          "guess": "ASHWIN"
-        },
-        {
-          "word": "8A",
-          "guess": "VIRENDER"
-        },
-        {
-          "word": "2D",
-          "guess": ""
+          "guess": "MODI"
         },
         {
           "word": "5D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "6D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "8A",
+          "guess": "AXARPATEL"
+        },
+        {
+          "word": "1D",
+          "guess": "TAMILNADU"
+        },
+        {
+          "word": "4A",
           "guess": ""
         },
         {
-          "word": "6A",
+          "word": "7D",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 5
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "TANDON"
+          "guess": "TAMILNADU"
         },
         {
-          "word": "2D",
-          "guess": "ARYANKHAN"
+          "word": "2A",
+          "guess": "RMADHAVAN"
         },
         {
           "word": "3D",
-          "guess": "VIJAY"
+          "guess": "MODI"
         },
         {
-          "word": "4D",
-          "guess": "ZERO"
-        },
-        {
-          "word": "6A",
-          "guess": "DURGAPUJA"
-        },
-        {
-          "word": "7A",
-          "guess": "ASHWIN"
-        },
-        {
-          "word": "8A",
-          "guess": "VIRENDER"
+          "word": "4A",
+          "guess": "DELHI"
         },
         {
           "word": "5D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "6D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "7D",
+          "guess": "YASH"
+        },
+        {
+          "word": "8A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "TANDON"
+          "guess": "TAMILNADU"
         },
         {
-          "word": "2D",
-          "guess": "ARYANKHAN"
+          "word": "2A",
+          "guess": "RMADHAVAN"
         },
         {
           "word": "3D",
-          "guess": "VIJAY"
+          "guess": "MODI"
         },
         {
-          "word": "4D",
-          "guess": "ZERO"
-        },
-        {
-          "word": "5D",
+          "word": "4A",
           "guess": "DUBAI"
         },
         {
-          "word": "7A",
-          "guess": "ASHWIN"
+          "word": "5D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "6D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "7D",
+          "guess": ""
         },
         {
           "word": "8A",
-          "guess": "VIRENDER"
-        },
-        {
-          "word": "6A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     }
   ]
 }

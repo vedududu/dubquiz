@@ -2,38 +2,24 @@
   "puzzle_id": "round-3",
   "news_date": "2026-12-28",
   "grid": [
-    "#####IYER",
-    "######O##",
-    "D###K#G##",
-    "E#KOHLI##",
-    "L#I#A####",
-    "HASINA###",
-    "I#H######",
-    "#LAKHIA##",
-    "##N######"
+    "#####Y##K",
+    "##I#KOHLI",
+    "##Y##G##N",
+    "#DELHI##G",
+    "##R#A####",
+    "####SARA#",
+    "####I####",
+    "#AHAN####",
+    "####A####"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
-      "row": 1,
-      "col": 6,
-      "answer": "IYER",
-      "clue": "Skipper who called the Pune crowd support tremendous after a series clean sweep. (last name)",
-      "topic": "sports",
-      "source": {
-        "title": "'It was tremendous': Shreyas Iyer opens up as India complete T20I series clean sweep against Sri Lanka",
-        "url": "https://www.indiatvnews.com/sports/cricket/it-was-tremendous-shreyas-iyer-opens-up-as-india-complete-t20i-series-clean-sweep-against-sri-lanka-2026-12-28-1063028",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "2D",
+      "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 7,
+      "col": 6,
       "answer": "YOGI",
-      "clue": "Chief Minister Adityanath promising universal health coverage for all state residents. (first name)",
+      "clue": "Chief minister who announced universal five-lakh-rupee health coverage across Uttar Pradesh. (first name)",
       "topic": "current_affairs",
       "source": {
         "title": "Yogi Adityanath’s big Ayushman Bharat push: ₹5 lakh cover for all UP residents, family-size cap to end; check details",
@@ -42,26 +28,12 @@
       }
     },
     {
-      "id": "3D",
+      "id": "2D",
       "direction": "down",
-      "row": 3,
-      "col": 1,
-      "answer": "DELHI",
-      "clue": "Capital city waking up to morning rain showers and very poor air quality.",
-      "topic": "other",
-      "source": {
-        "title": "Delhi wakes up to light rain, air quality 'very poor'; IMD issues yellow alert - CNBC TV18",
-        "url": "https://www.cnbctv18.com/india/environment/delhi-wakes-up-to-light-rain-air-quality-very-poor-imd-issues-yellow-alert-20061326.htm",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 5,
-      "answer": "KHAN",
-      "clue": "Bollywood superstar whose film King removed a festival scene following widespread protests. (last name)",
+      "row": 1,
+      "col": 9,
+      "answer": "KING",
+      "clue": "Bollywood film starring Shah Rukh Khan that sparked backlash over a festival scene.",
       "topic": "entertainment",
       "source": {
         "title": "Bollywood Film ‘King’ Sparks Religious Backlash; Star Shah Rukh Khan Gives Response - NewsBreak",
@@ -70,12 +42,26 @@
       }
     },
     {
-      "id": "5A",
-      "direction": "across",
-      "row": 4,
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
       "col": 3,
+      "answer": "IYER",
+      "clue": "India skipper who opened up about a tremendous T20I series clean sweep. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "'It was tremendous': Shreyas Iyer opens up as India complete T20I series clean sweep against Sri Lanka",
+        "url": "https://www.indiatvnews.com/sports/cricket/it-was-tremendous-shreyas-iyer-opens-up-as-india-complete-t20i-series-clean-sweep-against-sri-lanka-2026-12-28-1063028",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
       "answer": "KOHLI",
-      "clue": "Former captain whose name chanted by spectators irked the current head coach. (last name)",
+      "clue": "Former captain whose name was chanted by fans outside the dressing room. (last name)",
       "topic": "sports",
       "source": {
         "title": "Gautam Gambhir gets irked again by 'Kohli-Kohli\" chants in 3rd IND vs SL T20I; video goes viral",
@@ -84,26 +70,26 @@
       }
     },
     {
-      "id": "5D",
-      "direction": "down",
+      "id": "5A",
+      "direction": "across",
       "row": 4,
-      "col": 3,
-      "answer": "KISHAN",
-      "clue": "Wicketkeeper batter who amassed 1,358 runs in his record-breaking comeback year. (last name)",
-      "topic": "sports",
+      "col": 2,
+      "answer": "DELHI",
+      "clue": "National capital that woke up to light morning rain and poor air.",
+      "topic": "other",
       "source": {
-        "title": "India's record-breaking 2026 in T20 Internationals: A look at Men in Blue's stunning records in shortest format",
-        "url": "https://www.livemint.com/sports/cricket-news/indias-record-breaking-2026-in-t20-internationals-a-look-at-men-in-blues-stunning-records-in-shortest-format-11798475778446.html",
+        "title": "Delhi wakes up to light rain, air quality 'very poor'; IMD issues yellow alert - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/environment/delhi-wakes-up-to-light-rain-air-quality-very-poor-imd-issues-yellow-alert-20061326.htm",
         "published_date": "2026-12-28"
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 1,
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
       "answer": "HASINA",
-      "clue": "Former premier turned back at the land border during an uncoordinated crossing attempt. (last name)",
+      "clue": "Former premier turned back at the Petrapole border after attempting to return home. (last name)",
       "topic": "current_affairs",
       "source": {
         "title": "Sheikh Hasina acted on her own, says India after border turn-back; cites ‘legitimate precautions’",
@@ -114,14 +100,28 @@
     {
       "id": "7A",
       "direction": "across",
-      "row": 8,
-      "col": 2,
-      "answer": "LAKHIA",
-      "clue": "Maatrubhumi director who called the film's box-office failure a lesson to live with. (last name)",
+      "row": 6,
+      "col": 5,
+      "answer": "SARA",
+      "clue": "Actress who purchased her first home and celebrated with a housewarming pooja. (first name)",
       "topic": "entertainment",
       "source": {
-        "title": "Maatrubhumi director Apoorva Lakhia REACTS to Salman Khan-starrer’s box-office failure: “It’s a lesson one learns to live with” : Bollywood News - Bollywood Hungama",
-        "url": "https://www.bollywoodhungama.com/news/features/maatrubhumi-director-apoorva-lakhia-reacts-to-salman-khan-starrers-box-office-failure-its-a-lesson-one-learns-to-live-with",
+        "title": "Sara Ali Khan buys her first home; shares glimpses of Griha Pravesh with Amrita Singh : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/sara-ali-khan-buys-her-first-home-shares-glimpses-of-griha-pravesh-with-amrita-singh",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "AHAN",
+      "clue": "Actor shown holding a fiery weapon on a rugged birthday poster. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sanki makers drop new poster featuring Ahan Shetty in rugged avatar amid smoke and destruction on his birthday : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/sanki-makers-drop-new-poster-featuring-ahan-shetty-in-rugged-avatar-amid-smoke-and-destruction-on-his-birthday",
         "published_date": "2026-12-28"
       }
     }
@@ -131,36 +131,36 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "IYER"
-        },
-        {
-          "word": "2D",
+          "word": "1D",
           "guess": "YOGI"
         },
         {
+          "word": "2D",
+          "guess": "KING"
+        },
+        {
           "word": "3D",
-          "guess": "DELHI"
+          "guess": "IYER"
         },
         {
-          "word": "4D",
-          "guess": "KHAN"
-        },
-        {
-          "word": "5A",
+          "word": "4A",
           "guess": "KOHLI"
         },
         {
-          "word": "5D",
-          "guess": "KISHAN"
+          "word": "5A",
+          "guess": "DELHI"
         },
         {
-          "word": "6A",
+          "word": "6D",
           "guess": "HASINA"
         },
         {
           "word": "7A",
-          "guess": "LAKHIA"
+          "guess": "SARA"
+        },
+        {
+          "word": "8A",
+          "guess": "AHAN"
         }
       ],
       "gave_up": false,
@@ -170,79 +170,79 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "IYER"
-        },
-        {
-          "word": "2D",
+          "word": "1D",
           "guess": "YOGI"
         },
         {
+          "word": "2D",
+          "guess": "KING"
+        },
+        {
           "word": "3D",
+          "guess": "IYER"
+        },
+        {
+          "word": "4A",
+          "guess": "VIRAL"
+        },
+        {
+          "word": "5A",
           "guess": "DELHI"
         },
         {
-          "word": "4D",
-          "guess": "KHAN"
-        },
-        {
-          "word": "6A",
+          "word": "6D",
           "guess": "HASINA"
         },
         {
           "word": "7A",
-          "guess": "LAKHIA"
+          "guess": "SARA"
         },
         {
-          "word": "5A",
-          "guess": ""
-        },
-        {
-          "word": "5D",
-          "guess": ""
+          "word": "8A",
+          "guess": "AHAN"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "2D",
+          "word": "1D",
           "guess": "YOGI"
         },
         {
+          "word": "2D",
+          "guess": "KING"
+        },
+        {
           "word": "3D",
+          "guess": "IYER"
+        },
+        {
+          "word": "4A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5A",
           "guess": "DELHI"
         },
         {
-          "word": "4D",
-          "guess": "KHAN"
-        },
-        {
-          "word": "6A",
+          "word": "6D",
           "guess": "HASINA"
         },
         {
           "word": "7A",
-          "guess": "LAKHIA"
+          "guess": "SARA"
         },
         {
-          "word": "1A",
-          "guess": ""
-        },
-        {
-          "word": "5A",
-          "guess": ""
-        },
-        {
-          "word": "5D",
-          "guess": ""
+          "word": "8A",
+          "guess": "AHAN"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 8
     }
   ]
 }
