@@ -159,8 +159,9 @@ def name_hint(answer, person, name_part, text):
     return ""
 
 
-def find_problem(parts, clue, story, used):
-    """Return what is wrong with a word idea, or None if it follows every rule."""
+def find_problem(parts, clue, story, used, person=""):
+    """Return what is wrong with a word idea, or None if it follows every rule. person is the full
+    name of the person the answer belongs to, if the AI gave one."""
     answer = "".join(parts)
     if not story:
         return "unknown story"
@@ -177,7 +178,8 @@ def find_problem(parts, clue, story, used):
     if answer in "".join(words_in(clue)) or any(len(p) >= 3 and p in words_in(clue) for p in parts):
         return "clue contains the answer"
     if len(parts) == 1:
-        given_away = rest_of_name(answer, story["text"]) & set(words_in(clue))
+        full_name = {w for w in words_in(person) if len(w) >= 3} if answer in words_in(person) else set()
+        given_away = (rest_of_name(answer, story["text"]) | full_name - {answer} - JOB_TITLES) & set(words_in(clue))
         if given_away:
             return f"clue gives away the name with {', '.join(sorted(given_away))}"
     if not (appears_in(parts, story["title"]) or appears_in(parts, story["text"])):
@@ -192,7 +194,8 @@ def check_words(ideas, stories):
         parts = words_in(idea["answer"])
         clue = HINT.sub("", idea["clue"].strip())
         story = by_id.get(idea["story_id"])
-        problem = "not a proper name" if idea.get("kind") == "not_a_proper_name" else find_problem(parts, clue, story, used)
+        problem = "not a proper name" if idea.get("kind") == "not_a_proper_name" else find_problem(
+            parts, clue, story, used, idea.get("person", ""))
         if problem:
             rejected.append(f"{' '.join(parts)}: {problem}")
             continue

@@ -24,6 +24,7 @@ HERE = Path(__file__).parent
 load_dotenv(HERE / ".env")
 INDIA_TIME = timezone(timedelta(hours=5, minutes=30))
 MIN_WORDS = 120          # shorter pages are usually photo captions or score cards
+SHORTEST_HEADLINE = 4    # words
 RESULTS_PER_SEARCH = 20
 WORDS_PER_STORY = 700     # how much of each article the AI writer and reviewer read
 
@@ -190,7 +191,10 @@ def publisher_date(url):
 
 def clean_title(title):
     title = re.sub(r"\s+", " ", title or "").strip()
-    title = re.split(r"\s+\|\s+", title)[0]                       # "Headline | Site name"
+    # "Headline | Site name" keeps the first part. If that is only a label, such as "Watch | Dal Lake
+    # freezes", the real headline comes next, so we keep both: "Watch: Dal Lake freezes".
+    first, *rest = re.split(r"\s+\|\s+", title)
+    title = f"{first}: {rest[0]}" if rest and len(first.split()) < SHORTEST_HEADLINE else first
     return re.sub(r"\s+[-–]\s+(?:The |Times |India |NDTV|News18|Hindustan)[\w .]*$", "", title).strip()
 
 
@@ -247,6 +251,9 @@ def tidy(raw, day):
         if item.get("page_date") != str(day):
             dropped["publisher's page shows another date" if item.get("page_date")
                     else "could not confirm the date"] += 1
+            continue
+        if len(title.split()) < 2:                       # only the site's name, such as "Medium"
+            dropped["no real headline"] += 1
             continue
         if re.search(r"[\u0900-\u0DFF]", title):
             dropped["not in English"] += 1
