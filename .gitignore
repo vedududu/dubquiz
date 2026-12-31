@@ -1,0 +1,13 @@
+# Secrets: never save API keys to git
+.env
+
+# Python's private toolbox and temporary files
+.venv/
+__pycache__/
+*.pyc
+
+# Windows folder settings
+desktop.ini
+
+# Private planning notes
+claude-code-prompt-crossword.md
