@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-24",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#########",
+    "#P#BARVE#",
+    "#A#H####H",
+    "#R#U##K#O",
+    "#R#MODI#L",
+    "GOPI##S#I",
+    "#T####H#D",
+    "####XHAKA",
+    "######N#Y"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "PARROT",
+      "clue": "Bird word used in the double grade classification for high-quality export seeds.",
+      "topic": "other",
+      "source": {
+        "title": "Coriander Prices Fall in India, 24 Dec 2026: EUR 1.98/kg FOB",
+        "url": "https://commodity-board.com/coriander-prices-fall-in-india-as-sowing-expands-for-2027-crop",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "BARVE",
+      "clue": "Tumbbad director reportedly preparing an ambitious creature horror film. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Janhvi Kapoor and Nitanshi Goel come together for Rahi Anil Barve’s horror film? Here’s what we know! : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/janhvi-kapoor-and-nitanshi-goel-come-together-for-rahi-anil-barves-horror-film-heres-what-we-know",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "BHUMI",
+      "clue": "Actress who called her romantic comedy journey on Netflix one that healed her. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bhumi Pednekkar calls Adhure Hum Adhure Tum a journey that “healed” her as film starts streaming on Netflix : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/bhumi-pednekkar-calls-adhure-hum-adhure-tum-a-journey-that-healed-her-as-film-starts-streaming-on-netflix",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "HOLIDAY",
+      "clue": "Opposition demand ruled out by the government for Christmas Eve.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Parliament to adjourn early today after GST bill business, rules out Christmas eve holiday - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/politics/parliament-to-adjourn-early-today-after-gst-bill-business-rules-out-christmas-eve-holiday-20059934.htm",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "KISHAN",
+      "clue": "Wicketkeeper-batter who battled pain to score 82 in the series-clinching win. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Ishan Kishan battles pain, scores record-breaking 82 to power India to series-clinching 30-run win over Sri Lanka",
+        "url": "https://www.tribuneindia.com/news/cricket/2nd-t20i-sri-lanka-win-toss-opt-to-bowl-against-india",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "MODI",
+      "clue": "Prime Minister who criticised a rival leader over traitor remarks against allies. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘My way or the highway won’t work’: Modi takes dig at Rahul Gandhi over ‘traitor’ remark against allies",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/24/my-way-or-the-highway-wont-work-modi-takes-dig-at-rahul-gandhi-over-traitor-remark-against-allies",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "GOPI",
+      "clue": "Intelligence agent character portrayed in the 2018 spy thriller Goodachari.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Adivi Sesh hints at March 25, 2027 release for G2 in cryptic post : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/south-cinema/adivi-sesh-hints-at-march-25-2027-release-for-g2-in-cryptic-post",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "XHAKA",
+      "clue": "Sunderland captain ruled out of the Old Trafford clash due to a calf injury. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United receive huge team news boost ahead of Premier League clash - Manchester Evening News",
+        "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-receive-huge-team-35101681",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BARVE"
+        },
+        {
+          "word": "2D",
+          "guess": "BHUMI"
+        },
+        {
+          "word": "3D",
+          "guess": "HOLIDAY"
+        },
+        {
+          "word": "4D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": "XHAKA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BARVE"
+        },
+        {
+          "word": "2D",
+          "guess": "BHUMI"
+        },
+        {
+          "word": "3D",
+          "guess": "HOLIDAY"
+        },
+        {
+          "word": "4D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "6A",
+          "guess": "GOPI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BARVE"
+        },
+        {
+          "word": "2D",
+          "guess": "BHUMI"
+        },
+        {
+          "word": "3D",
+          "guess": "HOLIDAY"
+        },
+        {
+          "word": "4D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
