@@ -16,6 +16,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
+import ai
 import creator
 import player
 from check_puzzle import check
@@ -27,6 +28,11 @@ from report_card import CLUE_FAILED, NEVER_READ, TARGET, report_card
 
 HERE = Path(__file__).parent
 UNSEEN_DAYS = ["2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+# What happened during the test, so that nothing is hidden. It goes into the results file.
+UNSEEN_NOTE = ("The test first stopped at a free daily limit. By then Gemini had been busy, so the finished creator's puzzles for 22 and "
+               "23 December came from the weaker backup model, while the other creator had the main one. That was not a fair race, so "
+               "those two were made again and only the main model is used for both creators. The first 22 December puzzle had scored "
+               "5 / 3 / 4, and the 23 December one had not been played.")
 
 
 def learning_run():
@@ -118,12 +124,16 @@ def run_unseen():
     fingerprint, notebook = learning["fingerprint"], learned[-1]["notebook_after"]
     if set(UNSEEN_DAYS) & set(learning["days"]):
         raise SystemExit("These days were used for learning, so they are not unseen.")
+    ai.MODELS = ai.MODELS[:1]                     # both creators get the main model; if it is busy we wait for it
     results = {"learned": [], "never-learned": []}
     for i, day in enumerate(UNSEEN_DAYS):
         both = [("learned", notebook), ("never-learned", START)]
         # They take turns to go first, so a slow or busy hour at the AI service cannot favour one of them.
         for label, book in both if i % 2 == 0 else both[::-1]:
-            results[label].append(make_and_play(f"unseen-{label}-{day}", day, book, fingerprint))
+            done = make_and_play(f"unseen-{label}-{day}", day, book, fingerprint)
+            if done["notes"]["model"] != ai.MODELS[0]:
+                raise SystemExit(f"{done['name']} was written by {done['notes']['model']}, so the test would not be fair.")
+            results[label].append(done)
         a, b = results["learned"], results["never-learned"]
         rows = [f"| {x['day']} | {' / '.join(map(str, scores(x)))} | {' / '.join(map(str, scores(y)))} | "
                 f"{headline_count(x)} | {headline_count(y)} |" for x, y in zip(a, b)]
@@ -131,7 +141,7 @@ def run_unseen():
             "# Is the finished creator better on new days?", "",
             "Written by `baseline.py --unseen`. The finished creator uses the notebook from the end of the 5 learning rounds. "
             f"The other starts with an empty one. Same code (fingerprint `{fingerprint}`), same news and same three fans. "
-            "None of these days was used for learning, and the days and the measure below were fixed before the test was run.", "",
+            "None of these days was used for learning, and the days and the measure below were fixed before the test was run.", "", UNSEEN_NOTE, "",
             f"Scores are words solved out of 8: {' / '.join(FANS.values())}. Target: {TARGET[0]} or {TARGET[1]}.", "",
             "| News day | Finished creator | Never learns | Headline words, finished | Headline words, never learns |", "|---|---|---|---|---|", *rows, "",
             f"## After {len(a)} of {len(UNSEEN_DAYS)} days", "", *summary(a, b)]))
