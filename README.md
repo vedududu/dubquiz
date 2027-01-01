@@ -134,6 +134,8 @@ All three files are written by the code.
 - **[comparison.md](results/comparison.md): the same days, with a creator that never learns.** Over rounds 2 to 5 this was a tie. The creator that never learns was usually too hard, while ours was still learning and made round 3 too easy.
 - **[unseen_test.md](results/unseen_test.md): the finished creator on 4 new days.** This is the table at the top. We fixed the days and the measure before running it.
 
+We also tried a small trained model that picks the clues itself. It came a little closer, but it missed the pass mark we set beforehand, so it is not used here. It is on the [trained-model branch](https://github.com/vedududu/dubquiz/tree/trained-model).
+
 Each test is only 4 puzzles for each creator, and luck alone can move one fan's score by about 1 word.
 
 We ran the 5 rounds twice. The first run showed two bugs: a clue that gave away part of a name, and headlines that were cut short. We fixed them and started again from round 1. The first run's results are [in the history](https://github.com/vedududu/dubquiz/tree/3c55591).
