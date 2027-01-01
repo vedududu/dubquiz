@@ -13,6 +13,8 @@ The target is a puzzle where each fan solves 5 or 6 of the 8 words.
 
 It came closer on 3 of the 4 days. That is good evidence, not proof: see [Results](#results).
 
+**The 3 final puzzles** are in [puzzles/final](puzzles/final), made from the news of 10 December, 20 December and 1 January. 8 of their 9 scores are on target. The [one-page summary](SUMMARY.md) covers the choices, the results and the weak spots.
+
 ## Look at it without any keys
 
 You need Python 3.12.
@@ -36,7 +38,7 @@ Then open http://localhost:8501. It only reads saved files, so it costs nothing.
 Check a puzzle file with the official checker:
 
 ```
-python check_puzzle.py puzzles/round-5.json
+python check_puzzle.py puzzles/final/final-1.json
 ```
 
 ## Run the agents yourself
@@ -70,9 +72,9 @@ Your scores will differ from ours, because the AI writes new clues each time.
 
 | Command | What it does |
 |---|---|
-| `python baseline.py` | Makes puzzles for the same days with a creator that never learns, and compares the two. Run `learn.py` first. |
-| `python baseline.py --unseen` | Compares the finished creator with the one that never learns, on 4 days not used for learning. Run `learn.py` first. |
-| `python final_run.py 2026-12-21 2026-12-31` | Makes the final puzzles with the finished creator. It refuses days that were used for learning or testing. |
+| `python tests/baseline.py` | Makes puzzles for the same days with a creator that never learns, and compares the two. Run `learn.py` first. |
+| `python tests/baseline.py --unseen` | Compares the finished creator with the one that never learns, on 4 days not used for learning. Run `learn.py` first. |
+| `python final_run.py 2026-12-10 2026-12-20` | Makes the final puzzles with the finished creator. It refuses days that were used for learning or testing. If Tavily has too little real news for a day, it uses You.com, which needs `YOU_API_KEY`. |
 | `python creator.py 2026-12-30` | Makes one puzzle for one day, without the notebook |
 | `python player.py puzzles/draft-2026-12-30.json` | Lets the three fans play that puzzle |
 | `python report_card.py puzzles/draft-2026-12-30.json` | Shows what each fan missed, and why |
@@ -93,25 +95,44 @@ Your scores will differ from ours, because the AI writes new clues each time.
 
 Both go into `notebook.json`, which the creator reads before the next puzzle.
 
-| File | Job |
+## Where everything is
+
+The code files sit in the main folder, in the order they run:
+
+| Step | File | Job |
+|---|---|---|
+| 1. News | `news_fetcher.py` | Downloads one day's news and checks each story's date |
+| | `edition.py` | Picks the day's stories, shared by the creator and the fans |
+| 2. Creator | `creator.py` | Writes the clues |
+| | `clue_reviewer.py` | Checks every clue against its article |
+| | `grid_maker.py` | Fits 8 connected words into the grid |
+| 3. Player | `player.py` | The three fans and their give-up rules |
+| 4. Learning | `report_card.py` | Finds out why words were missed |
+| | `notebook.py` | Turns that into changes for the next puzzle |
+| | **`learn.py`** | **The one command: runs steps 1 to 4 for 5 rounds** |
+| 5. Final | `final_run.py` | The final puzzles, from days the creator has never seen |
+| Helpers | `ai.py` | Talks to Gemini and Groq, and saves every answer |
+| | `check_puzzle.py` | The official checker |
+| | `play_screen.py` | The page that shows the puzzles |
+
+| Folder or file | What is in it |
 |---|---|
-| `learn.py` | The one command: 5 rounds and the improvement log |
-| `news_fetcher.py`, `edition.py` | Fetch the news and pick the day's stories |
-| `creator.py`, `clue_reviewer.py`, `grid_maker.py` | Write clues, check them, fit the grid |
-| `player.py` | The three fans and their give-up rules |
-| `report_card.py`, `notebook.py` | Find out why words were missed, and learn from it |
-| `baseline.py` | The comparison with a creator that never learns |
-| `final_run.py` | The final puzzles, from days the creator has never seen |
-| `ai.py` | Talks to Gemini and Groq, and saves every answer |
-| `play_screen.py` | The page that shows the puzzles |
+| `puzzles/final/` | **The 3 final puzzles** |
+| `puzzles/` | The 5 puzzles from the learning rounds |
+| `puzzles/tests/` | Puzzles made only for the two comparisons |
+| `tests/` | `baseline.py` compares with a creator that never learns. `replay_test.py` checks that the fans' scores are steady. |
+| `results/` | The reports of the two comparisons |
+| `improvement_log.md`, `notebook.json` | What `learn.py` writes: the log, and what the creator has learned |
+
+The code is not split into folders on purpose. `learn.py` takes a fingerprint of 11 files to prove that the same code ran in every round, and the improvement log shows it. Moving those files would mean editing them, and the fingerprint would no longer match.
 
 ## Results
 
 All three files are written by the code.
 
 - **[improvement_log.md](improvement_log.md): the 5 learning rounds.** Scores went from 5 / 3 / 6 in round 1 to 6 / 6 / 6 in round 5, with a puzzle that was too easy in round 3 on the way.
-- **[comparison.md](comparison.md): the same days, with a creator that never learns.** Over rounds 2 to 5 this was a tie. The creator that never learns was usually too hard, while ours was still learning and made round 3 too easy.
-- **[unseen_test.md](unseen_test.md): the finished creator on 4 new days.** This is the table at the top. We fixed the days and the measure before running it.
+- **[comparison.md](results/comparison.md): the same days, with a creator that never learns.** Over rounds 2 to 5 this was a tie. The creator that never learns was usually too hard, while ours was still learning and made round 3 too easy.
+- **[unseen_test.md](results/unseen_test.md): the finished creator on 4 new days.** This is the table at the top. We fixed the days and the measure before running it.
 
 Each test is only 4 puzzles for each creator, and luck alone can move one fan's score by about 1 word.
 

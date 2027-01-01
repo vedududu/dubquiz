@@ -10,9 +10,7 @@ __pycache__/
 desktop.ini
 
 # Private planning notes
-claude-code-prompt-crossword.md
-REVIEW_NOTES.md
-dubdub AI intern assignment*.pdf
+private/
 
 # Saved news (full articles belong to their publishers, so they stay on this laptop)
 cache/

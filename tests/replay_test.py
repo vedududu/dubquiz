@@ -1,6 +1,6 @@
 """Checks that the players are steady: they play the same puzzles again, and we compare the scores.
 
-Run it:   python replay_test.py puzzles/draft-2026-12-28.json puzzles/draft-2026-12-29.json
+Run it:   python tests/replay_test.py puzzles/draft-2026-12-28.json puzzles/draft-2026-12-29.json
 
 If scores jump around when nothing has changed, the creator would be learning from luck.
   Replay 1: everything is exactly the same.
@@ -12,6 +12,9 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
+
+HERE = Path(__file__).parent.parent               # the project folder
+sys.path.insert(0, str(HERE))                     # so that this script finds the modules there
 
 import player
 from edition import make_edition

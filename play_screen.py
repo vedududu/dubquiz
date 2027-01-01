@@ -96,14 +96,15 @@ def main():
     st.set_page_config(page_title="News crossword", layout="wide")
     st.html(STYLE)
     st.title("How the three fans played")
-    files = sorted((HERE / "puzzles").glob("*.json"))
+    # The final puzzles first, then the learning rounds, then the ones made for tests.
+    files = sorted((HERE / "puzzles").rglob("*.json"), key=lambda f: ({"final": 0, "puzzles": 1}.get(f.parent.name, 2), f.stem))
     if not files:
         st.info("No puzzles yet. Make one with: python creator.py 2026-12-30")
         return
     puzzles = {f.stem: read(f) for f in files}
     names = list(puzzles)
     played = [n for n in names if any(p["attempts"] for p in puzzles[n]["plays"])]
-    name = st.selectbox("Puzzle", names, index=names.index(played[-1]) if played else 0,
+    name = st.selectbox("Puzzle", names, index=names.index(played[0]) if played else 0,
                         format_func=lambda n: n if n in played else f"{n} (not played yet)")
     puzzle = puzzles[name]
     plays = {p["persona"]: p for p in puzzle["plays"]}

@@ -1,20 +1,23 @@
 """Is the learning real? This makes puzzles for the same news days with a creator that never learns.
 
-Run it after learn.py:   python baseline.py
-Result:                  comparison.md (both creators side by side) and puzzles/baseline-2.json to baseline-5.json
+Run it after learn.py:   python tests/baseline.py
+Result:                  results/comparison.md (both creators side by side) and puzzles/tests/baseline-2.json to 5
 
 Everything is the same for both creators: the code, the news, the fans and the AI models. The only
 difference is the notebook. This creator starts every round with the empty one. Before learning starts
 the two are the same creator, so round 1 is shared and the comparison covers the rounds after it.
 
-Then:    python baseline.py --unseen
-Result:  unseen_test.md: the finished creator against the one that never learns, on 4 days neither has seen.
+Then:    python tests/baseline.py --unseen
+Result:  results/unseen_test.md: the finished creator against the one that never learns, on 4 days neither has seen.
 
 If it stops halfway, run it again and it continues from the last finished step.
 """
 import sys
 from datetime import date
 from pathlib import Path
+
+HERE = Path(__file__).parent.parent               # the project folder
+sys.path.insert(0, str(HERE))                     # so that this script finds the modules there
 
 import ai
 import creator
@@ -26,7 +29,6 @@ from news_fetcher import get_news
 from notebook import START
 from report_card import CLUE_FAILED, NEVER_READ, TARGET, report_card
 
-HERE = Path(__file__).parent
 UNSEEN_DAYS = ["2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
 # What happened during the test, so that nothing is hidden. It goes into the results file.
 UNSEEN_NOTE = ("The test first stopped at a free daily limit. By then Gemini had been busy, so the finished creator's puzzles for 22 and "
@@ -48,7 +50,7 @@ def learning_run():
     return run, rounds
 
 
-def make_and_play(name, day, notebook, fingerprint):
+def make_and_play(name, day, notebook, fingerprint, folder="tests"):
     """One puzzle by a creator with this notebook, played by the same three fans. Each finished step is saved."""
     file = HERE / "cache" / "baseline" / f"{name}-{fingerprint}.json"
     done = read(file) or {"name": name, "day": day, "notebook": notebook}
@@ -66,7 +68,7 @@ def make_and_play(name, day, notebook, fingerprint):
         if problems:
             raise SystemExit(f"{name} does not pass the official checker: {problems}")
         done["report_card"] = report_card(done["puzzle"], done["notes"]["found_in"], edition)
-        save(HERE / "puzzles" / f"{name}.json", done["puzzle"])
+        save(HERE / "puzzles" / folder / f"{name}.json", done["puzzle"])
         save(HERE / "cache" / "ideas" / f"{name}.json", done["notes"])
         save(HERE / "cache" / "plays" / f"{name}.json", done["play_notes"])
         save(file, done)
@@ -106,14 +108,14 @@ def write_comparison(learned, plain, fingerprint):
            "| Round | News day | Learns | Never learns | Headline words, learns | Headline words, never learns |", "|---|---|---|---|---|---|", *rows, "",
            "Round 1 is the same puzzle for both, because nothing has been learned yet.", "",
            f"## Rounds 2 to {len(learned)}", "", *summary(learned[1:], plain[1:])]
-    save(HERE / "comparison.md", "\n".join(out))
+    save(HERE / "results" / "comparison.md", "\n".join(out))
 
 
 def run():
     learning, learned = learning_run()
     plain = [learned[0]] + [make_and_play(f"baseline-{n}", day, START, learning["fingerprint"]) for n, day in enumerate(learning["days"][1:], 2)]
     write_comparison(learned, plain, learning["fingerprint"])
-    print("\nFinished. Read comparison.md")
+    print("\nFinished. Read results/comparison.md")
     return learned, plain
 
 
@@ -137,7 +139,7 @@ def run_unseen():
         a, b = results["learned"], results["never-learned"]
         rows = [f"| {x['day']} | {' / '.join(map(str, scores(x)))} | {' / '.join(map(str, scores(y)))} | "
                 f"{headline_count(x)} | {headline_count(y)} |" for x, y in zip(a, b)]
-        save(HERE / "unseen_test.md", "\n".join([
+        save(HERE / "results" / "unseen_test.md", "\n".join([
             "# Is the finished creator better on new days?", "",
             "Written by `baseline.py --unseen`. The finished creator uses the notebook from the end of the 5 learning rounds. "
             f"The other starts with an empty one. Same code (fingerprint `{fingerprint}`), same news and same three fans. "
@@ -145,12 +147,12 @@ def run_unseen():
             f"Scores are words solved out of 8: {' / '.join(FANS.values())}. Target: {TARGET[0]} or {TARGET[1]}.", "",
             "| News day | Finished creator | Never learns | Headline words, finished | Headline words, never learns |", "|---|---|---|---|---|", *rows, "",
             f"## After {len(a)} of {len(UNSEEN_DAYS)} days", "", *summary(a, b)]))
-    print("\nFinished. Read unseen_test.md")
+    print("\nFinished. Read results/unseen_test.md")
     return results
 
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     if sys.argv[1:] not in ([], ["--unseen"]):
-        sys.exit("Run it like this: python baseline.py   or   python baseline.py --unseen")
+        sys.exit("Run it like this: python tests/baseline.py   or   python tests/baseline.py --unseen")
     run_unseen() if "--unseen" in sys.argv else run()

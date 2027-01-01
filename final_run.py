@@ -2,7 +2,7 @@
 
 Run it with one to three days, in the order of the puzzles:
     python final_run.py 2026-12-10 2026-12-20 2027-01-01
-Result:  puzzles/final-1.json, final-2.json and final-3.json, each played by the three fans
+Result:  puzzles/final/final-1.json, final-2.json and final-3.json, each played by the three fans
 
 The notebook is only read here. Nothing is learned from these puzzles. You can start with one or two days
 and add the next later: finished puzzles are kept as they are.
@@ -21,11 +21,11 @@ import requests
 from google.genai import errors, types
 
 import ai
-from baseline import HERE, UNSEEN_DAYS, make_and_play
 from creator import show
 from edition import make_edition
 from learn import ROUND_DAYS, code_fingerprint, read, save
 from news_fetcher import INDIA_TIME, get_news
+from tests.baseline import HERE, UNSEEN_DAYS, make_and_play
 
 # ---------- Which Gemini key to use: free keys in turn, the paid key only when all of them are used up ----------
 
@@ -181,10 +181,10 @@ def run(days):
             raise SystemExit(f"{name} was already made from the news of {earlier['day']}, not {day}.")
         if not earlier:
             prepare_news(day)
-        done = make_and_play(name, day, notebook, fingerprint)
+        done = make_and_play(name, day, notebook, fingerprint, folder="final")
         show(done["puzzle"], done["notes"])
         puzzles.append(done)
-    print("\nFinished:", ", ".join(f"puzzles/final-{n}.json" for n in range(1, len(days) + 1)))
+    print("\nFinished:", ", ".join(f"puzzles/final/final-{n}.json" for n in range(1, len(days) + 1)))
     return puzzles
 
 
