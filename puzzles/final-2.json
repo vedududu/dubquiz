@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-20",
+  "grid": [
+    "###S#GILL",
+    "#SHAH###O",
+    "#R#R####R",
+    "#I#M##P#D",
+    "#L#ANNU#R",
+    "#A####N#A",
+    "#N####J#M",
+    "#K#SUHANA",
+    "#A####B##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SARMA",
+      "clue": "Assam Chief Minister who seconded the executive resolution on reservation laws. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP adopts resolution on delimitation and women reservation legislation; hails PM Modi, alliance partners",
+        "url": "https://www.deccanherald.com/india/bjp-adopts-resolution-on-delimitation-and-women-reservation-legislation-hails-pm-modi-alliance-partners-4261623",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "GILL",
+      "clue": "Skipper whose unbeaten 172 guided his side to an ODI series triumph. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
+        "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "LORDRAMA",
+      "clue": "Ancient epic deity whose childhood and exile journey are depicted by Ranbir Kapoor. (4,4)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office Day 45: Ranbir Kapoor's Film Suddenly Sees 74% Jump, Eyes Rs 1,500 Crore",
+        "url": "https://www.news18.com/movies/bollywood/ramayana-box-office-day-45-ranbir-kapoors-film-suddenly-sees-74-jump-eyes-rs-1500-crore-ws-l-10475143.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "SHAH",
+      "clue": "Home Minister who addressed the party executive meeting regarding twelve years of governance. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ineffective Opposition biggest challenge during NDA regime, says HM Shah",
+        "url": "https://www.prokerala.com/news/articles/a1851340.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "SRILANKA",
+      "clue": "Island nation against which a star batter extended his record with twelve centuries. (3,5)",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli extends own record with 12th ODI century against Sri Lanka, most by any batter against one opponent",
+        "url": "https://www.livemint.com/sports/cricket-news/virat-kohli-extends-own-record-with-12th-odi-century-against-sri-lanka-most-by-any-batter-against-one-opponent-ind-vs-sl-11797784883936.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "PUNJAB",
+      "clue": "Northern state where free power and cash aid guarantees were promised.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cash aid for women to free power: Mallikarjun Kharge lists Congress's ‘guarantees’ ahead of Punjab assembly elections",
+        "url": "https://www.hindustantimes.com/india-news/mallikarjun-kharg-lists-guarantees-ahead-of-punjab-assembly-elections-manifesto-congress-101797755365154-amp.html",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "ANNU",
+      "clue": "Actor whose birthday gift of a watch altered a writer's career. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rumy Jafry reveals how Annu Kapoor’s birthday gift landed him Bhagyashree’s Paayal; recalls SHOCKING audience reaction: “Iss film ke writer ko ghar mein ghus ke maarna hai” : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/rumy-jafry-reveals-how-annu-kapoors-birthday-gift-landed-him-bhagyashrees-paayal-recalls-shocking-audience-reaction-iss-film-ke-writer-ko-ghar-mein-ghus-ke-maarna-hai",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "SUHANA",
+      "clue": "Actress collaborating on the big screen with her superstar father. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Advance Booking: Shah Rukh Khan Film Sells 2.62 Lakh Tickets, Grosses Rs 10.26 Crore",
+        "url": "https://www.news18.com/movies/bollywood/king-advance-booking-shah-rukh-khan-film-sells-2-62-lakh-tickets-grosses-rs-10-26-crore-10475008.html",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "GILL"
+        },
+        {
+          "word": "4A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "4D",
+          "guess": "SRILANKA"
+        },
+        {
+          "word": "5D",
+          "guess": "PUNJAB"
+        },
+        {
+          "word": "6A",
+          "guess": "ANNU"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "GILL"
+        },
+        {
+          "word": "3D",
+          "guess": "LORDRAMA"
+        },
+        {
+          "word": "4A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "5D",
+          "guess": "PUNJAB"
+        },
+        {
+          "word": "6A",
+          "guess": "ANNU"
+        },
+        {
+          "word": "7A",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SARMA"
+        },
+        {
+          "word": "2A",
+          "guess": "GILL"
+        },
+        {
+          "word": "4A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "4D",
+          "guess": "SRILANKA"
+        },
+        {
+          "word": "5D",
+          "guess": "PUNJAB"
+        },
+        {
+          "word": "6A",
+          "guess": "ANNU"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

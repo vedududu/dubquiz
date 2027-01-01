@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "#RAVITEJA",
+    "F#######U",
+    "O#W#####S",
+    "GYANESH#T",
+    "##R##U##R",
+    "#####K##A",
+    "CRICKET#L",
+    "#####S##I",
+    "#MANDHANA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "RAVITEJA",
+      "clue": "Telugu star appearing alongside Nani as a guest on Chiranjeevi's chat show. (4,4)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tamil, Telugu, Malayalam OTT releases this week: Movies and web series to watch; Alias Rukmini, Mayan Chapter 1 and more",
+        "url": "https://www.livemint.com/entertainment/tamil-telugu-malayalam-ott-releases-this-week-movies-and-web-series-to-watch-alias-rukmini-mayan-chapter-1-and-more-11798778874370.html",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "AUSTRALIA",
+      "clue": "Oceania nation qualifying directly for LA28 alongside South Africa, England and India.",
+      "topic": "sports",
+      "source": {
+        "title": "India qualify for LA28 Olympics alongside Australia, South Africa, England and USA; Pakistan face qualifier route",
+        "url": "https://cricketaddictor.com/cricket-news/india-qualify-for-la28-olympics-alongside-australia-south-africa-england-and-usa-pakistan-face-qualifier-route-467629",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "FOG",
+      "clue": "Dense weather condition blanketing parts of northern India on New Year's Day.",
+      "topic": "other",
+      "source": {
+        "title": "North India weather: Dense fog to mark New Year as western disturbance nears",
+        "url": "https://www.indiatoday.in/science/story/north-india-dense-fog-new-year-2027-western-disturbance-weather-forecast-3072637-2027-01-01",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "WAR",
+      "clue": "Conflict approaching its fifth anniversary that dominated speeches by European politicians.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "European leaders address war, economic challenges in New Year messages",
+        "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "GYANESH",
+      "clue": "Chief Election Commissioner serving as an ex officio member of the delimitation panel. (first name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Watch: Who Will Draw India’s New Political Map?",
+        "url": "https://m.thewire.in/article/government/watch-who-will-draw-indias-new-political-map",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "SUKESH",
+      "clue": "Jailed conman announcing a two-part Bollywood movie to counter a documentary. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "'Real film begins now': Sukesh Chandrashekhar announces two-part Bollywood movie after Netflix documentary row",
+        "url": "https://www.thestatesman.com/entertainment/bollywood/real-film-begins-now-sukesh-chandrashekhar-announces-two-part-bollywood-movie-after-netflix-documentary-row-1503680995.html",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CRICKET",
+      "clue": "Sport returning to the Olympic Games after a 128-year absence.",
+      "topic": "sports",
+      "source": {
+        "title": "After 128 years, India seal direct Olympic cricket entry",
+        "url": "https://m.dailyhunt.in/news/india/english/ek+jhalak+english-epaper-ekjhlken/after+128+years+india+seal+direct+olympic+cricket+entry-newsid-n738289538",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "MANDHANA",
+      "clue": "New leader taking charge of the Indian women's cricket team. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "2027: A defining year for Indian sport, from World Cup glory to Olympic dreams - Sports News Portal",
+        "url": "https://revsportz.in/2027-a-defining-year-for-indian-sport-from-world-cup-glory-to-olympic-dreams",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "3D",
+          "guess": "FOG"
+        },
+        {
+          "word": "4D",
+          "guess": "WAR"
+        },
+        {
+          "word": "6D",
+          "guess": "SUKESH"
+        },
+        {
+          "word": "7A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "8A",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "RAVITEJA"
+        },
+        {
+          "word": "2D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "3D",
+          "guess": "FOG"
+        },
+        {
+          "word": "4D",
+          "guess": "WAR"
+        },
+        {
+          "word": "6D",
+          "guess": "SUKESH"
+        },
+        {
+          "word": "7A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "3D",
+          "guess": "FOG"
+        },
+        {
+          "word": "4D",
+          "guess": "WAR"
+        },
+        {
+          "word": "5A",
+          "guess": "GYANESH"
+        },
+        {
+          "word": "6D",
+          "guess": "SUKESH"
+        },
+        {
+          "word": "7A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

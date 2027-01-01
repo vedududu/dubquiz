@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-10",
+  "grid": [
+    "AHMAD###L",
+    "N#A#G#L#A",
+    "U#D#U#O#V",
+    "J#I#K#K#A",
+    "K#R#E#S#N",
+    "U#A#SHAMI",
+    "M#P#H#B##",
+    "A#A###H##",
+    "R#N##FARM"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "AHMAD",
+      "clue": "Politician husband of Swara Bhasker whose father passed away after a coma. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Swara Bhasker mourns father-in-law Zirar Ahmad’s demise; pens emotional note : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/swara-bhasker-mourns-father-in-law-zirar-ahmads-demise-pens-emotional-note",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "ANUJKUMAR",
+      "clue": "Churchill Brothers goalkeeper tested repeatedly during the four-goal loss to Chennaiyin FC. (4,5)",
+      "topic": "sports",
+      "source": {
+        "title": "ISL 2026-27: Chennaiyin FC cruise past Churchill Brothers SC with four-goal rout",
+        "url": "https://khelnow.com/football/indian-football-isl-2026-27-chennaiyin-fc-vs-churchill-brothers-match-report",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "MADIRAPAN",
+      "clue": "Maatrubhumi song embroiled in controversy for showing actors portraying soldiers drinking in uniform.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘You’ve Been A Rock’: Chitrangda Singh Thanks Maatrubhumi Co-Star Salman Khan Amid Madirapan Row",
+        "url": "https://www.news18.com/amp/movies/bollywood/youve-been-a-rock-chitrangda-singh-thanks-maatrubhumi-co-star-salman-khan-amid-madirapan-row-ws-kl-10461832.html",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DGUKESH",
+      "clue": "Defending world chess champion needing back-to-back classical wins to force a tie-break. (1,6)",
+      "topic": "sports",
+      "source": {
+        "title": "D Gukesh Vs Javokhir Sindarov: What Reigning World Chess Champion Has To Do To Force Tie-Breaks",
+        "url": "https://www.news18.com/sports/chess/d-gukesh-vs-javokhir-sindarov-what-reigning-world-chess-champion-has-to-do-to-force-tie-breaks-ws-l-10460563.html",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "LAVANI",
+      "clue": "Traditional folk dance form central to the plot of Laxman Utekar's film Eetha.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha's Rs 6 crore Day 6 widens its lead - Bollywood Chronicle",
+        "url": "https://bollywoodchronicle.com/eetha-rs-6-crore-day-6-maatrubhumi",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "LOKSABHA",
+      "clue": "India's lower house of parliament facing a contentious debate over a proposed seat expansion. (3,5)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India Lok Sabha expansion debate and women’s quota",
+        "url": "https://adalytica.com/news/india-lok-sabha-expansion-womens-quota-4ccca93c",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "SHAMI",
+      "clue": "Veteran fast bowler set to step in as captain for Bengal from December 21. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Mohammed Shami To Step In As Bengal Captain After Shahbaz Ahmed Earns India Recall",
+        "url": "https://www.news18.com/cricket/mohammed-shami-to-step-in-as-bengal-captain-after-shahbaz-ahmed-earns-india-recall-ws-l-10461279.html",
+        "published_date": "2026-12-10"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "FARM",
+      "clue": "Agricultural land unit whose average size declined to 0.96 hectares according to census data.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "More irrigation, smaller farms: 5 things India’s latest Agriculture Census tells us - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/more-irrigation-smaller-farms-5-things-indias-latest-agriculture-census-tells-us-20052332.htm",
+        "published_date": "2026-12-10"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AHMAD"
+        },
+        {
+          "word": "1D",
+          "guess": "ANUJKUMAR"
+        },
+        {
+          "word": "3D",
+          "guess": "DGUKESH"
+        },
+        {
+          "word": "5D",
+          "guess": "LOKSABHA"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AHMAD"
+        },
+        {
+          "word": "2D",
+          "guess": "MADIRAPAN"
+        },
+        {
+          "word": "3D",
+          "guess": "DGUKESH"
+        },
+        {
+          "word": "4D",
+          "guess": "LAVANI"
+        },
+        {
+          "word": "5D",
+          "guess": "LOKSABHA"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "LOKSABHA"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAMI"
+        },
+        {
+          "word": "3D",
+          "guess": "DGUKESH"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

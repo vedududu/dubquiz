@@ -1,26 +1,31 @@
 """The final run: the finished creator makes the puzzles we send, from news it has never seen.
 
 Run it with one to three days, in the order of the puzzles:
-    python final_run.py 2026-12-21 2026-12-31 2027-01-01
+    python final_run.py 2026-12-10 2026-12-20 2027-01-01
 Result:  puzzles/final-1.json, final-2.json and final-3.json, each played by the three fans
 
 The notebook is only read here. Nothing is learned from these puzzles. You can start with one or two days
 and add the next later: finished puzzles are kept as they are.
 """
+import html
 import json
 import os
+import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime
 
 import httpx2
+import requests
 from google.genai import errors, types
 
 import ai
 from baseline import HERE, UNSEEN_DAYS, make_and_play
 from creator import show
+from edition import make_edition
 from learn import ROUND_DAYS, code_fingerprint, read, save
-from news_fetcher import INDIA_TIME
+from news_fetcher import INDIA_TIME, get_news
 
 # ---------- Which Gemini key to use: free keys in turn, the paid key only when all of them are used up ----------
 
@@ -96,15 +101,69 @@ def ask_gemini(prompt, answer_shape):
 
 # ---------- The final puzzles ----------
 
+FEWEST_STORIES = 20     # a normal day gives about 25
+
+
 def check_days(days):
-    """The days must be new to the creator, and over, so that all their news is in."""
+    """The days must be new to the creator. Today is allowed: the puzzle then uses the news up to now."""
     if not 1 <= len(days) <= 3 or len(set(days)) != len(days):
-        raise SystemExit("Give one to three different days, like this: python final_run.py 2026-12-21 2026-12-31 2027-01-01")
+        raise SystemExit("Give one to three different days, like this: python final_run.py 2026-12-10 2026-12-20 2027-01-01")
     for day in days:
         if day in ROUND_DAYS + UNSEEN_DAYS:
             raise SystemExit(f"{day} was already used for learning or testing. Choose a day the creator has never seen.")
-        if date.fromisoformat(day) >= datetime.now(INDIA_TIME).date():
-            raise SystemExit(f"{day} is not over yet. Run this again tomorrow.")
+        if date.fromisoformat(day) > datetime.now(INDIA_TIME).date():
+            raise SystemExit(f"{day} is in the future.")
+
+
+def letters(text):
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def full_headline(story):
+    """You.com shortens a long headline to "King box office Day 8: Rs 432 crore and counting for Shah Rukh ...". Every
+    fan reads the headlines, so we take the whole one from the publisher's page, if it starts with the same words."""
+    short = re.sub(r"\s*(?:\.\.\.|…)\s*$", "", story["title"] or "")
+    if short == (story["title"] or "") or not story["url"]:
+        return story["title"]
+    try:
+        page = requests.get(story["url"], headers={"User-Agent": "Mozilla/5.0 (compatible; date-check)"}, timeout=(5, 8)).text
+    except requests.RequestException:
+        return story["title"]
+    found = [m[1] for tag in re.findall(r"<meta[^>]+og:title[^>]*>", page) if (m := re.search(r'content="([^"]+)"', tag) or re.search(r"content='([^']+)'", tag))]
+    found += re.findall(r"<title[^>]*>([^<]+)</title>", page)
+    return next((w for w in (html.unescape(x).strip() for x in found) if letters(w).startswith(letters(short))), story["title"])
+
+
+def complete_headlines(day):
+    file = HERE / "cache" / "raw" / f"{day}.json"
+    stories = read(file) or []
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        titles = list(pool.map(full_headline, stories))
+    if titles != [s["title"] for s in stories]:
+        save(file, [{**s, "title": title} for s, title in zip(stories, titles)])
+
+
+def prepare_news(day):
+    """Make sure there is enough real news before we ask Gemini. For 31 December and 1 January, Tavily returned event
+    tickets and TV schedules that only mention the date. The fetcher rightly refused them, and no stories were left.
+    Then we use You.com, the fetcher's own backup, by hiding the Tavily key from it for a moment."""
+    enough = lambda: len(make_edition(get_news(date.fromisoformat(day)))) >= FEWEST_STORIES
+    if enough():
+        return
+    print("Tavily has too little real news for this day, so we use You.com", flush=True)
+    tavily, os.environ["TAVILY_API_KEY"] = os.getenv("TAVILY_API_KEY", ""), ""
+    try:
+        for attempt in range(3):
+            try:
+                get_news(date.fromisoformat(day), refresh=True)
+                break
+            except SystemExit as problem:             # one slow search stops the whole download, so try again
+                print(f"  {problem}", flush=True)
+    finally:
+        os.environ["TAVILY_API_KEY"] = tavily
+    complete_headlines(day)
+    if not enough():
+        raise SystemExit(f"Fewer than {FEWEST_STORIES} usable stories for {day}, too few for a good puzzle. Choose another day.")
 
 
 def run(days):
@@ -120,6 +179,8 @@ def run(days):
         earlier = read(HERE / "cache" / "baseline" / f"{name}-{fingerprint}.json")
         if earlier and earlier["day"] != day:
             raise SystemExit(f"{name} was already made from the news of {earlier['day']}, not {day}.")
+        if not earlier:
+            prepare_news(day)
         done = make_and_play(name, day, notebook, fingerprint)
         show(done["puzzle"], done["notes"])
         puzzles.append(done)
