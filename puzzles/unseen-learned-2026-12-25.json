@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-25",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#H####S##",
+    "VARMA#I#V",
+    "#I#U##R#A",
+    "#W#MOGA#J",
+    "#A#B##J#P",
+    "#A#A####A",
+    "UNAIEMERY",
+    "########E",
+    "##MUKHATE"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "HAIWAAN",
+      "clue": "Priyadarshan thriller starring Saif Ali Khan and Akshay Kumar streaming on Christmas week.",
+      "topic": "entertainment",
+      "source": {
+        "title": "New OTT Releases This Week in India: December 21-27, 2026",
+        "url": "https://www.mediamarvels.in/news/new-ott-releases-this-week-india-december-21-27-2026",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "SIRAJ",
+      "clue": "Proven new-ball bowler backed to get game time after a small rest. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Ajit Agarkar recommends major changes in India XI for 3rd T20I in Pune, gives vedict on Mohammed Siraj and Gurnoor Brar",
+        "url": "https://www.cricketnews.com/en/cricket/news/agarkar-changes-india-xi-3rd-t20i-vedict-siraj-gurnoor-brar/1ffa9d7776aa342f286a7e39",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "VARMA",
+      "clue": "Filmmaker whose tweet drew contrasts between directors who create memorable characters. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Aditya Dhar turns unknowns into stars’: Ram Gopal Varma’s veiled dig a day after King’s release",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/aditya-dhar-turns-unknowns-into-stars-ram-gopal-varmas-veiled-dig-a-day-after-kings-release-11020691",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "MUMBAI",
+      "clue": "City with India's largest urban flood project, costed at 707.71 crore.",
+      "topic": "other",
+      "source": {
+        "title": "India's Urban Flood Money Is Reaching Chennai Faster Than Other Cities",
+        "url": "https://ourfuturewaterintelligence.com/news/india-urban-flood-programme-city-funding-2026",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "VAJPAYEE",
+      "clue": "Former Prime Minister and Bharat Ratna recipient honoured on his birth anniversary. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Politics A Means Of Service’: PM Modi, Amit Shah Remember Atal Bihari Vajpayee On Birth Anniversary",
+        "url": "https://www.news18.com/india/politics-a-means-of-service-pm-modi-amit-shah-remember-atal-bihari-vajpayee-on-birth-anniversary-ws-kl-10482661.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "MOGA",
+      "clue": "Assembly constituency allotted to actor Sonu Sood's sister Malvika.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress announces first list of 51 candidates for 2027 Punjab Assembly elections; Sonu Sood's sister gets Moga - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/politics/congress-first-list-51-candidates-punjab-assembly-elections-2027-20060837.htm",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "UNAIEMERY",
+      "clue": "Aston Villa manager who oversaw a remarkable recovery this season. (4,5)",
+      "topic": "sports",
+      "source": {
+        "title": "Top seven biggest Premier League storylines heading into Boxing Day 2026",
+        "url": "https://khelnow.com/football/biggest-premier-league-storylines-boxing-day-202612",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "MUKHATE",
+      "clue": "Musician who composed and sang Satya Hai for the comedy franchise. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Golmaal 5 song ‘Satya Hai’ out: Yashraj Mukhate composes and sings the track, featuring Akshay Kumar 5 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/golmaal-5-song-satya-hai-out-yashraj-mukhate-composes-and-sings-the-track-featuring-akshay-kumar",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "5D",
+          "guess": "VAJPAYEE"
+        },
+        {
+          "word": "6A",
+          "guess": "MOGA"
+        },
+        {
+          "word": "7A",
+          "guess": "UNAIEMERY"
+        },
+        {
+          "word": "8A",
+          "guess": "MUKHATE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "HAIWAAN"
+        },
+        {
+          "word": "3A",
+          "guess": "VARMA"
+        },
+        {
+          "word": "6A",
+          "guess": "MOGA"
+        },
+        {
+          "word": "8A",
+          "guess": "MUKHATE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "MUMBAI"
+        },
+        {
+          "word": "5D",
+          "guess": "VAJPAYEE"
+        },
+        {
+          "word": "6A",
+          "guess": "MOGA"
+        },
+        {
+          "word": "8A",
+          "guess": "MUKHATE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

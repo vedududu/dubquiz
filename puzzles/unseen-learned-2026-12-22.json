@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#B##H####",
+    "#U#PATEL#",
+    "#R##S####",
+    "#G##HOODA",
+    "#E##M###D",
+    "#ROHIT##A",
+    "##O#####N",
+    "##T#####I",
+    "#GYANESH#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "BURGER",
+      "clue": "Fast-food market segment entered by a popular momo restaurant brand",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Wow! Momo enters India's burger market with Drip Burger; mulls ₹50 crore investment to take on McDonald's, Burger King",
+        "url": "https://www.livemint.com/companies/wow-momo-enters-indias-burger-market-with-drip-burger-mulls-50-crore-investment-to-take-on-mcdonalds-burger-king-11797955530058.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "HASHMI",
+      "clue": "Actor stepping into a horror-musical whose transformed look is kept strictly confidential (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "BREAKING: Emraan Hashmi-starrer Rooh goes on floor today; actor set to surprise audiences with a NEVER-BEFORE-SEEN avatar : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-emraan-hashmi-starrer-rooh-goes-on-floor-today-actor-set-to-surprise-audiences-with-a-never-before-seen-avatar",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "PATEL",
+      "clue": "Former FIFA Council member elected unanimously to a fourth term as football federation chief (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "\"Both not new to administration\": IOA CEO Iyer on appointment of Praful Patel, RP Singh as AIFF, Hockey India presidents",
+        "url": "https://www.tribuneindia.com/news/sports/both-not-new-to-administration-ioa-ceo-iyer-on-appointment-of-praful-patel-rp-singh-as-aiff-hockey-india-presidents",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "HOODA",
+      "clue": "Bollywood star venturing into Kannada cinema with the movie Paraak (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top Trending Bollywood Updates for 22 December 2026 - ReadNews.in",
+        "url": "https://readnews.in/top-trending-bollywood-updates-for-22-december-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "ADANI",
+      "clue": "Industrial conglomerate whose port projects in Kerala sparked heated parliamentary debate",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘When you call them, it is okay’: Finance Minister targets Congress in Lok Sabha over Adani projects",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/22/when-you-call-them-it-is-okay-finance-minister-targets-congress-in-lok-sabha-over-adani-projects",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "ROHIT",
+      "clue": "Former captain whose return to lead India against Zimbabwe was dropped by cricket administrators (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "Why BCCI dropped plans to bring Rohit Sharma back as India captain for Zimbabwe ODIs: Report reveals",
+        "url": "https://www.cricketnews.com/en/cricket/news/why-bcci-dropped-plans-rohit-sharma-back-india-captain-zimbabwe-odis/9f532d5383eb523bc914b434",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "OOTY",
+      "clue": "Hill station scheduled to host shooting for the horror flick Cold Winter",
+      "topic": "entertainment",
+      "source": {
+        "title": "Birthday Special: Anand Pandit announces multi-film deal with Vikram Bhatt to develop a horror universe, 1920 – Cold Winter leads the slate 1920 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/birthday-special-anand-pandit-announces-multi-film-deal-with-vikram-bhatt-to-develop-a-horror-universe-1920-cold-winter-leads-the-slate",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "GYANESH",
+      "clue": "Chief Election Commissioner whose electoral roll revision sparked public demonstration at August Kranti (first name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India Bars Foreign Nationals and OCI Cardholders From Protests: how 9 outlets framed it",
+        "url": "https://newscord.org/article/india-bars-foreign-nationals-and-oci-cardholders-from-protests--Story_20261222_Indiabansforeignersf581db729",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BURGER"
+        },
+        {
+          "word": "2D",
+          "guess": "HASHMI"
+        },
+        {
+          "word": "3A",
+          "guess": "PATEL"
+        },
+        {
+          "word": "6A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BURGER"
+        },
+        {
+          "word": "2D",
+          "guess": "HASHMI"
+        },
+        {
+          "word": "7D",
+          "guess": "OOTY"
+        },
+        {
+          "word": "4A",
+          "guess": "HOODA"
+        },
+        {
+          "word": "6A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BURGER"
+        },
+        {
+          "word": "3A",
+          "guess": "PATEL"
+        },
+        {
+          "word": "5D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "6A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "8A",
+          "guess": "GYANESH"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

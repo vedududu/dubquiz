@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-24",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#########",
+    "#GAVASKAR",
+    "########H",
+    "#K##M###E",
+    "#I#DOOSRA",
+    "#S##D#P##",
+    "#HOLIDAY#",
+    "#A####S##",
+    "ANAND#M##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "GAVASKAR",
+      "clue": "Former cricket icon called a dictator by Ashok Malhotra during the coaching controversy. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Gautam Gambhir Sunil Gavaskar Controversy",
+        "url": "https://www.bhaskarenglish.in/sports/cricket/news/sunil-gavaskar-was-dictator-ashok-malhotra-backs-gautam-gambhir-press-conference-controversy-team-india-140081872.html",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "RHEA",
+      "clue": "Character played by Bhumi Pednekkar in the rom-com Adhure Hum Adhure Tum.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bhumi Pednekkar calls Adhure Hum Adhure Tum a journey that “healed” her as film starts streaming on Netflix : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/bhumi-pednekkar-calls-adhure-hum-adhure-tum-a-journey-that-healed-her-as-film-starts-streaming-on-netflix",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "KISHAN",
+      "clue": "Wicketkeeper-batter who battled pain to score 82 in the series-clinching win. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Ishan Kishan battles pain, scores record-breaking 82 to power India to series-clinching 30-run win over Sri Lanka",
+        "url": "https://www.tribuneindia.com/news/cricket/2nd-t20i-sri-lanka-win-toss-opt-to-bowl-against-india",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "MODI",
+      "clue": "Prime Minister who criticised a rival leader over traitor remarks against allies. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘My way or the highway won’t work’: Modi takes dig at Rahul Gandhi over ‘traitor’ remark against allies",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/24/my-way-or-the-highway-wont-work-modi-takes-dig-at-rahul-gandhi-over-traitor-remark-against-allies",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "DOOSRA",
+      "clue": "Abhinay Deo film inspired by the NatWest victory streaming on Prime Video.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Abhinay Deo’s Doosra begins streaming on Prime Video ahead of 25th anniversary of NatWest victory 25 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/abhinay-deos-doosra-begins-streaming-on-prime-video-ahead-of-25th-anniversary-of-natwest-victory",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "SPASM",
+      "clue": "Back ailment suffered while playing shots against the opposition bowlers.",
+      "topic": "sports",
+      "source": {
+        "title": "Ishan Kishan Issues His Injury Update After India's Win Over Sri Lanka In 2nd T20I",
+        "url": "https://crex.com/cricket-news/ishan-kishan-issues-his-injury-update-after-indias-win-over-sri-lanka-in-2nd-t20i-6b2d60706901b5f5336235fb",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "HOLIDAY",
+      "clue": "Opposition demand ruled out by the government for Christmas Eve.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Parliament to adjourn early today after GST bill business, rules out Christmas eve holiday - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/politics/parliament-to-adjourn-early-today-after-gst-bill-business-rules-out-christmas-eve-holiday-20059934.htm",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ANAND",
+      "clue": "Director reuniting with his Pathaan lead for the action thriller King. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection day 1: Shah Rukh film earns Rs 27 cr, Christmas advance bookings cross Rs 20 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-box-office-collection-day-1-shah-rukh-film-earns-rs-27-cr-christmas-advance-bookings-cross-rs-20-cr-11019548",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GAVASKAR"
+        },
+        {
+          "word": "3D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5A",
+          "guess": "DOOSRA"
+        },
+        {
+          "word": "6D",
+          "guess": "SPASM"
+        },
+        {
+          "word": "7A",
+          "guess": "HOLIDAY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GAVASKAR"
+        },
+        {
+          "word": "2D",
+          "guess": "RHEA"
+        },
+        {
+          "word": "3D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5A",
+          "guess": "DOOSRA"
+        },
+        {
+          "word": "7A",
+          "guess": "HOLIDAY"
+        },
+        {
+          "word": "8A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GAVASKAR"
+        },
+        {
+          "word": "3D",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "MODI"
+        },
+        {
+          "word": "5A",
+          "guess": "DOOSRA"
+        },
+        {
+          "word": "7A",
+          "guess": "HOLIDAY"
+        },
+        {
+          "word": "8A",
+          "guess": "ALAND"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

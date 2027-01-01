@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "####C#M##",
+    "#GILL#I##",
+    "####OOTY#",
+    "##H#C#H##",
+    "A#O#K#U##",
+    "D#RPSINGH",
+    "A#R######",
+    "N#O######",
+    "IMRANKHAN"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CLOCKS",
+      "clue": "First-of-their-kind nuclear timepieces that started ticking during 2026 science breakthroughs",
+      "topic": "other",
+      "source": {
+        "title": "The Ten Most Significant Science Stories of 2026",
+        "url": "https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MITHUN",
+      "clue": "Veteran star and state advisor who inspected Kolkata multiplexes for Bengali show quotas (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "'I asked Shah Rukh to trust me': Mithun Chakraborty asks theatres to screen Bangla films in Kolkata amid King release",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/mithun-chakraborty-reveals-what-he-told-shah-rukh-khan-amid-king-screening-row-leave-it-to-me-11016155",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "GILL",
+      "clue": "Permanent ODI captain missing the Zimbabwe series to prepare for Australia Tests (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Why BCCI dropped plans to bring Rohit Sharma back as India captain for Zimbabwe ODIs: Report reveals",
+        "url": "https://www.cricketnews.com/en/cricket/news/why-bcci-dropped-plans-rohit-sharma-back-india-captain-zimbabwe-odis/9f532d5383eb523bc914b434",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "OOTY",
+      "clue": "Hill station destination for the 70-day production schedule of a horror sequel",
+      "topic": "entertainment",
+      "source": {
+        "title": "Birthday Special: Anand Pandit announces multi-film deal with Vikram Bhatt to develop a horror universe, 1920 – Cold Winter leads the slate 1920 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/birthday-special-anand-pandit-announces-multi-film-deal-with-vikram-bhatt-to-develop-a-horror-universe-1920-cold-winter-leads-the-slate",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "HORROR",
+      "clue": "Genre Yash Raj Films is venturing into theatrically with an untitled 2028 film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jim Sarbh joins Varun Dhawan in Yash Raj Films’ first horror film, set for March 2028 release : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/jim-sarbh-joins-varun-dhawan-in-yash-raj-films-first-horror-film-set-for-march-2028-release",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "ADANI",
+      "clue": "Industrial conglomerate at the centre of heated Lok Sabha exchanges over state port deals",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘When you call them, it is okay’: Finance Minister targets Congress in Lok Sabha over Adani projects",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/22/when-you-call-them-it-is-okay-finance-minister-targets-congress-in-lok-sabha-over-adani-projects",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "RPSINGH",
+      "clue": "Newly elected Hockey India president who secured victory by 48 votes to two (2,5)",
+      "topic": "sports",
+      "source": {
+        "title": "\"Both not new to administration\": IOA CEO Iyer on appointment of Praful Patel, RP Singh as AIFF, Hockey India presidents",
+        "url": "https://www.tribuneindia.com/news/sports/both-not-new-to-administration-ioa-ceo-iyer-on-appointment-of-praful-patel-rp-singh-as-aiff-hockey-india-presidents",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "IMRANKHAN",
+      "clue": "Actor ordered to leave India after protesting with an overseas citizen card (5,4)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+        "url": "https://www.aljazeera.com/amp/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "5D",
+          "guess": "HORROR"
+        },
+        {
+          "word": "7A",
+          "guess": "RPSINGH"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MITHUN"
+        },
+        {
+          "word": "4A",
+          "guess": "OOTY"
+        },
+        {
+          "word": "5D",
+          "guess": "HORROR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "IMRANKHAN"
+        },
+        {
+          "word": "5D",
+          "guess": "HORROR"
+        },
+        {
+          "word": "6D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "2D",
+          "guess": "MITHUN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

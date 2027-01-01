@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-23",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#RIJIJU##",
+    "####N###W",
+    "#V##D###A",
+    "GAURIKHAN",
+    "#N##G###T",
+    "#G#YOGI#E",
+    "#A####Y#D",
+    "######E##",
+    "####SIRAJ"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "RIJIJU",
+      "clue": "Parliamentary affairs minister who suggested electoral reforms could be debated during Budget session (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Government agrees to debate on tribal issues, not SIR yet",
+        "url": "https://www.hindustantimes.com/india-news/government-agrees-to-debate-on-tribal-issues-not-sir-yet-special-intensive-revision-101797987515495.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "INDIGO",
+      "clue": "Major airline that had six departure flights cancelled from Indira Gandhi International",
+      "topic": "current_affairs",
+      "source": {
+        "title": "140 flights delayed, 11 cancelled in Delhi due to fog, airport warns of more disruptions",
+        "url": "https://www.hindustantimes.com/india-news/11-flights-cancelled-140-delayed-till-2pm-delhi-airport-ops-hit-as-visibility-drops-fog-winter-minimum-temperature-indigo-air-india-101798032737575-amp.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "WANTED",
+      "clue": "Salman Khan's past action hit, matched by his new film's adult censor certificate",
+      "topic": "entertainment",
+      "source": {
+        "title": "SCOOP: Monster to be Salman Khan’s first A Rated film since Wanted; insiders promise OG Salman Khan experience : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-monster-to-be-salman-khans-first-a-rated-film-since-wanted-insiders-promise-og-salman-khan-experience",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "VANGA",
+      "clue": "Filmmaker who posted a sarcastic critique about actors rehearsing their rejection speeches (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "“Truly OSCAR-WORTHY theatrics”: Sandeep Reddy Vanga takes dig at Naseeruddin Shah? Director mocks actors for rejecting films they were never offered : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/truly-oscar-worthy-theatrics-sandeep-reddy-vanga-takes-dig-at-naseeruddin-shah-director-mocks-actors-for-rejecting-films-they-were-never-offered",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "GAURIKHAN",
+      "clue": "Co-producer of the Siddharth Anand action thriller under Red Chillies Entertainment (5,4)",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Movie Release Date: Shah Rukh Khan Film’s Cast, Ticket Prices and Advance Booking",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-movie-release-date-shah-rukh-khan-cast-ticket-price-advance-booking-11017893",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "YOGI",
+      "clue": "Uttar Pradesh Chief Minister who presented a golden bullock cart model at Hapur (first name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi Accuses SP-Congress of Spreading Rumours, Highlights Government's Support for Farmers",
+        "url": "https://openthemagazine.com/politics/sp-congress-masters-at-spreading-rumours-pm-modi-slams-opposition-in-hapur-rally",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "IYER",
+      "clue": "Batter named to lead the national team in the three-match series against Zimbabwe (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Iyer to lead India against Zimbabwe",
+        "url": "https://tribune.com.pk/story/2647041/iyer-to-lead-india-against-zimbabwe",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "SIRAJ",
+      "clue": "Fast bowler scheduled to play only two games before heading to red-ball camp (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Mohammed Siraj Won't Play All IND vs ZIM ODIs: Here's Why",
+        "url": "https://news.abplive.com/sports/cricket/mohammed-siraj-will-not-play-all-ind-vs-zim-odis-explained-1881345",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "IYER"
+        },
+        {
+          "word": "8A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "WANTED"
+        },
+        {
+          "word": "4D",
+          "guess": "VANGA"
+        },
+        {
+          "word": "5A",
+          "guess": "GAURIKHAN"
+        },
+        {
+          "word": "7D",
+          "guess": "IYER"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "RIJIJU"
+        },
+        {
+          "word": "2D",
+          "guess": "INDIGO"
+        },
+        {
+          "word": "3D",
+          "guess": "WANTED"
+        },
+        {
+          "word": "6A",
+          "guess": "YOGI"
+        },
+        {
+          "word": "7D",
+          "guess": "IYER"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

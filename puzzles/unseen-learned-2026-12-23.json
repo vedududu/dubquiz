@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-23",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#######B#",
+    "#VANGA#E#",
+    "##I##V#N#",
+    "B#R##E#G#",
+    "UDIT#N#A#",
+    "M#N##GILL",
+    "R#D##E#U#",
+    "A#IYER#R#",
+    "H#A##S#U#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "BENGALURU",
+      "clue": "City that captured over half of all Indian deep tech startup funding",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Deep Tech Startups Raise Record $3.1B in 2026, Seed Rounds Decline",
+        "url": "https://www.linkedin.com/posts/tracxn-for-vcs_deeptech-venturecapital-indianstartups-activity-7541397047233392640-Iuab",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "VANGA",
+      "clue": "Filmmaker who mocked actors on social media for grandly rejecting unoffered roles (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "“Truly OSCAR-WORTHY theatrics”: Sandeep Reddy Vanga takes dig at Naseeruddin Shah? Director mocks actors for rejecting films they were never offered : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/truly-oscar-worthy-theatrics-sandeep-reddy-vanga-takes-dig-at-naseeruddin-shah-director-mocks-actors-for-rejecting-films-they-were-never-offered",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "AIRINDIA",
+      "clue": "Airline that cancelled four flights from Delhi due to low visibility conditions (3,5)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "140 flights delayed, 11 cancelled in Delhi due to fog, airport warns of more disruptions",
+        "url": "https://www.hindustantimes.com/india-news/11-flights-cancelled-140-delayed-till-2pm-delhi-airport-ops-hit-as-visibility-drops-fog-winter-minimum-temperature-indigo-air-india-101798032737575-amp.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "AVENGERS",
+      "clue": "Marvel blockbuster subtitle Doomsday that led India's overall box office earnings",
+      "topic": "entertainment",
+      "source": {
+        "title": "All India Box Office Report – 22 December: Avengers: Doomsday drops 9% on Tuesday, but Eetha jumps 11% and Dune 3 grows 7% : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/amp/news/box-office-special-features/all-india-box-office-report-22-december-avengers-doomsday-drops-9-on-tuesday-but-eetha-jumps-11-and-dune-3-grows-7",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "BUMRAH",
+      "clue": "Indian pace bowler who surged nineteen slots up the ICC one-day rankings (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "India White-Ball Stars Shine",
+        "url": "https://www.bhaskarenglish.in/sports/cricket/news/india-white-ball-stars-rohit-sharma-shubman-gill-icc-rankings-140073814.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "UDIT",
+      "clue": "Veteran singer trolled after kissing a Pakistani actress on the head in London (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "'Kabhi Toh Control Kar Liya Karo': Udit Narayan Meets Pakistani Actress Fiza Ali At London Event, Kisses Her; Netizens React - Watch Video",
+        "url": "https://www.freepressjournal.in/entertainment/kabhi-toh-control-kar-liya-karo-udit-narayan-meets-pakistani-actress-fiza-ali-kisses-her-netizens-react-watch-video",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "GILL",
+      "clue": "Indian batter who retained the top spot in the ICC ODI rankings (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "ICC Rankings: Shubman Gill, Virat Kohli, Rohit Sharma Dominate ODIs As Joe Root, Ollie Robinson Make History",
+        "url": "https://www.thedailyjagran.com/cricket/news/icc-rankings-shubman-gill-virat-kohli-rohit-sharma-dominate-odis-as-joe-root-ollie-robinson-make-history-10341035",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "IYER",
+      "clue": "Batter picked to captain India in their upcoming one-day series against Zimbabwe (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Iyer to lead India against Zimbabwe",
+        "url": "https://tribune.com.pk/story/2647041/iyer-to-lead-india-against-zimbabwe",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "VANGA"
+        },
+        {
+          "word": "4D",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "5D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "7A",
+          "guess": "GILL"
+        },
+        {
+          "word": "8A",
+          "guess": "IYER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "VANGA"
+        },
+        {
+          "word": "4D",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "5D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "6A",
+          "guess": "UDIT"
+        },
+        {
+          "word": "7A",
+          "guess": "GILL"
+        },
+        {
+          "word": "8A",
+          "guess": "IYER"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "2A",
+          "guess": "VANGA"
+        },
+        {
+          "word": "3D",
+          "guess": "AIRINDIA"
+        },
+        {
+          "word": "4D",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "5D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "7A",
+          "guess": "GILL"
+        },
+        {
+          "word": "8A",
+          "guess": "IYER"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

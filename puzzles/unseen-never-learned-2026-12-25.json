@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-25",
+  "news_date": "2026-12-25",
+  "grid": [
+    "######H##",
+    "####TRUMP",
+    "###G##L##",
+    "#G#A##L#M",
+    "VARMA#C#O",
+    "#U#B#KING",
+    "#T#H##T#A",
+    "VARIETY##",
+    "#M#R#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "HULLCITY",
+      "clue": "Surprise top-flight outfit sitting ninth in the standings ahead of Liverpool's visit. (4,4)",
+      "topic": "sports",
+      "source": {
+        "title": "Top seven biggest Premier League storylines heading into Boxing Day 2026",
+        "url": "https://khelnow.com/football/biggest-premier-league-storylines-boxing-day-202612",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "TRUMP",
+      "clue": "US leader directing a review of corporate job shifts to foreign tech centres. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump's offshoring review puts India's fast-growing GCC industry in focus",
+        "url": "https://www.business-standard.com/economy/news/trump-s-offshoring-review-puts-india-s-fast-growing-gcc-industry-in-focus-126122500135_1.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "GAMBHIR",
+      "clue": "Head coach who has kept India undefeated in home bilateral T20I series. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "22 and counting! Full breakdown of India's unbeaten home T20I series streak - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/22-counting-full-breakdown-indias-052736837.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "GAUTAM",
+      "clue": "State party in-charge who said wavering politics in the country will no longer work. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former RLD UP chief Ram Ashish Rai joins Congress ahead of assembly polls",
+        "url": "https://www.hindustantimes.com/india-news/former-rld-up-chief-ram-ashish-rai-joins-congress-ahead-of-assembly-polls-101798189249100.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "MOGA",
+      "clue": "Constituency allotted to an actor's sister on the Punjab election slate.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress announces first list of 51 candidates for 2027 Punjab Assembly elections; Sonu Sood's sister gets Moga - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/politics/congress-first-list-51-candidates-punjab-assembly-elections-2027-20060837.htm",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "VARMA",
+      "clue": "Director who took a veiled dig at filmmakers who waste famous stars. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Aditya Dhar turns unknowns into stars’: Ram Gopal Varma’s veiled dig a day after King’s release",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/aditya-dhar-turns-unknowns-into-stars-ram-gopal-varmas-veiled-dig-a-day-after-kings-release-11020691",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "KING",
+      "clue": "Action entertainer that earned over forty-nine crore rupees net on opening day.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Collection Day 1: Shah Rukh Khan's Film Opens At Rs 49 Cr In India, Eyes Rs 100 Cr Worldwide",
+        "url": "https://www.news18.com/movies/bollywood/king-box-office-collection-day-1-shah-rukh-khans-film-opens-at-rs-49-cr-in-india-eyes-rs-100-cr-worldwide-10482665.html",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "VARIETY",
+      "clue": "US publication that criticised a film's complicated story and AI-generated combat shots.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan and his daughter's new film faces criticism following its premiere – Zamin.uz, 25.12.2026",
+        "url": "https://zamin.uz/en/culture/230811-shah-rukh-khan-and-his-daughters-new-film-faces-criticism-following-its-premiere.html",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "HULLCITY"
+        },
+        {
+          "word": "2A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "5D",
+          "guess": "MOGA"
+        },
+        {
+          "word": "6A",
+          "guess": "DHAR"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "5D",
+          "guess": "MOGA"
+        },
+        {
+          "word": "6A",
+          "guess": "VARMA"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "VARIETY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "4D",
+          "guess": "GAUTAM"
+        },
+        {
+          "word": "5D",
+          "guess": "MOGA"
+        },
+        {
+          "word": "6A",
+          "guess": "VARMA"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

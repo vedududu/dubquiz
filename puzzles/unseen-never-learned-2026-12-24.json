@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-24",
+  "news_date": "2026-12-24",
+  "grid": [
+    "###KING##",
+    "######O#S",
+    "####H#P#R",
+    "###MODI#I",
+    "##T#L###L",
+    "TEAMINDIA",
+    "##R#D###N",
+    "XHAKA###K",
+    "####Y###A"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "KING",
+      "clue": "Action thriller that marked Shah Rukh Khan's return after a three-year hiatus.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection day 1: Shah Rukh film earns Rs 27 cr, Christmas advance bookings cross Rs 20 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-box-office-collection-day-1-shah-rukh-film-earns-rs-27-cr-christmas-advance-bookings-cross-rs-20-cr-11019548",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "GOPI",
+      "clue": "Intelligence agent portrayed by Adivi Sesh in the 2018 thriller Goodachari.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Adivi Sesh hints at March 25, 2027 release for G2 in cryptic post : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/south-cinema/adivi-sesh-hints-at-march-25-2027-release-for-g2-in-cryptic-post",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SRILANKA",
+      "clue": "Island nation defeated by thirty runs in the second T20I match. (3,5)",
+      "topic": "sports",
+      "source": {
+        "title": "Ishan Kishan battles pain, scores record-breaking 82 to power India to series-clinching 30-run win over Sri Lanka",
+        "url": "https://www.tribuneindia.com/news/cricket/2nd-t20i-sri-lanka-win-toss-opt-to-bowl-against-india",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "HOLIDAY",
+      "clue": "Opposition plea for Christmas Eve rejected by the central government.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Parliament to adjourn early today after GST bill business, rules out Christmas eve holiday - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/politics/parliament-to-adjourn-early-today-after-gst-bill-business-rules-out-christmas-eve-holiday-20059934.htm",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "MODI",
+      "clue": "Prime Minister who stated a my way or the highway approach fails. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘My way or the highway won’t work’: Modi takes dig at Rahul Gandhi over ‘traitor’ remark against allies",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/24/my-way-or-the-highway-wont-work-modi-takes-dig-at-rahul-gandhi-over-traitor-remark-against-allies",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "TARA",
+      "clue": "Young girl in a conservative household whose personal journey anchors Doosra.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Abhinay Deo’s Doosra begins streaming on Prime Video ahead of 25th anniversary of NatWest victory 25 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/abhinay-deos-doosra-begins-streaming-on-prime-video-ahead-of-25th-anniversary-of-natwest-victory",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "TEAMINDIA",
+      "clue": "National cricket squad that sealed a 2-0 lead in the T20I series. (4,5)",
+      "topic": "sports",
+      "source": {
+        "title": "Ishan Kishan Issues His Injury Update After India's Win Over Sri Lanka In 2nd T20I",
+        "url": "https://crex.com/cricket-news/ishan-kishan-issues-his-injury-update-after-indias-win-over-sri-lanka-in-2nd-t20i-6b2d60706901b5f5336235fb",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "XHAKA",
+      "clue": "Sunderland captain who travelled to Germany to treat a calf injury. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United receive huge team news boost ahead of Premier League clash - Manchester Evening News",
+        "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-receive-huge-team-35101681",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "8A",
+          "guess": "XHAKA"
+        },
+        {
+          "word": "3D",
+          "guess": "SRILANKA"
+        },
+        {
+          "word": "7A",
+          "guess": "TEAMINDIA"
+        },
+        {
+          "word": "4D",
+          "guess": "HOLIDAY"
+        },
+        {
+          "word": "2D",
+          "guess": "ARUN"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "GOPI"
+        },
+        {
+          "word": "3D",
+          "guess": "SRILANKA"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "6D",
+          "guess": "TARA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "SRILANKA"
+        },
+        {
+          "word": "5A",
+          "guess": "MODI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}
