@@ -49,7 +49,7 @@ LAST, FINAL_DAY = date(2026, 12, 19), date(2026, 12, 10)
 BEFORE = [str(d) for d in (LAST - timedelta(days=n) for n in range(21)) if d != FINAL_DAY]
 NEW_DAYS, SPARE_DAYS = BEFORE[:16], BEFORE[16:]   # 19 to 3 December, then 2 December and older if a day is left out
 AT_ONCE = 4                                       # days worked on at the same time
-TRIES = 4                                         # how often we come back to a day when an AI service was too busy
+TRIES = 12                                        # how often we come back to a day when an AI service was too busy
 
 # ---------- The keys: each request goes to the next one in line ----------
 
@@ -141,8 +141,8 @@ def try_gemini(prompt, settings):
             gemini_is_busy(name, f"error {problem.code} after {time.time() - start:.0f} seconds")
         else:
             raise
-    except httpx2.TimeoutException:
-        gemini_is_busy(name, "too slow")
+    except httpx2.TransportError as problem:      # too slow, the connection dropped, or no internet
+        gemini_is_busy(name, f"{type(problem).__name__} after {time.time() - start:.0f} seconds")
     except (json.JSONDecodeError, TypeError):
         print(f"  {name} gave an unreadable answer, asking again", flush=True)
     return None
