@@ -32,6 +32,7 @@ from threading import Lock
 
 import httpx2
 import numpy as np
+from google import genai
 from google.genai import errors, types
 
 HERE = Path(__file__).parent.parent               # the project folder
@@ -52,7 +53,7 @@ TRIES = 4                                         # how often we come back to a 
 
 # ---------- The keys: each request goes to the next one in line ----------
 
-_lock, _line, _groq_load, _groq_back = Lock(), [0], {}, {}
+_lock, _line, _groq_load, _groq_back, _clients = Lock(), [0], {}, {}, {}
 
 
 class KeysUsedUp(SystemExit):
@@ -70,9 +71,10 @@ def next_gemini_key():
         return f"free key {number}", free[number]
 
 
-_busy = {"pause": 0, "until": 0.0}                # pause 0 means that Gemini is answering normally
+_busy = {"pause": 15, "until": 0.0}               # pause 0 means that Gemini is answering normally. We start with one request
 _one_at_a_time = Lock()
 LONGEST_PAUSE, WAIT_UP_TO = 5 * 60, 12 * 3600     # seconds
+LONGEST_ANSWER = 10 * 60                          # seconds. ai.py allows 3 minutes, and on a busy evening Google cut answers off at that limit
 
 
 def gemini_answered():
@@ -110,12 +112,23 @@ def ask_gemini(prompt, shape):
     raise SystemExit("Gemini has been busy for 12 hours. Run the same command again later, and it continues.")
 
 
+def gemini(key):
+    """One connection for each key, as in ai.py, but with more time for an answer."""
+    with _lock:
+        if key not in _clients:
+            _clients[key] = genai.Client(api_key=key, http_options=types.HttpOptions(
+                timeout=LONGEST_ANSWER * 1000, retry_options=types.HttpRetryOptions(attempts=1)))
+        return _clients[key]
+
+
 def try_gemini(prompt, settings):
     """One request with the next key. Returns the answer, or None if it has to be asked again."""
     name, key = next_gemini_key()
+    start = time.time()
     try:
-        reply = ai.get_client(name, key).models.generate_content(model=ai.MODELS[0], contents=prompt, config=settings)
+        reply = gemini(key).models.generate_content(model=ai.MODELS[0], contents=prompt, config=settings)
         gemini_answered()
+        print(f"  Gemini answered on {name} after {time.time() - start:.0f} seconds", flush=True)
         return json.loads(reply.text)
     except errors.APIError as problem:
         if problem.code in (401, 403) or "API_KEY_INVALID" in str(problem.details):
@@ -125,7 +138,7 @@ def try_gemini(prompt, settings):
             print(f"  {name} has reached today's limit", flush=True)
             final_run._used_up.add(name)
         elif problem.code in ai.TEMPORARY:
-            gemini_is_busy(name, f"error {problem.code}")
+            gemini_is_busy(name, f"error {problem.code} after {time.time() - start:.0f} seconds")
         else:
             raise
     except httpx2.TimeoutException:
