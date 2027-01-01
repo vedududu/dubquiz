@@ -20,6 +20,7 @@ These rules were written and saved in git before the first puzzle of this test w
 Only free keys are used. Several days run at the same time. If a free limit stops it, run the same command again
 later and it continues from the last finished step.
 """
+import json
 import os
 import re
 import sys
@@ -29,7 +30,9 @@ from datetime import date, timedelta
 from pathlib import Path
 from threading import Lock
 
+import httpx2
 import numpy as np
+from google.genai import errors, types
 
 HERE = Path(__file__).parent.parent               # the project folder
 sys.path.insert(0, str(HERE))                     # so that this script finds the modules there
@@ -65,6 +68,71 @@ def next_gemini_key():
         _line[0] += 1
         number = list(free)[_line[0] % len(free)]
         return f"free key {number}", free[number]
+
+
+_busy = {"pause": 0, "until": 0.0}                # pause 0 means that Gemini is answering normally
+_one_at_a_time = Lock()
+LONGEST_PAUSE, WAIT_UP_TO = 5 * 60, 12 * 3600     # seconds
+
+
+def gemini_answered():
+    with _lock:
+        _busy.update(pause=0)
+
+
+def gemini_is_busy(name, reason):
+    """Everyone waits: 30 seconds first, then twice as long each time it is still busy, up to 5 minutes."""
+    with _lock:
+        if time.time() >= _busy["until"]:         # requests that were already on their way do not make the wait longer
+            _busy["pause"] = min(max(30, 2 * _busy["pause"]), LONGEST_PAUSE)
+            _busy["until"] = time.time() + _busy["pause"]
+            print(f"  Gemini is busy on {name} ({reason}). Everyone waits {_busy['pause']} seconds, then one request tries again", flush=True)
+
+
+def ask_gemini(prompt, shape):
+    """The same request as in ai.py, always to the main model. While Gemini is busy, only one request at a time tries
+    again, each time with the next key, because busy answers seem to count towards the free limit."""
+    settings = types.GenerateContentConfig(response_mime_type="application/json", response_json_schema=shape,
+                                           thinking_config=types.ThinkingConfig(thinking_level="low"))
+    start = time.time()
+    while time.time() - start < WAIT_UP_TO:
+        if _busy["pause"]:
+            with _one_at_a_time:
+                if _busy["pause"]:                # it may be over by the time it is our turn
+                    time.sleep(max(_busy["until"] - time.time(), 0))
+                    reply = try_gemini(prompt, settings)
+                else:
+                    continue
+        else:
+            reply = try_gemini(prompt, settings)
+        if reply is not None:
+            return reply, ai.MODELS[0]
+    raise SystemExit("Gemini has been busy for 12 hours. Run the same command again later, and it continues.")
+
+
+def try_gemini(prompt, settings):
+    """One request with the next key. Returns the answer, or None if it has to be asked again."""
+    name, key = next_gemini_key()
+    try:
+        reply = ai.get_client(name, key).models.generate_content(model=ai.MODELS[0], contents=prompt, config=settings)
+        gemini_answered()
+        return json.loads(reply.text)
+    except errors.APIError as problem:
+        if problem.code in (401, 403) or "API_KEY_INVALID" in str(problem.details):
+            print(f"  {name} was refused, skipping it", flush=True)
+            final_run._used_up.add(name)
+        elif problem.code == 429 and "PerDay" in str(problem.details):
+            print(f"  {name} has reached today's limit", flush=True)
+            final_run._used_up.add(name)
+        elif problem.code in ai.TEMPORARY:
+            gemini_is_busy(name, f"error {problem.code}")
+        else:
+            raise
+    except httpx2.TimeoutException:
+        gemini_is_busy(name, "too slow")
+    except (json.JSONDecodeError, TypeError):
+        print(f"  {name} gave an unreadable answer, asking again", flush=True)
+    return None
 
 
 def ask_groq(prompt, shape, player=""):
@@ -173,7 +241,7 @@ def main():
     fingerprint = learning["fingerprint"]
     creators = {"learned": rounds[-1]["notebook_after"], "never-learned": START}
     ai.MODELS = ai.MODELS[:1]                     # both creators get the main model
-    ai._ask_gemini, final_run.choose_key, ai._ask_groq = final_run.ask_gemini, next_gemini_key, ask_groq
+    ai._ask_gemini, ai._ask_groq = ask_gemini, ask_groq
     results = {d: play_day(d, n, creators, fingerprint) for n, d in enumerate(UNSEEN_DAYS)}      # saved, so no requests
     left_out, days, spare = {}, [], SPARE_DAYS[:]
     for day in NEW_DAYS:
