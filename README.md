@@ -136,7 +136,7 @@ The code files sit in the main folder, in the order they run:
 | `puzzles/tests/` | Puzzles made only for the tests |
 | `puzzles/loop/` | The 16 puzzles from the trained model's learning loop |
 | `brands/` | The brand quizzes (demo) |
-| `tests/` | `baseline.py` compares with a creator that never learns. `replay_test.py` checks that the fans' scores are steady. `twenty_days.py` is the bigger test on new days. `trained_model_test.py`, `trained_twenty_days.py` and `learning_curve.py` test the trained model. |
+| `tests/` | `baseline.py` compares with a creator that never learns. `replay_test.py` checks that the fans' scores are steady. `twenty_days.py` is the bigger test on new days. `trained_model_test.py`, `trained_twenty_days.py` and `learning_curve.py` test the trained model. `draw_results.py` draws the graph in the summary. |
 | `results/` | The reports of all the tests |
 | `improvement_log.md`, `notebook.json` | What `learn.py` writes: the log, and what the creator has learned |
 | `model.json` | What the trained model has learned in its loop, written by `learn_model.py` |
