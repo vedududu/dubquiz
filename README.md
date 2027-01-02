@@ -37,6 +37,8 @@ streamlit run play_screen.py --server.address localhost
 
 Then open http://localhost:8501. The second tab shows every guess each fan made. The page only reads saved files, so it costs nothing.
 
+The buttons at the top also open **Brand quizzes**, a small demo of sponsored quizzes: 8 clues about a brand, and a sample coupon if you solve 5. The brands are not involved and the coupon is not real. The facts come from Wikipedia. It is separate from the 3 final puzzles and from the learning.
+
 Check a puzzle file with the official checker:
 
 ```
@@ -80,6 +82,7 @@ Your scores will differ from ours, because the AI writes new clues each time.
 | `python tests/trained_twenty_days.py --play` | Lets the trained model pick 8 clues for those days, and the three fans play them. It needs the saved results of the earlier tests, which are not in this repo. |
 | `python learn_model.py` | The learning loop with the trained model: it picks 8 clues, the fans play, and it is trained again, for 16 rounds. Add a date, such as `2027-01-02`, for one more round. It also needs the saved results of the earlier tests. |
 | `python final_run.py 2026-12-10 2026-12-20` | Makes the final puzzles with the finished creator. It refuses days that were used for learning or testing. If Tavily has too little real news for a day, it uses You.com, which needs `YOU_API_KEY`. |
+| `python brand_quiz.py "Royal Enfield"` | Makes a brand quiz, with up to 12 Gemini requests. Refused clues go back to the AI with the reason. |
 | `python creator.py 2026-12-30` | Makes one puzzle for one day, without the notebook |
 | `python player.py puzzles/draft-2026-12-30.json` | Lets the three fans play that puzzle |
 | `python report_card.py puzzles/draft-2026-12-30.json` | Shows what each fan missed, and why |
@@ -120,6 +123,7 @@ The code files sit in the main folder, in the order they run:
 | Trained model | `predictor.py` | Predicts which clues each fan will solve, and picks the 8 |
 | | `learn_model.py` | The learning loop with this model |
 | 5. Final | `final_run.py` | The final puzzles, from days the creator has never seen |
+| Extra | `brand_quiz.py` | The demo of sponsored quizzes |
 | Helpers | `ai.py` | Talks to Gemini and Groq, and saves every answer |
 | | `check_puzzle.py` | The official checker |
 | | `play_screen.py` | The page where you solve a puzzle and see how the fans played |
@@ -131,6 +135,7 @@ The code files sit in the main folder, in the order they run:
 | `puzzles/` | The 5 puzzles from the learning rounds |
 | `puzzles/tests/` | Puzzles made only for the tests |
 | `puzzles/loop/` | The 16 puzzles from the trained model's learning loop |
+| `brands/` | The brand quizzes (demo) |
 | `tests/` | `baseline.py` compares with a creator that never learns. `replay_test.py` checks that the fans' scores are steady. `twenty_days.py` is the bigger test on new days. `trained_model_test.py`, `trained_twenty_days.py` and `learning_curve.py` test the trained model. |
 | `results/` | The reports of all the tests |
 | `improvement_log.md`, `notebook.json` | What `learn.py` writes: the log, and what the creator has learned |

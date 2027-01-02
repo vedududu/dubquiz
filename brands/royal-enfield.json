@@ -1,0 +1,151 @@
+{
+  "brand": "Royal Enfield",
+  "demo": true,
+  "puzzle_id": "brand-royal-enfield",
+  "news_date": "2027-01-02",
+  "grid": [
+    "###REBORN",
+    "##R##E###",
+    "SHERPA###",
+    "H#D##R##H",
+    "O#D#####A",
+    "TRIPPER#R",
+    "G#T#####R",
+    "U#CHENNAI",
+    "N#H#####S"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "REBORN",
+      "clue": "Which subtitle was given to the completely redesigned second-generation Classic 350 launched in 2021?",
+      "topic": "other",
+      "source": {
+        "title": "Royal Enfield Classic: Second Generation Classic Series (2022-)",
+        "url": "https://en.wikipedia.org/wiki/Royal_Enfield_Classic#Second_Generation_Classic_Series_%282022-%29",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "BEAR",
+      "clue": "Which scrambler-styled 650 standard bike was officially released on October 31, 2024?",
+      "topic": "other",
+      "source": {
+        "title": "Royal Enfield: Bear 650",
+        "url": "https://en.wikipedia.org/wiki/Royal_Enfield#Bear_650",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "REDDITCH",
+      "clue": "In which English town was the original Enfield Cycle Company based?",
+      "topic": "other",
+      "source": {
+        "title": "Royal Enfield",
+        "url": "https://en.wikipedia.org/wiki/Royal_Enfield",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SHERPA",
+      "clue": "Name the liquid-cooled 450 engine powering the redesigned Himalayan launched in 2023.",
+      "topic": "other",
+      "source": {
+        "title": "Royal Enfield: Himalayan 411/440/450/750",
+        "url": "https://en.wikipedia.org/wiki/Royal_Enfield#Himalayan_411/440/450/750",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "SHOTGUN",
+      "clue": "Which factory-custom 648cc bobber shares its parallel-twin platform with Continental GT 650?",
+      "topic": "other",
+      "source": {
+        "title": "Royal Enfield: Shotgun 650",
+        "url": "https://en.wikipedia.org/wiki/Royal_Enfield#Shotgun_650",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "HARRIS",
+      "clue": "Name the British motorcycle design firm acquired by Royal Enfield in 2015.",
+      "topic": "other",
+      "source": {
+        "title": "Royal Enfield: History",
+        "url": "https://en.wikipedia.org/wiki/Royal_Enfield#History",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "TRIPPER",
+      "clue": "What is the name of the navigation system offered on the Super Meteor 650?",
+      "topic": "other",
+      "source": {
+        "title": "Royal Enfield: Meteor 350/Super Meteor 650",
+        "url": "https://en.wikipedia.org/wiki/Royal_Enfield#Meteor_350/Super_Meteor_650",
+        "published_date": "2027-01-02"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "CHENNAI",
+      "clue": "Which Tamil Nadu city serves as the home and manufacturing base for Royal Enfield?",
+      "topic": "other",
+      "source": {
+        "title": "Royal Enfield",
+        "url": "https://en.wikipedia.org/wiki/Royal_Enfield",
+        "published_date": "2027-01-02"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [],
+      "gave_up": false,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [],
+      "gave_up": false,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [],
+      "gave_up": false,
+      "words_solved": 0
+    }
+  ]
+}

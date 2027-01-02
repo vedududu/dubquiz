@@ -1,4 +1,5 @@
 """A small web page where you can solve a puzzle yourself, then see what each of the three fans guessed.
+A second screen, "Brand quizzes", is a demo of sponsored quizzes, made by brand_quiz.py.
 
 Run it:   streamlit run play_screen.py
 
@@ -21,6 +22,8 @@ INTRO = {"sports_fan": "Three misses in a row and I'm out!", "entertainment_fan"
          "current_affairs_fan": "I can take six misses."}
 TARGET = (5, 6)
 MORE = "More puzzles"
+NEWS, BRAND = "News crosswords", "Brand quizzes (demo)"
+COUPON_AT = 5                         # words to solve for the sample coupon, the same as the lower end of the target
 
 STYLE = """<style>
 .stApp{background:radial-gradient(#f2b50b 1.7px,transparent 2px) 0 0/13px 13px #ffd23f}
@@ -31,7 +34,7 @@ STYLE = """<style>
 .panel{background:#fff;border:4px solid #141010;box-shadow:7px 7px 0 #141010;padding:16px;margin:0 8px 10px 0;color:#141010}
 .fan{display:block;width:100%}
 .stApp [data-testid=stButtonGroup] button{background:#fff;border:3px solid #141010;box-shadow:3px 3px 0 #141010;color:#141010;font-size:15px;font-weight:700;padding:7px 15px;margin:0 6px 6px 0}
-.stApp [data-testid=stButtonGroup] button:hover{background:#cfe6ff}.stApp [data-testid=stButtonGroup] button[aria-checked=true]{background:#d6322c;color:#fff}
+.stApp [data-testid=stButtonGroup] button:hover{background:#cfe6ff}.stApp [data-testid=stButtonGroup] button[aria-checked=true],.stApp [data-testid=stButtonGroup] button[aria-checked=true]:hover{background:#d6322c;color:#fff}
 .stApp [role=tab][aria-selected=true] p{color:#a11d18}.stApp [data-testid=stCaptionContainer] p{color:#141010;opacity:1}.stApp [data-testid=stCaptionContainer]{opacity:1}
 .bubble{position:relative;background:#fff;border:3px solid #141010;border-radius:16px;padding:8px 12px;font-weight:700;font-size:14px;line-height:1.3;color:#141010}
 .bubble::after{content:"";position:absolute;left:50%;bottom:-11px;width:15px;height:15px;background:#fff;border:solid #141010;border-width:0 3px 3px 0;transform:rotate(45deg)}
@@ -51,6 +54,7 @@ STYLE = """<style>
 .wide th,.wide td{text-align:left;vertical-align:top;padding:9px 10px;border:2px solid #141010}.wide th{background:#cfe6ff}
 .wide small{display:block;color:#4b4340;font-size:13px}
 .yes{background:#c9f2d6}.no{background:#ffd5ce}
+.banner.brand{background:#12806a;align-items:center;grid-template-columns:minmax(0,1fr) auto}.stamp{font:clamp(26px,3vw,40px)/1 "Arial Black","Segoe UI Black",Impact,sans-serif;color:#141010;background:#ffd23f;border:4px solid #141010;padding:10px 18px;rotate:6deg;margin:0 12px 14px 0}
 @media(max-width:800px){.banner{grid-template-columns:minmax(0,1fr);gap:0;padding:18px 12px 0}.banner .about{font-size:16px;margin:14px 0 18px}.fans{gap:8px}.fans .bubble{font-size:13px;padding:6px 8px}}
 </style>"""
 
@@ -67,6 +71,11 @@ def picture(fan, sad=False):
     """A fan as an image, smiling or sad. Streamlit removes drawings that are written directly into a page."""
     svg = drawing(fan).replace('class="smile"' if sad else 'class="frown"', 'display="none"')
     return f"<img class='fan' alt='{FANS[fan]}' src='data:image/svg+xml;base64,{base64.b64encode(svg.encode()).decode()}'>"
+
+
+def brand_banner():
+    return ("<div class='banner brand'><div><h1>Brand quizzes</h1><p class='about'>Solve 8 clues about a brand. "
+            f"Get {COUPON_AT} right to unlock a sample coupon.</p></div><div class='stamp'>Demo</div></div>")
 
 
 def banner():
@@ -109,6 +118,8 @@ def solve_page(puzzle, plays):
             "fans": [{"key": fan, "name": name, "solved": solved_by(puzzle, plays[fan]), "gave_up": plays[fan]["gave_up"],
                       "gives_up_after": GIVES_UP_AFTER[fan]} for fan, name in FANS.items() if fan in plays and plays[fan]["attempts"]],
             "art": {who: drawing(who) for who in ("you", *FANS)}}
+    if "brand" in puzzle:
+        data["brand"] = {"name": puzzle["brand"], "needed": COUPON_AT, "code": f"DEMO-{puzzle['brand'].upper().replace(' ', '')}"}
     # "<" is written as a code, so no text from the news can ever be read as part of the page.
     safe = json.dumps(data).replace("<", "\\u003c")
     return (HERE / "solve.html").read_text(encoding="utf-8").replace("PUZZLE_DATA;", safe + ";", 1)
@@ -204,9 +215,22 @@ def choose_puzzle(puzzles):
     return st.selectbox("Puzzles from the learning rounds and the tests", others, format_func=title) if picked == MORE else picked
 
 
+def brands_screen(quizzes):
+    """The demo of sponsored quizzes. Nobody but you plays these, and they have nothing to do with the learning."""
+    st.html(brand_banner())
+    name = st.pills("Choose a brand", list(quizzes), default=list(quizzes)[0], format_func=lambda n: quizzes[n]["brand"]) or list(quizzes)[0]
+    quiz = quizzes[name]
+    st.caption(f"A demo of how a quiz could earn money: a brand pays for the quiz, and good players get its coupon. {quiz['brand']} is not "
+               f"involved, and the coupon is not real. The facts come from Wikipedia, read on {date.fromisoformat(quiz['news_date']):%d %B %Y}.")
+    st.iframe(solve_page(quiz, {}), height=760)
+
+
 def main():
     st.set_page_config(page_title="News crossword", layout="wide")
     st.html(STYLE)
+    quizzes = {f.stem: read(f) for f in sorted((HERE / "brands").glob("*.json"))}
+    if quizzes and st.pills("Screen", [NEWS, BRAND], default=NEWS, label_visibility="collapsed") == BRAND:
+        return brands_screen(quizzes)
     st.html(banner())
     # The final puzzles first, then the learning rounds, then the ones made for tests.
     files = sorted((HERE / "puzzles").rglob("*.json"), key=lambda f: ({"final": 0, "puzzles": 1}.get(f.parent.name, 2), f.stem))

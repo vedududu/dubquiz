@@ -63,6 +63,12 @@ ul{list-style:none;margin:0 0 18px;padding:0}
 #scores .note{color:var(--ink);margin-top:12px}
 .confetti{position:fixed;z-index:9;top:-20px;width:11px;height:16px;border:2px solid var(--ink);animation:fall 2.6s linear forwards;pointer-events:none}
 @keyframes fall{to{transform:translateY(760px) rotate(620deg);opacity:.2}}
+
+/* Brand quizzes only: the sample coupon */
+.coupon{position:relative;margin:12px 0 0;padding:14px 18px 14px 30px;background:#fff;border:3px dashed var(--ink);border-radius:12px}
+.coupon b{display:block;font:30px/1.1 var(--loud);color:#a11d18;margin:4px 0}
+.coupon.locked{background:#f1ebe0}.coupon.locked b{color:var(--soft)}
+.coupon p{margin:0}
 [hidden]{display:none!important}
 @media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}.panel{padding:12px}.lane{grid-template-columns:88px 1fr 56px;font-size:14px}.square input{font-size:18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.confetti,#burst{display:none}}
@@ -236,6 +242,13 @@ $("check").onclick = () => {
 };
 $("hint").onclick = () => {
   hinted.add(current);
+  if (puzzle.brand) {
+    const first = inputs[current.squares[0]];
+    first.value = first.dataset.letter;
+    first.parentNode.classList.remove("wrong");
+    update();
+    return solved.size === words.length ? finish() : choose(current, true);
+  }
   current.item.append(make("p", "after", `Headline: ${current.title}`));
   choose(current, true);
 };
@@ -264,10 +277,20 @@ function showAnswer(w) {
   const line = make("p", "after");
   const link = make("a", "", "Read the story");
   Object.assign(link, {href: /^https?:/.test(w.url) ? w.url : "#", target: "_blank", rel: "noopener noreferrer"});
-  line.append(make("b", "", w.answer), `. Solved by: ${names.join(", ") || "nobody"}. `, link);
+  if (puzzle.brand) link.textContent = "Read more on Wikipedia";
+  line.append(make("b", "", w.answer), puzzle.brand ? ". " : `. Solved by: ${names.join(", ") || "nobody"}. `, link);
   w.item.append(line);
 }
+// Brand quizzes: a good score opens the sample coupon. In a real product the code would come from a server, not from this page.
+function showCoupon() {
+  const won = solved.size >= puzzle.brand.needed, coupon = make("div", `coupon${won ? "" : " locked"}`);
+  coupon.append(make("p", "", won ? "Coupon unlocked" : `Coupon locked: ${puzzle.brand.needed} of ${words.length} opens it`), make("b", "", won ? puzzle.brand.code : "? ? ? ? ?"),
+    make("p", "note", `Demo only, not a real offer. ${puzzle.brand.name} is not involved.`));
+  $("scores").append(make("h2", "", `You solved ${solved.size} of ${words.length}`), coupon);
+  $("scores").hidden = false;
+}
 function showScores() {
+  if (puzzle.brand) return showCoupon();
   const fans = puzzle.fans.map(f => ({...f, count: f.solved.length}));
   const beaten = fans.filter(f => solved.size > f.count).length, level = fans.filter(f => solved.size === f.count).length;
   const title = !fans.length ? `You solved ${solved.size} of ${words.length}` : beaten === fans.length ? "You beat all three fans!" :
@@ -289,6 +312,7 @@ function showScores() {
   $("scores").append(make("p", "note", (hints ? `You used the headline for ${hints} of yours. ` : "") + note));
   $("scores").hidden = false;
 }
+if (puzzle.brand) $("hint").textContent = "Hint: show the first letter";
 choose(current);
 
 // Make the frame around this page as tall as the page. Skip it while the other tab is open, when the width is 0.
