@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-05",
+  "news_date": "2026-12-05",
+  "grid": [
+    "#####DHAR",
+    "NEPAL###O",
+    "##A##K##H",
+    "##SCALEAI",
+    "##S##R##T",
+    "#EETHA###",
+    "##D##H###",
+    "#####U###",
+    "##GILL###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "DHAR",
+      "clue": "Director whose spy franchise starring Ranveer Singh crossed 3,100 crore worldwide (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranveer Singh’s Dhurandhar franchise to return to theatres as a mega marathon on March 19, 2027",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/ranveer-singhs-dhurandhar-franchise-to-return-to-theatres-as-a-mega-marathon-on-march-19-2027-10992802",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ROHIT",
+      "clue": "Former captain who refocused on playing purely as a batter to target 2027 (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "'My goal was to play 2027 World Cup': Rohit Sharma opens up on giving up India captaincy, playing as pure batter - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/goal-play-2027-world-cup-174308122.html",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "NEPAL",
+      "clue": "Neighbouring nation whose film authorities banned Udta Teer over jokes about Pakistan and China",
+      "topic": "entertainment",
+      "source": {
+        "title": "EXCLUSIVE: After denying certification to Udta Teer, Nepal censor board awards Salman Khan’s Maatrubhumi an ‘A’ rating; a RARE instance of a film getting different censor ratings in India and Nepal : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-after-denying-certification-to-udta-teer-nepal-censor-board-awards-salman-khans-maatrubhumi-an-a-rating-a-rare-instance-of-a-film-getting-different-censor-ratin",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "PASSED",
+      "clue": "Approved by Parliament, as the bills raising Lower House strength to 850 were",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delimitation Bills Passed: Lok Sabha Could Reach 850",
+        "url": "https://indiax24.com/politics/parliament-passes-delimitation-bill-lok-sabha-850-seats",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "KLRAHUL",
+      "clue": "Wicketkeeper-batter named as India's new ODI vice-captain replacing Shreyas Iyer (2,5)",
+      "topic": "sports",
+      "source": {
+        "title": "India pick Siraj for white-ball series against Lanka, Rah...",
+        "url": "https://www.gulftoday.ae/sport/2026/12/05/india-pick-siraj-for-white-ball-series-against-lanka-rahul-replaces-iyer-as-odi-vice-captain",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "SCALEAI",
+      "clue": "Meta-backed AI training startup that cut dozens of roles in its frontier data team (5,2)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Scale AI layoffs: Meta-backed startup cuts dozens of jobs in frontier data team amid restructuring",
+        "url": "https://www.livemint.com/companies/news/scale-ai-layoffs-meta-backed-startup-cuts-dozens-of-jobs-in-frontier-data-team-amid-restructuring-11796444709847.html",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "EETHA",
+      "clue": "Lavani-inspired drama starring Shraddha Kapoor that collected 6.15 crore net on its first day",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Box Office Day 1: Shraddha Kapoor film fails to recreate Stree 2 magic, earns Rs 7.25 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/eetha-box-office-day-1-shraddha-kapoor-film-earns-rs-7-crore-10992448/lite",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "GILL",
+      "clue": "Skipper needing 68 runs against Sri Lanka to reach 1,000 ODI runs in 2026 (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "India 1 Win Away From Creating New ODI Record In 3-Match Series Against Sri Lanka",
+        "url": "https://www.news18.com/cricket/india-1-win-away-from-creating-new-odi-record-in-3-match-series-against-sri-lanka-ws-l-10454019.html",
+        "published_date": "2026-12-05"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "2D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "3A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "4D",
+          "guess": "PASSED"
+        },
+        {
+          "word": "5D",
+          "guess": "KLRAHUL"
+        },
+        {
+          "word": "6A",
+          "guess": "SCALEAI"
+        },
+        {
+          "word": "7A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "8A",
+          "guess": "GILL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DHAR"
+        },
+        {
+          "word": "2D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "3A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "6A",
+          "guess": "SCALEAI"
+        },
+        {
+          "word": "7A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "3A",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "4D",
+          "guess": "PASSED"
+        },
+        {
+          "word": "6A",
+          "guess": "SCALEAI"
+        },
+        {
+          "word": "7A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "8A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

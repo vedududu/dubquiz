@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-16",
+  "news_date": "2026-12-16",
+  "grid": [
+    "#B#######",
+    "MARESCA#M",
+    "#I#K####E",
+    "#J#T#P##N",
+    "##VARMA#D",
+    "#####M##I",
+    "BENSTOKES",
+    "#####D###",
+    "#BHUMI###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "BAIJ",
+      "clue": "State Congress unit president who alleged intelligence failures led to assembly vandalism (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After Chhattisgarh assembly breach, resignation calls and sharp pushback follow",
+        "url": "https://www.hindustantimes.com/india-news/after-chhattisgarh-assembly-breach-resignation-calls-and-sharp-pushback-follow-101797420646340.html",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "MARESCA",
+      "clue": "Manchester City boss facing questions regarding potential player departures during the winter window (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League clubs blast ‘nonsense’ Man City 114 charges decision that could change the whole season",
+        "url": "https://www.sportbible.com/football/football-news/man-city/premier-league-man-city-114-charges-nonsense-blast-743705-20261216",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "EKTA",
+      "clue": "Television and film producer outside whose Andheri office a gunfire incident was reported (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gunfire outside Ekta Kapoor's office raises security concerns in Bollywood - OnlineKhabar English News",
+        "url": "https://english.onlinekhabar.com/gunfire-outside-ekta-kapoors-office-raises-security-concerns-in-bollywood.html",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "MENDIS",
+      "clue": "Skipper whose side was bowled out for 301 in the second ODI (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "India Create History, Become 1st Team In The World To Win 100 ODIs Against One Opponent",
+        "url": "https://www.news18.com/cricket/india-create-history-become-1st-team-in-the-world-to-win-100-odis-against-one-opponent-10470467.html",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "PMMODI",
+      "clue": "National leader who sent warm birthday wishes to Union Minister H.D. Kumaraswamy (2,4)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi extends birthday wishes to HD Kumaraswamy, lauds efforts in steel, heavy industries sectors",
+        "url": "https://www.thehawk.in/news/india/pm-modi-extends-birthday-wishes-to-hd-kumaraswamy-lauds-efforts-in-steel-heavy-industries-sectors",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "VARMA",
+      "clue": "Filmmaker directing the upcoming action drama Police Company based on true Mumbai underworld events (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "EXCLUSUVE: Harshvardhan Rane celebrates Police Company shoot wrap with a striking new look on his birthday : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/exclusuve-harshvardhan-rane-celebrates-police-company-shoot-wrap-with-a-striking-new-look-on-his-birthday",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BENSTOKES",
+      "clue": "Former England captain snapped up by Kolkata Knight Riders for fourteen crore rupees (3,6)",
+      "topic": "sports",
+      "source": {
+        "title": "IPL 2027 auction: Ben Stokes returns to Indian Premier League after 3 years as KKR sign a possible captain for ₹14 cr",
+        "url": "https://www.livemint.com/sports/cricket-news/ipl-2027-auction-ben-stokes-returns-to-indian-premier-league-after-3-years-as-kkr-sign-a-possible-captain-for-rs-14-cr-11797402403128.html",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "BHUMI",
+      "clue": "Actress who confessed to having a massive teenage crush on her co-star (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Adhure Hum Adhure Tum music event: Bhumi Pednekar reveals her MASSIVE teenage crush on Imran Khan and how her sister helped MANIFEST their film together: “Jaane Tu Ya Jaane Na dekh ke hum sab aisa hi pyaar chahte the” : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/adhure-hum-adhure-tum-music-event-bhumi-pednekar-reveals-her-massive-teenage-crush-on-imran-khan-and-how-her-sister-helped-manifest-their-film-together-jaane-tu-ya-jaane-na-dekh-ke-hum-sab",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "3D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "5D",
+          "guess": "PMMODI"
+        },
+        {
+          "word": "7A",
+          "guess": "BENSTOKES"
+        },
+        {
+          "word": "8A",
+          "guess": "BHUMI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "4D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "5D",
+          "guess": "PMMODI"
+        },
+        {
+          "word": "6A",
+          "guess": "VARMA"
+        },
+        {
+          "word": "8A",
+          "guess": "BHUMI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BAIJ"
+        },
+        {
+          "word": "3D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "5D",
+          "guess": "PMMODI"
+        },
+        {
+          "word": "8A",
+          "guess": "BHUMI"
+        },
+        {
+          "word": "4D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

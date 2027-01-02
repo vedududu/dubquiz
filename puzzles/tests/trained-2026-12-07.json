@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "trained-2026-12-07",
+  "news_date": "2026-12-07",
+  "grid": [
+    "DANGAL###",
+    "###I#####",
+    "#TILAK###",
+    "###L#E##D",
+    "##B##R##E",
+    "##IMRAN#E",
+    "##H##L##P",
+    "##A##A##T",
+    "##R##MODI"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "DANGAL",
+      "clue": "Highest-grossing Bollywood film worldwide whose record Ramayana is fast approaching without China release.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana box office collection day 32: Ranbir Kapoor-starrer second Indian film to earn Rs 1,900 cr worldwide",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/ramayana-box-office-collection-day-32-ranbir-kapoor-rs-1900-cr-salman-maatrubhumi-10994650",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "GILL",
+      "clue": "Captain who led India to a scoreless two-match Test series draw against New Zealand. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Josh Hazlewood wants to see how 'fearless' India players handle downturn in form",
+        "url": "https://indianexpress.com/article/sports/cricket/josh-hazlewood-india-fearless-downturn-in-form-bgt-2027-10995385",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "TILAK",
+      "clue": "Young batter who revealed at Agenda AajTak he quit social media for eighteen months. (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "After Gautam Gambhir’s dig at commentators, Tilak Varma talks about dealing with criticism",
+        "url": "https://www.indiatoday.in/amp/sports/cricket/story/tilak-varma-criticism-rohit-sharma-advice-gautam-gambhir-commentators-3056160-2026-12-07",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "KERALAM",
+      "clue": "Southern state yielding the highest grassroots registrations for the Cockroach Janata Party's school initiative.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\"Nobody is against women's reservation\": CJP activist Saurav Das slams Delimitation Bill, alleges BJP will benefit",
+        "url": "https://m.economictimes.com/news/politics-and-nation/nobody-is-against-womens-reservation-cjp-activist-saurav-das-slams-delimitation-bill-alleges-bjp-will-benefit/articleshow/136512700.cms",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "DEEPTI",
+      "clue": "All-rounder who said the Lord's Test win boosted India's confidence before South Africa clash. (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "\"We want to play our best cricket\": Deepti Sharma says Lord's Test win has boosted India's confidence ahead of South Africa clash",
+        "url": "https://www.tribuneindia.com/news/sports/we-want-to-play-our-best-cricket-deepti-sharma-says-lords-test-win-has-boosted-indias-confidence-ahead-of-south-africa-clash",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "BIHAR",
+      "clue": "First Indian state to formally ratify the Constitution 132nd Amendment Bill.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bihar Becomes First Indian State To Ratify 132nd Amendment Bill; Assam, MP Follow Suit",
+        "url": "https://www.dynamitenews.com/national/mp-bihar-assam-ratify-132nd-amendment-bill-delimitation-2029-elections",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "IMRAN",
+      "clue": "Actor who tendered an apology after being issued a 'Leave India' notice following protests. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Imran Khan gets relief from Bombay High Court in ‘Leave India’ notice case, next hearing on January 4 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/imran-khan-gets-relief-from-bombay-high-court-in-leave-india-notice-case-next-hearing-on-january-4",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "MODI",
+      "clue": "Prime Minister accused by opposition leaders of executing a long-term lower house power grab. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India's Opposition Calls 50%-Plus Lower House Expansion Modi's Long-Term Power Grab - MK",
+        "url": "https://www.mk.co.kr/en/world/12227522",
+        "published_date": "2026-12-07"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "TILAK"
+        },
+        {
+          "word": "5D",
+          "guess": "DEEPTI"
+        },
+        {
+          "word": "6D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "7A",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "KERALAM"
+        },
+        {
+          "word": "5D",
+          "guess": "DEEPTI"
+        },
+        {
+          "word": "6D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "7A",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -17,6 +17,9 @@ These rules were written and saved in git before the first puzzle of this test w
   days, from the clues the finished creator already had approved. It is trained only on results saved before this test, and
   compared with the finished creator by the same measure and the same mark.
 
+What happened: on 1 January 2027 the free AI limits ran out after 10 of the 16 new days. We saw the results so far and first
+decided to stop there. The next day we finished the other 6 days after all. The rules above did not change.
+
 Only free keys are used. Several days run at the same time. If a free limit stops it, run the same command again
 later and it continues from the last finished step.
 """
@@ -49,6 +52,8 @@ LAST, FINAL_DAY = date(2026, 12, 19), date(2026, 12, 10)
 BEFORE = [str(d) for d in (LAST - timedelta(days=n) for n in range(21)) if d != FINAL_DAY]
 NEW_DAYS, SPARE_DAYS = BEFORE[:16], BEFORE[16:]   # 19 to 3 December, then 2 December and older if a day is left out
 AT_ONCE = 4                                       # days worked on at the same time
+PAUSED = ("The test was paused after 10 of the 16 new days, when the free AI limits ran out, and we saw the results so far. "
+          "The other 6 days were finished the next day. The days, the measure and the mark did not change.")
 TRIES = 12                                        # how often we come back to a day when an AI service was too busy
 
 # ---------- The keys: each request goes to the next one in line ----------
@@ -225,6 +230,8 @@ def write_report(results, left_out, fingerprint):
            f"(fingerprint `{fingerprint}`), news, AI models and three fans. The finished one has the notebook from the 5 learning rounds. The other has an empty one.", ""]
     if len(new) < len(NEW_DAYS):
         out += [f"**Not finished yet: {len(new)} of {len(NEW_DAYS)} new days.**", ""]
+    else:
+        out += [PAUSED, ""]
     if new:
         out += part(f"Main result: the {len(new)} new days", pick("learned", new), pick("never-learned", new))
     out += part(f"All {len(days)} days together", pick("learned", days), pick("never-learned", days))

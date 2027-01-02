@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-05",
+  "news_date": "2026-12-05",
+  "grid": [
+    "######G#N",
+    "#BUMRAH#E",
+    "######O#P",
+    "#P#RUSSIA",
+    "#A#O##E#L",
+    "#S#H#D###",
+    "#S#I#H###",
+    "#EETHA###",
+    "#D###R###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "GHOSE",
+      "clue": "TMC deputy leader who questioned having a truncated parliamentary session during Christmas (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Oppn slams short Winter Session, says Parliament being made 'irrelevant'",
+        "url": "https://www.business-standard.com/politics/oppn-slams-short-winter-session-says-parliament-being-made-irrelevant-126120500305_1.html",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "NEPAL",
+      "clue": "Neighbouring nation whose film authorities banned Udta Teer over jokes about Pakistan and China",
+      "topic": "entertainment",
+      "source": {
+        "title": "EXCLUSIVE: After denying certification to Udta Teer, Nepal censor board awards Salman Khan’s Maatrubhumi an ‘A’ rating; a RARE instance of a film getting different censor ratings in India and Nepal : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-after-denying-certification-to-udta-teer-nepal-censor-board-awards-salman-khans-maatrubhumi-an-a-rating-a-rare-instance-of-a-film-getting-different-censor-ratin",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "BUMRAH",
+      "clue": "Fast bowler returning to India's ODI squad following his recovery from knee trouble (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "India pick Siraj for white-ball series against Lanka, Rah...",
+        "url": "https://www.gulftoday.ae/sport/2026/12/05/india-pick-siraj-for-white-ball-series-against-lanka-rahul-replaces-iyer-as-odi-vice-captain",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "PASSED",
+      "clue": "Approved by Parliament, as the bills raising Lower House strength to 850 were",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delimitation Bills Passed: Lok Sabha Could Reach 850",
+        "url": "https://indiax24.com/politics/parliament-passes-delimitation-bill-lok-sabha-850-seats",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "RUSSIA",
+      "clue": "Nation that invited Indian cleanliness creator Bittu Tabahi to tour its snowy streets",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Social Media Figure Bittu Tabahi Visits Russia and Highlights Cleanliness Contrast with India",
+        "url": "https://www.indianewsnetwork.com/en/social-media-figure-bittu-tabahi-visits-russia-highlights-cleanliness-contrast-india-20261205",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "ROHIT",
+      "clue": "Former captain who refocused on playing purely as a batter to target 2027 (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "'My goal was to play 2027 World Cup': Rohit Sharma opens up on giving up India captaincy, playing as pure batter - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/goal-play-2027-world-cup-174308122.html",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "DHAR",
+      "clue": "Director whose spy franchise starring Ranveer Singh crossed 3,100 crore worldwide (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranveer Singh’s Dhurandhar franchise to return to theatres as a mega marathon on March 19, 2027",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/ranveer-singhs-dhurandhar-franchise-to-return-to-theatres-as-a-mega-marathon-on-march-19-2027-10992802",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "EETHA",
+      "clue": "Lavani-inspired drama starring Shraddha Kapoor that collected 6.15 crore net on its first day",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Box Office Day 1: Shraddha Kapoor film fails to recreate Stree 2 magic, earns Rs 7.25 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/eetha-box-office-day-1-shraddha-kapoor-film-earns-rs-7-crore-10992448/lite",
+        "published_date": "2026-12-05"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "3A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "4D",
+          "guess": "PASSED"
+        },
+        {
+          "word": "5A",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "5D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "7A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "4D",
+          "guess": "PASSED"
+        },
+        {
+          "word": "5A",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "5D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "6D",
+          "guess": "DHAR"
+        },
+        {
+          "word": "7A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GHOSE"
+        },
+        {
+          "word": "2D",
+          "guess": "NEPAL"
+        },
+        {
+          "word": "4D",
+          "guess": "PASSED"
+        },
+        {
+          "word": "5A",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "5D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "7A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

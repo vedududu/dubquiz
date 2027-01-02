@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-07",
+  "news_date": "2026-12-07",
+  "grid": [
+    "##LAKHIA#",
+    "####U####",
+    "P#SAMSON#",
+    "A###A###G",
+    "S##ARTETA",
+    "C#######N",
+    "HAZLEWOOD",
+    "I#######H",
+    "M###DELHI"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "LAKHIA",
+      "clue": "Director alleging heavy censorship kept his war drama from naming China or Galwan. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Couldn’t even mention India, China or soldiers’: Apoorva Lakhia confirms Salman Khan’s Maatrubhumi faced restrictions",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/faced-restrictions-salman-khan-maatrubhumi-confirms-apoorva-lakhia-could-not-mention-india-china-soldiers-10995057",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "KUMAR",
+      "clue": "Star joining Rohit Shetty's comedy franchise as the fresh new antagonist. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love & War to Monster: 4 Big December Trailer Dates Out",
+        "url": "https://bollywoodsociety.com/bollywood/december-bollywood-trailer-dates",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "PASCHIM",
+      "clue": "Proposed replacement word for West in the legislative resolution to rename Bengal.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "West Bengal Assembly passes bill seeking to allow shops to operate for 24 hours",
+        "url": "https://www.hindustantimes.com/india-news/west-bengal-assembly-passes-bill-seeking-to-allow-shops-to-operate-for-24-hours-101796648693989-amp.html",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "SAMSON",
+      "clue": "Wicketkeeper-batter whose future was labeled bleak after being dropped from the T20I squad. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "'Sanju Samson Will Be Forgotten Quickly': India's World Cup Hero Faces Uncertain Future",
+        "url": "https://www.news18.com/cricket/sanju-samson-will-be-forgotten-quickly-indias-world-cup-hero-faces-uncertain-future-ws-l-10456323.html",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "GANDHI",
+      "clue": "Opposition leader warning democracy would finish if parliament swells to 850 seats. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India's Opposition Calls 50%-Plus Lower House Expansion Modi's Long-Term Power Grab - MK",
+        "url": "https://www.mk.co.kr/en/world/12227522",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "ARTETA",
+      "clue": "Manager defending his league leaders despite a four-match drawing streak in the league. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Arsenal one game away from equalling unwanted Premier League record that spells danger",
+        "url": "https://www.mirror.co.uk/sport/football/news/arsenal-form-premier-league-record-37951115",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "HAZLEWOOD",
+      "clue": "Australian pacer warning India's young squad of tougher phases once opponents spot patterns. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "'They're a bit more fearless': Hazlewood on India's new generation of Test cricketers, warns of tougher phases ahead - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/theyre-bit-more-fearless-hazlewood-172600805.html",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "DELHI",
+      "clue": "Capital region where strong northwesterly winds brought the AQI down to 65.",
+      "topic": "other",
+      "source": {
+        "title": "AQI improves from 400 to 65: Delhi-NCR sees blue skies as toxic pollution clears",
+        "url": "https://www.indiatoday.in/amp/science/story/delhi-ncr-aqi-drops-from-400-to-65-as-northwesterly-winds-clear-pollution-3055839-2026-12-07",
+        "published_date": "2026-12-07"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "6A",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "7A",
+          "guess": "HAZLEWOOD"
+        },
+        {
+          "word": "8A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LAKHIA"
+        },
+        {
+          "word": "2D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "8A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PASCHIM"
+        },
+        {
+          "word": "5D",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "8A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

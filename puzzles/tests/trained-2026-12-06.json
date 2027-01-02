@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-06",
+  "news_date": "2026-12-06",
+  "grid": [
+    "#F#S#####",
+    "#ADARSH##",
+    "#D#N#H###",
+    "#N#J#R###",
+    "MADURAI#K",
+    "#V###D##O",
+    "#I#LADAKH",
+    "#S###H##L",
+    "##TALAL#I"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "FADNAVIS",
+      "clue": "Maharashtra Chief Minister who announced the expansion of drought-affected talukas (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Drought-hit talukas rise to 316 in Maharashtra; farm loan waiver scheme to continue: Fadnavis - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/drought-hit-talukas-rise-to-316-in-maharashtra-farm-loan-waiver-scheme-to-continue-fadnavis-20049208.htm",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SANJU",
+      "clue": "Kerala batter dropped from the Indian squad for the Sri Lanka T20I series (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "'India could have dropped Abhishek for Sanju, but...': Former opener on T20I squad",
+        "url": "https://indianexpress.com/article/sports/cricket/former-cricketer-says-it-is-abhishek-who-should-have-been-axed-not-samson-10993820",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "ADARSH",
+      "clue": "Trade analyst who described Salman Khan as a wounded tiger after Maatrubhumi (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maatrubhumi nets Rs. 6.49 cr on Day 2, but Monster is next Eid",
+        "url": "https://bollywoodsociety.com/bollywood/salman-khan-maatrubhumi-day2-monster-eid-2027",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "SHRADDHA",
+      "clue": "Actor whose dance drama Eetha collected nearly 22 crore in two days (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha box office collection day 2: Shraddha Kapoor’s film earns Rs 22 cr worldwide, overtakes Salman Khan’s Maatrubhumi",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/eetha-box-office-collection-day-2-shraddha-kapoor-rs-22-cr-salman-khan-maatrubhumi-10993553/lite",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "MADURAI",
+      "clue": "City where PM Modi addressed a rally concerning the Thiruparankundram temple row",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM flags conspiracy over Karthigai Deepam lighting, promises lasting solution - Tamil Nadu News",
+        "url": "https://www.indiatoday.in/india/tamil-nadu/story/karthigai-deepam-row-narendra-modi-lasting-solution-thiruparankundram-deepathoon-3055325-2026-12-06",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "KOHLI",
+      "clue": "Batter needing one century in the Sri Lanka series to break Sachin Tendulkar's world record (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli Needs 1 Century In India-Sri Lanka ODI Series To Break Sachin Tendulkar's World Record",
+        "url": "https://www.news18.com/cricket/virat-kohli-needs-1-century-in-india-sri-lanka-odi-series-to-break-sachin-tendulkars-world-record-ws-l-10455002.html",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "LADAKH",
+      "clue": "High-altitude region where cast members faced freezing temperatures while shooting Maatrubhumi",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maatrubhumi actor recalls tough Ladakh shoot of Salman Khan's film, says people were injured and many fainted on set",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-actor-recalls-tough-ladakh-shoot-of-salman-khan-film-says-people-were-injured-and-many-fainted-on-set-101796545193674-amp.html",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "TALAL",
+      "clue": "Midfielder whose creative spark helped Chennaiyin fight back against NorthEast United (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "ISL: Chennaiyin FC beat NorthEast United 3-1 to move to fourth",
+        "url": "https://ground.news/article/isl-chennaiyin-fc-beat-northeast-united-3-1-to-move-to-fourth",
+        "published_date": "2026-12-06"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FADNAVIS"
+        },
+        {
+          "word": "2D",
+          "guess": "SANJU"
+        },
+        {
+          "word": "4D",
+          "guess": "SHRADDHA"
+        },
+        {
+          "word": "6D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "8A",
+          "guess": "TALAL"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "ADARSH"
+        },
+        {
+          "word": "4D",
+          "guess": "SHRADDHA"
+        },
+        {
+          "word": "1D",
+          "guess": "FADNAVIS"
+        },
+        {
+          "word": "6D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "7A",
+          "guess": "LADAKH"
+        },
+        {
+          "word": "2D",
+          "guess": "SANJU"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FADNAVIS"
+        },
+        {
+          "word": "4D",
+          "guess": "SHRADDHA"
+        },
+        {
+          "word": "5A",
+          "guess": "MADURAI"
+        },
+        {
+          "word": "6D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "7A",
+          "guess": "LADAKH"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

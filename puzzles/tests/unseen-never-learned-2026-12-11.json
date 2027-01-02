@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-11",
+  "news_date": "2026-12-11",
+  "grid": [
+    "O###G####",
+    "O###I#G#R",
+    "TAMILNADU",
+    "Y###L#N#D",
+    "###Y##D#H",
+    "##GAMBHIR",
+    "###D##I#A",
+    "TIWARI###",
+    "###V#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "OOTY",
+      "clue": "Hill station chosen along with Mumbai as a shooting location for 1920: Cold Winter",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anand Pandit and Vikram Bhatt’s 1920: Cold Winter begins filming today, stars Ahan Shetty, Anya Singh and Larissa Bonesi : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/anand-pandit-and-vikram-bhatts-1920-cold-winter-begins-filming-today-stars-ahan-shetty-anya-singh-and-larissa-bonesi",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "GILL",
+      "clue": "Regular Indian ODI captain likely to sit out the Zimbabwe games to prepare for Australia (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI to name new India captain for ZIM ODIs as Test regulars set to prepare for BGT 2027 - Reports",
+        "url": "https://khelnow.com/cricket/bcci-name-new-india-captain-zim-odis-202612",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "GANDHI",
+      "clue": "Leader of Opposition who alleged corporate India was remaining silent over a forced listing (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sitharaman Rejects Rahul's 'Coerced Transfer' Charge, Says It Shows Typical Congress Mindset; What Is Tata Sons IPO Row",
+        "url": "https://www.thedailyjagran.com/india/news/tata-sons-ipo-row-sitharaman-rejects-rahul-coerced-transfer-charge-says-it-shows-typical-congress-mindset-10339517",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "RUDHRA",
+      "clue": "Character played by Mahesh Babu seen riding a white bull on an Empire magazine cover",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mahesh Babu’s Rudhra features on Empire magazine’s 2027 preview cover alongside Superman, Doctor Doom : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/south-cinema/mahesh-babus-rudhra-features-on-empire-magazines-2027-preview-cover-alongside-superman-doctor-doom",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "TAMILNADU",
+      "clue": "Southern state whose chief minister faced opposition barbs following an appearance in Norway (5,4)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "DMK, AIADMK target Tamil Nadu CM Vijay over ‘sleeping peacefully’ at Nobel event in Norway",
+        "url": "https://www.hindustantimes.com/india-news/dmk-aiadmk-target-tamil-nadu-cm-vijay-over-sleeping-peacefully-at-nobel-peace-prize-event-in-norway-101796968007113-amp.html",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "YADAV",
+      "clue": "Chief Minister of Madhya Pradesh who survived a no-confidence motion brought by the opposition (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress MLAs Refuse To End Overnight Dharna In MP Assembly After No-Trust Motion Defeat BJP MLAs Ran Away",
+        "url": "https://news.abplive.com/news/india/congress-mlas-refuse-to-end-overnight-dharna-in-mp-assembly-after-no-trust-motion-defeat-bjp-mlas-ran-away-1879841",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "GAMBHIR",
+      "clue": "India head coach reprimanded by the cricket board after fiery comments against former players (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI intervenes in Gautam Gambhir controversy: Indian board reprimand India coach, apologises to ex-Cricketers - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/bcci-intervenes-gautam-gambhir-controversy-064934613.html",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "TIWARI",
+      "clue": "Filmmaker who directed the massive mythological epic based on Valmiki's ancient text (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office Day 36: Ranbir Kapoor’s Film Takes Another Hit, Collection Drops To Its Lowest In Weeks",
+        "url": "https://www.news18.com/movies/bollywood/ramayana-box-office-day-36-ranbir-kapoors-film-takes-another-hit-collection-drops-to-its-lowest-in-weeks-ws-l-10462081.html",
+        "published_date": "2026-12-11"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GILL"
+        },
+        {
+          "word": "5A",
+          "guess": "TAMILNADU"
+        },
+        {
+          "word": "7A",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "4D",
+          "guess": "RUDHRA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "OOTY"
+        },
+        {
+          "word": "4D",
+          "guess": "RUDHRA"
+        },
+        {
+          "word": "5A",
+          "guess": "TAMILNADU"
+        },
+        {
+          "word": "8A",
+          "guess": "TIWARI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "4D",
+          "guess": "RUDHRA"
+        },
+        {
+          "word": "5A",
+          "guess": "TAMILNADU"
+        },
+        {
+          "word": "6D",
+          "guess": "YADAV"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

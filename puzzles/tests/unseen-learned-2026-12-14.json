@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-14",
+  "news_date": "2026-12-14",
+  "grid": [
+    "#SPICEJET",
+    "########E",
+    "#####F##N",
+    "MONSTER#D",
+    "O##E#I##U",
+    "O##B#GILL",
+    "N##I#E##K",
+    "########A",
+    "##GAMBHIR"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "SPICEJET",
+      "clue": "Troubled carrier given until December 17 by the aviation ministry to resolve dues.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Govt extends support to SpiceJet, sets Dec 17 deadline to resolve dues: 'Don't want any airline to shut shop'",
+        "url": "https://www.livemint.com/companies/news/govt-extends-support-to-spicejet-sets-dec-17-deadline-to-resolve-dues-dont-want-any-airline-to-shut-shop-11797243586444.html",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "TENDULKAR",
+      "clue": "Cricket icon whose List A century haul was overtaken by a fellow countryman. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli joins Sachin Tendulkar, Kumar Sangakkara in 150-club with 56th ODI hundred during IND vs SL Vizag encounter",
+        "url": "https://www.livemint.com/sports/cricket-news/virat-kohli-joins-sachin-tendulkar-kumar-sangakkara-in-150-club-with-56th-odi-hundred-during-ind-vs-sl-vizag-encounter-11797234144847.html",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "FEIGE",
+      "clue": "Studio boss who praised RRR as mind-blowing and expressed interest in filming in India. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kevin Feige calls S.S. Rajamouli’s RRR “mind-blowing”, says making a film like it is aspirational for Marvel Studios : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/kevin-feige-calls-s-s-rajamoulis-rrr-mind-blowing-says-making-a-film-like-it-is-aspirational-for-marvel-studios",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MONSTER",
+      "clue": "Vamshi Paidipally film that was hit by viral AI-generated fake teaser footage.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fact-Check: Did Monster Teaser Leak Amid Anticipation For Salman Khan's 61st Birthday Surprise?",
+        "url": "https://www.timesnownews.com/entertainment-news/bollywood/fact-check-did-monster-teaser-leak-amid-anticipation-for-salman-khans-61st-birthday-surprise-article-156669290",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "MOON",
+      "clue": "Celestial body serving as the theme for ISRO's free student training initiative.",
+      "topic": "other",
+      "source": {
+        "title": "ISRO START 2027: Free space science training For UG, PG Students, check dates",
+        "url": "https://bestcolleges.indiatoday.in/latest-news/isro-start-2027-free-space-science-training-for-ug-pg-students-check-dates-13041",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "SEBI",
+      "clue": "Markets regulator that eased minimum public float requirements for large corporate issuers.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Moneycontrol Pro Panorama: Primary market surge",
+        "url": "https://www.moneycontrol.com/news/business/economy/moneycontrol-pro-panorama-primary-market-surge-14103267.html",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "GILL",
+      "clue": "Skipper mulling three lineup changes after the opening loss in Visakhapatnam. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "3 changes India could make for 2nd IND vs SL ODI",
+        "url": "https://khelnow.com/cricket/changes-india-make-2nd-ind-vs-sl-odi-202612",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "GAMBHIR",
+      "clue": "National cricket coach whose outspoken remarks at a press conference triggered new media guidelines. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
+        "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SPICEJET"
+        },
+        {
+          "word": "2D",
+          "guess": "TENDULKAR"
+        },
+        {
+          "word": "3D",
+          "guess": "FEIGE"
+        },
+        {
+          "word": "4A",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "6A",
+          "guess": "GILL"
+        },
+        {
+          "word": "7A",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SPICEJET"
+        },
+        {
+          "word": "3D",
+          "guess": "FEIGE"
+        },
+        {
+          "word": "4A",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SPICEJET"
+        },
+        {
+          "word": "3D",
+          "guess": "FEIGE"
+        },
+        {
+          "word": "4A",
+          "guess": "MONSTER"
+        },
+        {
+          "word": "5D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

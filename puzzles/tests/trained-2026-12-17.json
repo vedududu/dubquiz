@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "trained-2026-12-17",
+  "news_date": "2026-12-17",
+  "grid": [
+    "CANADA###",
+    "####R#T##",
+    "##ANARI##",
+    "####W#W##",
+    "#####WAVE",
+    "####G#R##",
+    "##PRICING",
+    "####L####",
+    "#AUJLA###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CANADA",
+      "clue": "Country with which India concluded a major free trade agreement on December 12.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'India Concludes 3 Major Trade Deals With Canada, US, EU In 6 Days': Piyush Goyal",
+        "url": "https://www.news18.com/business/economy/india-concludes-3-major-trade-deals-with-canada-us-eu-in-6-days-piyush-goyal-10471168.html",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DRAW",
+      "clue": "Six-goal deadlock at Sree Kanteerava Stadium that kept the hosts unbeaten.",
+      "topic": "sports",
+      "source": {
+        "title": "ISL 2026-27: Bengaluru FC held 3-3 by East Bengal, regains top spot - Sportstar",
+        "url": "https://sportstar.thehindu.com/football/indian-football/bengaluru-fc-vs-east-bengal-isl-2026-27-3-3-bfc-top-of-league/article71828281.ece",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "TIWARI",
+      "clue": "Director of the highest-grossing Indian film of 2026 starring Ranbir Kapoor. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana OTT Release: Extended Version Is Now Streaming On JioHotstar, Is It Free To Watch?",
+        "url": "https://www.news18.com/movies/bollywood/ramayana-ott-release-extended-version-is-now-streaming-on-jiohotstar-is-it-free-to-watch-ws-kl-10471278.html",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "ANARI",
+      "clue": "Classic 1959 Hindi film referenced by the minister in his political jibe.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Samajhne wale samajh jaate hain’: Piyush Goyal’s Raj Kapoor reference in dig at Opposition over India’s trade deals",
+        "url": "https://www.hindustantimes.com/india-news/samajhne-wale-samajh-jaate-hain-piyush-goyal-dig-at-opposition-with-a-raj-kapoor-reference-over-india-trade-deals-us-eu-canada-101797482694870-amp.html",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "WAVE",
+      "clue": "Surge of startup funding highlighted in a new developer journey guide.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India's AI Startup Funding Wave: A Hero's Journey Guide for Developers - DEV Community",
+        "url": "https://dev.to/leena_rajak/indias-ai-startup-funding-wave-a-heros-journey-guide-for-developers-2ma6",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "GILL",
+      "clue": "Young captain waiting fourteen months in for a defining ODI series win. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill, 14 months in, still waiting for his defining ODI series win",
+        "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-14-months-still-waiting-defining-odi-series-win-11010132",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "PRICING",
+      "clue": "Ramayana-style ticketing strategy opted for the upcoming Shah Rukh Khan release.",
+      "topic": "entertainment",
+      "source": {
+        "title": "EXCLUSIVE: Distributors of Shah Rukh Khan’s King demand ALL shows in single screens and 6 out of 7 screens in multiplexes; opt for Ramayana-style ticket pricing; 6 am shows permitted : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-distributors-of-shah-rukh-khans-king-demand-all-shows-in-single-screens-and-6-out-of-7-screens-in-multiplexes-opt-for-ramayana-style-ticket-pricing-6-am-shows-permitted",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "AUJLA",
+      "clue": "Singer who reacted online after a fan invited an auto driver to his concert. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fan invites auto driver to Karan Aujla’s concert in Mumbai, singer reacts to viral video",
+        "url": "https://www.hindustantimes.com/trending/fan-invites-auto-driver-to-karan-aujla-s-concert-in-mumbai-singer-reacts-to-viral-video-101797477426559.html",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CANADA"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "8A",
+          "guess": "AUJLA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CANADA"
+        },
+        {
+          "word": "3D",
+          "guess": "TIWARI"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CANADA"
+        },
+        {
+          "word": "4A",
+          "guess": "ANARI"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "8A",
+          "guess": "AUJLA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

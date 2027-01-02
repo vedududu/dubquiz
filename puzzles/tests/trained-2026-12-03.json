@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "trained-2026-12-03",
+  "news_date": "2026-12-03",
+  "grid": [
+    "####TIGER",
+    "#######A#",
+    "P####M#R#",
+    "A###QUOTA",
+    "C####R#H#",
+    "E##G#M###",
+    "RAVIDUBEY",
+    "###L#####",
+    "#SALMAN##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "TIGER",
+      "clue": "Actor starring in an upcoming musical love story releasing in February 2027. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tiger Shroff Turns 'Hitman' In New Film, Sachin B Ravi Directorial's Release Date Announced",
+        "url": "https://www.timesnownews.com/entertainment-news/bollywood/tiger-shroff-turns-hitman-in-new-film-sachin-b-ravi-directorials-release-date-announced-article-156604320/amp",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "EARTH",
+      "clue": "Our home planet recording unprecedented warmth above pre-industrial levels.",
+      "topic": "other",
+      "source": {
+        "title": "November 2026 Shatters Global Heat Records As Earth Reaches Temperatures Not Expected Until The 2030s",
+        "url": "https://www.timesnownews.com/health/november-2026-shatters-global-heat-records-as-earth-reaches-temperatures-not-expected-until-the-2030s-article-156604211",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "PACER",
+      "clue": "Bowling role held by a player whose fitness doubts cloud his upcoming selection.",
+      "topic": "sports",
+      "source": {
+        "title": "Star India Pacer's Sri Lanka Series Participation In Doubt Amidst Fitness Concerns",
+        "url": "https://www.news18.com/cricket/star-india-pacers-sri-lanka-series-participation-in-doubt-amidst-fitness-concerns-10451290.html",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "MURMU",
+      "clue": "President granting formal assent to clear nationwide reservation and boundary reform laws. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'A Day to Remember': Modi Hails Passage of Women's Quota Bills",
+        "url": "https://ground.news/article/states-begin-process-to-ratify-132nd-constitutional-amendment",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "QUOTA",
+      "clue": "Reserved seat share in Indian legislatures backed by parliament for female lawmakers.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian parliament backs expansion of legislature and women's quota",
+        "url": "https://www.yahoo.com/news/world/articles/indian-parliament-backs-expansion-legislature-111824718.html",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "GILL",
+      "clue": "Captain who might rest during the January one-dayers to prepare for Tests. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Gambhir to focus on Border-Gavaskar Trophy, Laxman to take charge of Team India for Zimbabwe ODIs",
+        "url": "https://www.news9live.com/sports/cricket-news/gautam-gambhir-border-gavaskar-trophy-vvs-laxman-india-vs-zimbabwe-odi-series-sunil-gavaskar-ind-vs-aus-3030072",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "RAVIDUBEY",
+      "clue": "Actor cast as Lakshmana in the massive mythological cinema adaptation. (4,5)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana box office collection day 29: Ranbir Kapoor and Yash's Ramayana shows little growth amid competition from Eetha, Maatrubhumi",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/ramayana-box-office-collection-day-29-ranbir-kapoor-and-yashs-film-barely-shows-any-growth-as-it-completes-4th-week-in-theatres-crosses-1050-crore-101796312930362-amp.html",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "SALMAN",
+      "clue": "Superstar citing an iconic commitment dialogue to confirm his film's scheduled release. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan Confirms Maatrubhumi's December 4 Release Amid Delay Reports: 'Ek Baar Jo Commitment Kar Di...'",
+        "url": "https://www.news18.com/amp/movies/bollywood/salman-khan-confirms-maatrubhumis-december-4-release-amid-delay-reports-ek-baar-jo-commitment-kar-di-ws-kl-10451860.html",
+        "published_date": "2026-12-03"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "EARTH"
+        },
+        {
+          "word": "3D",
+          "guess": "PACER"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "8A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "RAVIDUBEY"
+        },
+        {
+          "word": "8A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "1A",
+          "guess": "TIGER"
+        },
+        {
+          "word": "2D",
+          "guess": "EARTH"
+        },
+        {
+          "word": "3D",
+          "guess": "PACER"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "EARTH"
+        },
+        {
+          "word": "3D",
+          "guess": "PACER"
+        },
+        {
+          "word": "4D",
+          "guess": "MURMU"
+        },
+        {
+          "word": "8A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

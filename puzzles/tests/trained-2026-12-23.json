@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-23",
+  "news_date": "2026-12-23",
+  "grid": [
+    "J##ROHIT#",
+    "O#####Y##",
+    "H#D###E##",
+    "AVENGERS#",
+    "R#L#I##U#",
+    "##H#L##H#",
+    "##I#L##A#",
+    "#######N#",
+    "###PATRA#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "JOHAR",
+      "clue": "Filmmaker who posted a cryptic social media note regarding respect and seniority (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clint Eastwood Passes Away At 96; Karan Johar Takes Dig At Naseeruddin Shah After Dhurandhar Remark",
+        "url": "https://www.news18.com/movies/bollywood/clint-eastwood-passes-away-at-96-karan-johar-takes-dig-at-naseeruddin-shah-after-dhurandhar-remark-10480816.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "ROHIT",
+      "clue": "Former India skipper who rose to fourth in the ICC one-day rankings (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "India White-Ball Stars Shine",
+        "url": "https://www.bhaskarenglish.in/sports/cricket/news/india-white-ball-stars-rohit-sharma-shubman-gill-icc-rankings-140073814.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "IYER",
+      "clue": "Batter picked to captain India in their upcoming one-day series against Zimbabwe (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Iyer to lead India against Zimbabwe",
+        "url": "https://tribune.com.pk/story/2647041/iyer-to-lead-india-against-zimbabwe",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "DELHI",
+      "clue": "Capital city where dense morning fog caused delays to roughly 140 flights",
+      "topic": "current_affairs",
+      "source": {
+        "title": "140 flights delayed, 11 cancelled in Delhi due to fog, airport warns of more disruptions",
+        "url": "https://www.hindustantimes.com/india-news/11-flights-cancelled-140-delayed-till-2pm-delhi-airport-ops-hit-as-visibility-drops-fog-winter-minimum-temperature-indigo-air-india-101798032737575-amp.html",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "AVENGERS",
+      "clue": "Marvel blockbuster subtitle Doomsday that led India's overall box office earnings",
+      "topic": "entertainment",
+      "source": {
+        "title": "All India Box Office Report – 22 December: Avengers: Doomsday drops 9% on Tuesday, but Eetha jumps 11% and Dune 3 grows 7% : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/amp/news/box-office-special-features/all-india-box-office-report-22-december-avengers-doomsday-drops-9-on-tuesday-but-eetha-jumps-11-and-dune-3-grows-7",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "GILL",
+      "clue": "Indian batter who retained the top spot in the ICC ODI rankings (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "ICC Rankings: Shubman Gill, Virat Kohli, Rohit Sharma Dominate ODIs As Joe Root, Ollie Robinson Make History",
+        "url": "https://www.thedailyjagran.com/cricket/news/icc-rankings-shubman-gill-virat-kohli-rohit-sharma-dominate-odis-as-joe-root-ollie-robinson-make-history-10341035",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "SUHANA",
+      "clue": "Debutante daughter starring alongside her superstar father in the action thriller King (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Movie Release Date: Shah Rukh Khan Film’s Cast, Ticket Prices and Advance Booking",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-movie-release-date-shah-rukh-khan-cast-ticket-price-advance-booking-11017893",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "PATRA",
+      "clue": "Rajya Sabha MP who raised questions on air connectivity and port development in Odisha (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "TNI Political Buzz Point - December 23, 2026",
+        "url": "https://enewsinsight.com/tni-political-buzz-point-december-23-2026",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "3D",
+          "guess": "IYER"
+        },
+        {
+          "word": "4D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "2A",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "3D",
+          "guess": "IYER"
+        },
+        {
+          "word": "4D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "7D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "IYER"
+        },
+        {
+          "word": "4D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "8A",
+          "guess": "PATRA"
+        },
+        {
+          "word": "2A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

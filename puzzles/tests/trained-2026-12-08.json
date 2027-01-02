@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-08",
+  "news_date": "2026-12-08",
+  "grid": [
+    "#G###KING",
+    "#U####S##",
+    "#K##ROHIT",
+    "#E#B##A##",
+    "#STALIN#E",
+    "#H#D####E",
+    "##CABINET",
+    "###L####H",
+    "########A"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "GUKESH",
+      "clue": "Grandmaster who narrowed his World Chess Championship deficit by defeating his opponent in Game 11.",
+      "topic": "sports",
+      "source": {
+        "title": "Gukesh vs. Sindarov in Game 12 of World Chess Championship; Shooting Nationals, PVL continue: Indian Sports LIVE, December 8 - ESPN",
+        "url": "https://www.espn.com/espn/story/_/id/50714913/gukesh-vs-sindarov-game-12-world-chess-championship-shooting-nationals-pvl-continue-indian-sports-live-december-8",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "KING",
+      "clue": "Action movie that could revive an actor's three-hour runtime streak after twenty years.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King: Shah Rukh Khan's movie brings back ‘lucky charm’ first time in 20 years; Bollywood adds ₹4,380-crore proof",
+        "url": "https://www.livemint.com/entertainment/king-shah-rukh-khans-movie-brings-back-lucky-charm-first-time-in-20-years-bollywood-adds-4-380-crore-proof-11796702941196.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ISHAN",
+      "clue": "Left-handed batter tipped to take over the fourth spot in the ODI team. (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer, Mohammed Siraj likely to be dropped from India’s ODI Playing XI vs Sri Lanka - Report",
+        "url": "https://www.livemint.com/sports/cricket-news/shreyas-iyer-mohammed-siraj-likely-to-be-dropped-from-india-s-odi-playing-xi-vs-sri-lanka-report-11796731131951.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "ROHIT",
+      "clue": "Indian batter who scored only thirty runs and bagged two ducks against New Zealand. (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "When will Rohit Sharma & Virat Kohli next play for India?",
+        "url": "https://khelnow.com/cricket/rohit-sharma-virat-kohli-next-india-202611",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "BADAL",
+      "clue": "Former Punjab chief minister whose hundredth birth anniversary became the focal point of tributes. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Broom, Hand Conspired': PM Modi Accuses AAP, Congress Of Trying To Block Women’s Reservation",
+        "url": "https://www.news18.com/india/pm-modi-punjab-moga-rally-aap-congress-never-wanted-women-reservation-punjab-polls-2027-ws-l-10457462.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "STALIN",
+      "clue": "Party chief objecting to public remarks delivered concerning a matter pending before judges.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Matter pending before SC: Stalin refutes PM Modi's comments on ‘Deepam row’",
+        "url": "https://www.hindustantimes.com/india-news/matter-pending-before-sc-mk-stalin-refutes-pm-narendra-modi-comments-on-deepam-row-tvk-tamil-nadu-joseph-vijay-101796694391668.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "EETHA",
+      "clue": "Shraddha Kapoor-starrer that outperformed a rival star's war film on Tuesday.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maatrubhumi box office collection day 5: Salman Khan's film sinks at the box office, earns just ₹2.5 crore on Tuesday",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-box-office-collection-day-5-salman-khans-film-continues-to-struggle-crosses-26-crore-101796735898731-amp.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "CABINET",
+      "clue": "Central executive body approving fifty thousand crore rupees for advanced semiconductor incentives.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Politics News: Cabinet Approves Phase II of Semiconductor Policy",
+        "url": "https://newzvia.com/politics-news/cabinet-approves-semiconductor-policy-phase-2",
+        "published_date": "2026-12-08"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "2A",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "ISHAN"
+        },
+        {
+          "word": "4A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "8A",
+          "guess": "CABINET"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "2A",
+          "guess": "KING"
+        },
+        {
+          "word": "7D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "8A",
+          "guess": "CABINET"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "2A",
+          "guess": "KING"
+        },
+        {
+          "word": "5D",
+          "guess": "BADAL"
+        },
+        {
+          "word": "6A",
+          "guess": "STALIN"
+        },
+        {
+          "word": "7D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "8A",
+          "guess": "CABINET"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

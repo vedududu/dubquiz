@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-13",
+  "news_date": "2026-12-13",
+  "grid": [
+    "######K##",
+    "####MOON#",
+    "######H##",
+    "#Y#GILL#Y",
+    "#O#A##I#A",
+    "#G#N####S",
+    "SIDDHARTH",
+    "###H#####",
+    "KAPILDEV#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "KOHLI",
+      "clue": "Batter whose 56th one-day century could not avert defeat in Visakhapatnam. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Mendis, Rathnayake share 243-run stand as Sri Lanka beats India in 1st cricket ODI despite Kohli ton - Yahoo",
+        "url": "https://nz.news.yahoo.com/sri-lanka-wins-toss-bowls-091043420.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "MOON",
+      "clue": "Celestial body serving as the central theme for ISRO's free student course.",
+      "topic": "other",
+      "source": {
+        "title": "ISRO START 2027 free online course: Students can explore Moon missions, space science; check direct link, eligibility, dates",
+        "url": "https://m.economictimes.com/news/new-updates/isro-start-2027-free-online-course-students-can-explore-moon-missions-space-science-check-direct-link-eligibility-dates/articleshow/136696300.cms",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "YOGI",
+      "clue": "Uttar Pradesh Chief Minister who launched the free two-wheeler scheme for female students. (first name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rani Lakshmibai Scooty Yojana: Yogi Adityanath launches free scooty scheme for girl students in UP - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/rani-lakshmibai-scooty-yojana-up-yogi-adityanath-launch-20053701.htm",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "GILL",
+      "clue": "Indian captain who pointed out bowling lapses despite dew in the opening defeat. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill Blames Poor Bowling Despite Dew Factor Following India's Loss To Sri Lanka",
+        "url": "https://www.news18.com/cricket/shubman-gill-blames-poor-bowling-despite-dew-factor-following-indias-loss-to-sri-lanka-10465380.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "GANDHI",
+      "clue": "Congress leader asked to inspect his own party record after alleging betrayal. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Look at your own record': Stalin responds to Rahul Gandhi's 'betrayal' charge against DMK - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/politics/mk-stalin-rahul-gandhi-betrayal-charge-dmk-delimitation-tamil-nadu-seats-20053685.htm",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "YASH",
+      "clue": "Star making his Hindi film debut in the mythological adaptation of Ramayana.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office Day 38: Ranbir Kapoor's Film Is Not Done Yet, Just Rs 70 Crore Away From Rs 2,000 Crore",
+        "url": "https://www.news18.com/movies/bollywood/ramayana-box-office-day-38-ranbir-kapoors-film-is-not-done-yet-just-rs-70-crore-away-from-rs-2000-crore-ws-l-10464577.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "SIDDHARTH",
+      "clue": "Director who dropped a cryptic countdown teaser before the King trailer launch. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "King: Will Aryan Khan Make A Cameo Alongside Shah Rukh Khan? Here's What We Know",
+        "url": "https://www.news18.com/movies/bollywood/king-will-aryan-khan-make-a-cameo-alongside-shah-rukh-khan-heres-what-we-know-ws-l-10465203.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "KAPILDEV",
+      "clue": "World Cup-winning captain who criticised the head coach's controversial remarks as below the belt. (5,3)",
+      "topic": "sports",
+      "source": {
+        "title": "India cricket board gags team after Gambhir outburst - Yahoo News Singapore",
+        "url": "https://sg.news.yahoo.com/india-cricket-board-gags-team-140701398.html",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "2A",
+          "guess": "MOON"
+        },
+        {
+          "word": "3D",
+          "guess": "YOGI"
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "4D",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "7A",
+          "guess": "KAPILDEV"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "2A",
+          "guess": "MOON"
+        },
+        {
+          "word": "3D",
+          "guess": "YOGI"
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "4D",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "5D",
+          "guess": "YASH"
+        },
+        {
+          "word": "6A",
+          "guess": "SIDDHARTH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "2A",
+          "guess": "MOON"
+        },
+        {
+          "word": "3D",
+          "guess": "YOGI"
+        },
+        {
+          "word": "4A",
+          "guess": "GILL"
+        },
+        {
+          "word": "4D",
+          "guess": "STALIN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

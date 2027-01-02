@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-09",
+  "news_date": "2026-12-09",
+  "grid": [
+    "#K#M#####",
+    "BADAL#E##",
+    "#A#N##E##",
+    "KNESSET##",
+    "#I#O##H##",
+    "##SURYAA#",
+    "###R###Z#",
+    "#######A#",
+    "TAMILNADU"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "KAANI",
+      "clue": "Cyclonic storm intensifying in the south-west Bay of Bengal near the Maldives.",
+      "topic": "other",
+      "source": {
+        "title": "Cyclone Kaani to Bring 120 km/h Winds Near Maldives, Severe Weather Across India",
+        "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-cyclone-kaani-could-bring-winds-of-up-to-120-kmh-near-maldives",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MANSOUR",
+      "clue": "Manchester City figurehead largely absolved of blame in a 958-page report. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Man City punishment row erupts as Premier League and EFL clubs disagree",
+        "url": "https://www.express.co.uk/sport/football/2272843/Man-City-punishment-114-charges-EFL",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "BADAL",
+      "clue": "Late political patriarch whose ninety-ninth birth anniversary was celebrated in Moga. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SAD-BJP Moga rally: PM Modi launches alliance's push for 2027 Punjab Assembly polls, test renewed partnership - Punjab News",
+        "url": "https://www.indiatoday.in/amp/india/punjab/story/sad-bjp-moga-rally-pm-modi-launches-alliances-push-for-2027-punjab-assembly-polls-test-renewed-partnership-3057302-2026-12-09",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "EETHA",
+      "clue": "Period musical drama that registered a sixteen percent jump on Tuesday.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maatrubhumi vs Eetha box office Day 5: Salman Khan's film struggles, Shraddha Kapoor continues to dominate",
+        "url": "https://www.news9live.com/entertainment/bollywood/maatrubhumi-vs-eetha-box-office-collection-day-5-salman-khan-shraddha-kapoor-3031527",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "KNESSET",
+      "clue": "Israel's parliament where a proposed government must secure a confidence vote.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Eisenkot’s Emergency Government Threatens Netanyahu’",
+        "url": "https://www.spoindia.org/latest-news/eisenkots-emergency-government-threatens-netanyahus-long-rule",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "SURYAA",
+      "clue": "Sunny Deol film whose promotional teaser was temporarily blocked on YouTube.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sunny Deol’s Suryaa faces legal hurdle as MP High Court blocks teaser release on YouTube: Report : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/sunny-deols-suryaa-faces-legal-hurdle-as-mp-high-court-blocks-teaser-release-on-youtube-report",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "AZAD",
+      "clue": "Nagina MP who accused the Opposition leader of treating him as a target. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Is it because we are born in Dalit community’: Chandra Shekhar Azad counters Rahul over ‘traitor’ remark",
+        "url": "https://www.hindustantimes.com/india-news/is-it-because-we-are-born-in-dalit-community-chandra-shekhar-azad-counters-rahul-over-traitor-remark-101796826140078.html",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "TAMILNADU",
+      "clue": "Opening opponent against whom a fifteen-year-old is set to captain Bihar. (5,4)",
+      "topic": "sports",
+      "source": {
+        "title": "Youngest captains in List A cricket: Vaibhav Sooryavanshi set to create history with Bihar in Vijay Hazare Trophy - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/youngest-captains-list-cricket-vaibhav-152439809.html",
+        "published_date": "2026-12-09"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KAANI"
+        },
+        {
+          "word": "2D",
+          "guess": "MANSOUR"
+        },
+        {
+          "word": "6A",
+          "guess": "SURYAA"
+        },
+        {
+          "word": "8A",
+          "guess": "TAMILNADU"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KAANI"
+        },
+        {
+          "word": "4D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "6A",
+          "guess": "SURYAA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KAANI"
+        },
+        {
+          "word": "3A",
+          "guess": "BADAL"
+        },
+        {
+          "word": "5A",
+          "guess": "KNESSET"
+        },
+        {
+          "word": "6A",
+          "guess": "SURYAA"
+        },
+        {
+          "word": "7D",
+          "guess": "AZAD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-08",
+  "news_date": "2026-12-08",
+  "grid": [
+    "#########",
+    "I########",
+    "SHRADDHA#",
+    "H#A#####K",
+    "A#N#M#V#O",
+    "N#B#O#I#H",
+    "#KING#J#L",
+    "##R#ADANI",
+    "######Y##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "ISHAN",
+      "clue": "Left-handed batter tipped to take over the fourth spot in the ODI team. (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer, Mohammed Siraj likely to be dropped from India’s ODI Playing XI vs Sri Lanka - Report",
+        "url": "https://www.livemint.com/sports/cricket-news/shreyas-iyer-mohammed-siraj-likely-to-be-dropped-from-india-s-odi-playing-xi-vs-sri-lanka-report-11796731131951.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SHRADDHA",
+      "clue": "Actress who described her newest theatrical biographical performance as the start of her 2.0 era. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shraddha Kapoor calls Eetha response start of \"Shraddha Kapoor 2.0\"",
+        "url": "https://www.newkerala.com/news/a/shraddha-kapoor-calls-eetha-as-beginning-shraddha-kapoor-394.htm",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "RANBIR",
+      "clue": "Star featured driving a vintage vehicle with a bruised hand in recent posters. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "HT Exclusive: Love & War trailer to release on December 10; Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal to attend trailer launch in Mumbai",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/ht-exclusive-love-war-trailer-to-release-on-december-10-ranbir-kapoor-alia-bhatt-and-vicky-kaushal-to-attend-trailer-launch-in-mumbai-101796727544577-amp.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "KOHLI",
+      "clue": "Batter who topped India's run chart in the New Zealand series. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "When will Rohit Sharma & Virat Kohli next play for India?",
+        "url": "https://khelnow.com/cricket/rohit-sharma-virat-kohli-next-india-202611",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "MOGA",
+      "clue": "Town in Punjab where a commemorative rally was held marking a centenary celebration.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Broom, Hand Conspired': PM Modi Accuses AAP, Congress Of Trying To Block Women’s Reservation",
+        "url": "https://www.news18.com/india/pm-modi-punjab-moga-rally-aap-congress-never-wanted-women-reservation-punjab-polls-2027-ws-l-10457462.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "VIJAY",
+      "clue": "State chief minister attacked by a regional rival for maintaining complete silence on delimitation. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Matter pending before SC: Stalin refutes PM Modi's comments on ‘Deepam row’",
+        "url": "https://www.hindustantimes.com/india-news/matter-pending-before-sc-mk-stalin-refutes-pm-narendra-modi-comments-on-deepam-row-tvk-tamil-nadu-joseph-vijay-101796694391668.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "KING",
+      "clue": "Action movie that could revive an actor's three-hour runtime streak after twenty years.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King: Shah Rukh Khan's movie brings back ‘lucky charm’ first time in 20 years; Bollywood adds ₹4,380-crore proof",
+        "url": "https://www.livemint.com/entertainment/king-shah-rukh-khans-movie-brings-back-lucky-charm-first-time-in-20-years-bollywood-adds-4-380-crore-proof-11796702941196.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "ADANI",
+      "clue": "Conglomerate deploying its adjacency strategy to back a massive digital infrastructure project in Telangana.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What's Adani's secret sauce? It never stops at the business it enters",
+        "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/adani-data-centre-investments-whats-adanis-secret-sauce-it-never-stops-at-the-business-it-enters-gautam-adani-telangana-1-lakh-crore-investment-adaniconnex-data-centre-capacity/articleshow/136552742.cms",
+        "published_date": "2026-12-08"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ISHAN"
+        },
+        {
+          "word": "2A",
+          "guess": "SHRADDHA"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "SHRADDHA"
+        },
+        {
+          "word": "3D",
+          "guess": "RANBIR"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "MOGA"
+        },
+        {
+          "word": "6D",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "8A",
+          "guess": "ADANI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-18",
+  "news_date": "2026-12-18",
+  "grid": [
+    "S#K#K####",
+    "I#A#L###B",
+    "R#S#R###U",
+    "AKHTAR##R",
+    "J#Y#H#G#G",
+    "#PADUKONE",
+    "##P#L#Y#R",
+    "######A##",
+    "GANGWAL##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SIRAJ",
+      "clue": "Hyderabad pacer brought back into the side who took three wickets in Bengaluru. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs SL ODIs: Bahutule hints at India trying out different players and combinations",
+        "url": "https://www.thehindu.com/sport/cricket/ind-vs-sl-odis-bahutule-hints-at-india-trying-out-different-players-and-combinations/article71831472.ece",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "KASHYAP",
+      "clue": "Filmmaker who presented the psychological horror short Chaar Diwaari directed by Syed Shadan. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anurag Kashyap-presented horror short Chaar Diwaari to release on December 24",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/anurag-kashyap-presented-horror-short-chaar-diwaari-to-release-on-dec-24-101797573575075.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "KLRAHUL",
+      "clue": "Wicketkeeper-batter named in India's predicted playing eleven for the series decider. (2,5)",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs SL: India's strongest playing XI for 3rd ODI against Sri Lanka - Predicted",
+        "url": "https://khelnow.com/cricket/ind-vs-sl-india-playing-xi-3rd-odi-202612",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "BURGER",
+      "clue": "Fast-food item used by a star's son to describe a predictable Marvel movie.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mahesh Babu’s son Gautam Ghattamaneni reviews Avengers: Doomsday; calls Marvel film a ‘predictable nothing burger’ : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/mahesh-babu-son-gautam-ghattamaneni-reviews-avengers-doomsday-calls-marvel-film-a-predictable-nothing-burger",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "AKHTAR",
+      "clue": "Former Pakistan fast bowler urging a star batter to reconsider his Test cricket retirement. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "'You must score 100 centuries': Akhtar urges Virat Kohli to come back to Tests",
+        "url": "https://indianexpress.com/article/sports/cricket/shoaib-akhtar-virat-kohli-test-retirement-100-centuries-11011546",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "GOYAL",
+      "clue": "Union minister who announced a 250 billion dollar investment pact with Canada. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'India Secures $250 Billion Investment Commitment From Canada Under Trade Pact': Piyush Goyal",
+        "url": "https://www.news18.com/business/economy/india-secures-250-billion-investment-commitment-from-canada-under-trade-pact-10473115.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "PADUKONE",
+      "clue": "Top actress sharing an emotional history with the lead assassin in King. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan’s King gets U/A 16+ certificate; CBFC flags religious reference, violent scenes",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-gets-u-a-16-certificate-cbfc-flags-religious-reference-violent-scenes-11010811",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "GANGWAL",
+      "clue": "Aviation veteran and IndiGo co-founder in talks to start a major domestic carrier. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adani Airline Talks, Virtusa IPO, and Sugar Import Plans: Mid-December Update - Paterson",
+        "url": "https://patersoncapital.com/adani-airline-talks-virtusa-ipo-and-sugar-import-plans-mid-december-update",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "2D",
+          "guess": "KASHYAP"
+        },
+        {
+          "word": "3D",
+          "guess": "KLRAHUL"
+        },
+        {
+          "word": "4D",
+          "guess": "BURGER"
+        },
+        {
+          "word": "5A",
+          "guess": "AKHTAR"
+        },
+        {
+          "word": "6D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KASHYAP"
+        },
+        {
+          "word": "4D",
+          "guess": "BURGER"
+        },
+        {
+          "word": "6D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "7A",
+          "guess": "PADUKONE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KASHYAP"
+        },
+        {
+          "word": "4D",
+          "guess": "BURGER"
+        },
+        {
+          "word": "5A",
+          "guess": "AKHTAR"
+        },
+        {
+          "word": "6D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "8A",
+          "guess": "GANGWAL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

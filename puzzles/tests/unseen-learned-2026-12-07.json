@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-07",
+  "news_date": "2026-12-07",
+  "grid": [
+    "#########",
+    "DANGAL###",
+    "E###P###A",
+    "E###O#G#R",
+    "P#B#O#A#S",
+    "T#IMRAN#E",
+    "I#H#V#D#N",
+    "##A#A#H#A",
+    "##R##GILL"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "DANGAL",
+      "clue": "Highest-grossing Bollywood film worldwide whose record Ramayana is fast approaching without China release.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana box office collection day 32: Ranbir Kapoor-starrer second Indian film to earn Rs 1,900 cr worldwide",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/ramayana-box-office-collection-day-32-ranbir-kapoor-rs-1900-cr-salman-maatrubhumi-10994650",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "DEEPTI",
+      "clue": "All-rounder who said the Lord's Test win boosted India's confidence before South Africa clash. (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "\"We want to play our best cricket\": Deepti Sharma says Lord's Test win has boosted India's confidence ahead of South Africa clash",
+        "url": "https://www.tribuneindia.com/news/sports/we-want-to-play-our-best-cricket-deepti-sharma-says-lords-test-win-has-boosted-indias-confidence-ahead-of-south-africa-clash",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "APOORVA",
+      "clue": "Director who claimed in a later-deleted post that his war movie could not mention China. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Couldn’t even mention India, China or soldiers’: Apoorva Lakhia confirms Salman Khan’s Maatrubhumi faced restrictions",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/faced-restrictions-salman-khan-maatrubhumi-confirms-apoorva-lakhia-could-not-mention-india-china-soldiers-10995057",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "ARSENAL",
+      "clue": "North London club one game away from equalling an unwanted five-match winless streak record.",
+      "topic": "sports",
+      "source": {
+        "title": "Arsenal one game away from equalling unwanted Premier League record that spells danger",
+        "url": "https://www.mirror.co.uk/sport/football/news/arsenal-form-premier-league-record-37951115",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "GANDHI",
+      "clue": "Opposition leader who warned Indian democracy would finish if parliamentary seats rose to 850. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India's Opposition Calls 50%-Plus Lower House Expansion Modi's Long-Term Power Grab - MK",
+        "url": "https://www.mk.co.kr/en/world/12227522",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "BIHAR",
+      "clue": "First Indian state to formally ratify the Constitution 132nd Amendment Bill.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bihar Becomes First Indian State To Ratify 132nd Amendment Bill; Assam, MP Follow Suit",
+        "url": "https://www.dynamitenews.com/national/mp-bihar-assam-ratify-132nd-amendment-bill-delimitation-2029-elections",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "IMRAN",
+      "clue": "Actor who tendered an apology after being issued a 'Leave India' notice following protests. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Imran Khan gets relief from Bombay High Court in ‘Leave India’ notice case, next hearing on January 4 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/imran-khan-gets-relief-from-bombay-high-court-in-leave-india-notice-case-next-hearing-on-january-4",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "GILL",
+      "clue": "Captain who led India to a scoreless two-match Test series draw against New Zealand. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Josh Hazlewood wants to see how 'fearless' India players handle downturn in form",
+        "url": "https://indianexpress.com/article/sports/cricket/josh-hazlewood-india-fearless-downturn-in-form-bgt-2027-10995385",
+        "published_date": "2026-12-07"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DEEPTI"
+        },
+        {
+          "word": "3D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "5D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DANGAL"
+        },
+        {
+          "word": "1D",
+          "guess": "DEEPTI"
+        },
+        {
+          "word": "2D",
+          "guess": "APOORVA"
+        },
+        {
+          "word": "5D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "6A",
+          "guess": "IMRAN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DEEPTI"
+        },
+        {
+          "word": "2D",
+          "guess": "APOORVA"
+        },
+        {
+          "word": "3D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "4D",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "5D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

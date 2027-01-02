@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-16",
+  "news_date": "2026-12-16",
+  "grid": [
+    "##MANDYA#",
+    "###R#####",
+    "MONSOON##",
+    "#S#E#####",
+    "#C#N#R##E",
+    "DAYANAYAK",
+    "#R#L#H##T",
+    "#S###U##A",
+    "###GILL##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "MANDYA",
+      "clue": "Parliamentary constituency won by Union Minister Kumaraswamy in 2024.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi extends birthday wishes to HD Kumaraswamy, lauds efforts in steel, heavy industries sectors",
+        "url": "https://www.thehawk.in/news/india/pm-modi-extends-birthday-wishes-to-hd-kumaraswamy-lauds-efforts-in-steel-heavy-industries-sectors",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "ARSENAL",
+      "clue": "North London football club that defeated Bournemouth 4-1.",
+      "topic": "sports",
+      "source": {
+        "title": "Football Results 12-13 December 2026: All the Scores",
+        "url": "https://sportnewsinfo.com/football-results-12-13-december-2026",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MONSOON",
+      "clue": "Rainy season that could be normal or above normal in 2027.",
+      "topic": "other",
+      "source": {
+        "title": "El Niño Likely to Persist Till May 2027, IMD Signals Possible Normal-to-Above-Normal Monsoon",
+        "url": "https://www.theunitedindian.com/news/el-nino-2027-monsoon-imd-forecast",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "OSCARS",
+      "clue": "Prestigious film awards whose 2027 visual effects shortlist omitted Ramayana.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Oscars 2027: Ramayana, Gondhal and Angh snubbed by the Academy, miss out on multiple categories",
+        "url": "https://www.pinkvilla.com/cinema/oscars-2027-ramayana-gondhal-and-angh-snubbed-by-the-academy-miss-out-on-multiple-categories-1406956",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "RAHUL",
+      "clue": "Congress politician accused by the BJP of spreading trade deal misinformation. (first name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rahul Gandhi 'perpetual rudali' of Indian politics, spreading misinformation on India-U.S. deal: BJP",
+        "url": "https://www.thehindu.com/news/national/rahul-gandhi-perpetual-rudali-of-indian-politics-spreading-misinformation-on-india-us-deal-bjp/article71821339.ece",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "EKTA",
+      "clue": "Balaji Telefilms producer whose production office was targeted by gunfire. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Gunfire outside Ekta Kapoor's office raises security concerns in Bollywood - OnlineKhabar English News",
+        "url": "https://english.onlinekhabar.com/gunfire-outside-ekta-kapoors-office-raises-security-concerns-in-bollywood.html",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "DAYANAYAK",
+      "clue": "Mumbai encounter specialist portrayed by Harshvardhan Rane in Police Company. (4,5)",
+      "topic": "entertainment",
+      "source": {
+        "title": "EXCLUSUVE: Harshvardhan Rane celebrates Police Company shoot wrap with a striking new look on his birthday : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/exclusuve-harshvardhan-rane-celebrates-police-company-shoot-wrap-with-a-striking-new-look-on-his-birthday",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "GILL",
+      "clue": "Indian captain who scored a half-century in the second ODI. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "India Create History, Become 1st Team In The World To Win 100 ODIs Against One Opponent",
+        "url": "https://www.news18.com/cricket/india-create-history-become-1st-team-in-the-world-to-win-100-odis-against-one-opponent-10470467.html",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "3A",
+          "guess": "MONSOON"
+        },
+        {
+          "word": "4D",
+          "guess": "OSCARS"
+        },
+        {
+          "word": "5D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "6D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "8A",
+          "guess": "GILL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "MONSOON"
+        },
+        {
+          "word": "4D",
+          "guess": "OSCARS"
+        },
+        {
+          "word": "5D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "6D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "7A",
+          "guess": "DAYANAYAK"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MANDYA"
+        },
+        {
+          "word": "3A",
+          "guess": "MONSOON"
+        },
+        {
+          "word": "4D",
+          "guess": "OSCARS"
+        },
+        {
+          "word": "5D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "6D",
+          "guess": "EKTA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

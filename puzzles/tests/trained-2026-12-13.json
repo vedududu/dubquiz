@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-13",
+  "news_date": "2026-12-13",
+  "grid": [
+    "###M####Y",
+    "##TORONTO",
+    "#B#O####G",
+    "JHINGAN#I",
+    "#A#######",
+    "#R#G##Y##",
+    "TAMILNADU",
+    "#T#L##S##",
+    "###L##H##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MOON",
+      "clue": "Celestial body serving as the central theme for ISRO's free student course.",
+      "topic": "other",
+      "source": {
+        "title": "ISRO START 2027 free online course: Students can explore Moon missions, space science; check direct link, eligibility, dates",
+        "url": "https://m.economictimes.com/news/new-updates/isro-start-2027-free-online-course-students-can-explore-moon-missions-space-science-check-direct-link-eligibility-dates/articleshow/136696300.cms",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "YOGI",
+      "clue": "Uttar Pradesh Chief Minister who launched the free two-wheeler scheme for female students. (first name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rani Lakshmibai Scooty Yojana: Yogi Adityanath launches free scooty scheme for girl students in UP - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/rani-lakshmibai-scooty-yojana-up-yogi-adityanath-launch-20053701.htm",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "TORONTO",
+      "clue": "Canadian city where a massive stadium rally hailed a landmark bilateral agreement.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Modi Says Canada-India Trade Deal Is Taking 'Final Shape' At Toronto Rally: how 16 outlets framed it",
+        "url": "https://newscord.org/article/modi-says-canada-india-trade-deal-is-taking-final-shape-at-toronto-rally--Story_20261211_ModiRalliesSupporter1fc5ee7c",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "BHARAT",
+      "clue": "Ali Abbas Zafar film that earned over two hundred crores domestically.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maatrubhumi, Tiger 3, Sikandar: How Much Have Salman Khan's Films Earned In Recent Years?",
+        "url": "https://www.news18.com/amp/movies/bollywood/maatrubhumi-tiger-3-sikandar-how-much-have-salman-khans-films-earned-in-recent-years-ws-l-10464854.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "JHINGAN",
+      "clue": "Goa captain whose first-half headed goal helped salvage a thrilling derby draw. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Churchill Brothers and FC Goa share spoils in thrilling ISL 2026-27 season Goa derby",
+        "url": "https://khelnow.com/football/indian-football-isl-churchill-brothers-vs-fc-goa-report",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "GILL",
+      "clue": "Indian captain who pointed out bowling lapses despite dew in the opening defeat. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill Blames Poor Bowling Despite Dew Factor Following India's Loss To Sri Lanka",
+        "url": "https://www.news18.com/cricket/shubman-gill-blames-poor-bowling-despite-dew-factor-following-indias-loss-to-sri-lanka-10465380.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "YASH",
+      "clue": "Star making his Hindi film debut in the mythological adaptation of Ramayana.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office Day 38: Ranbir Kapoor's Film Is Not Done Yet, Just Rs 70 Crore Away From Rs 2,000 Crore",
+        "url": "https://www.news18.com/movies/bollywood/ramayana-box-office-day-38-ranbir-kapoors-film-is-not-done-yet-just-rs-70-crore-away-from-rs-2000-crore-ws-l-10464577.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "TAMILNADU",
+      "clue": "Southern state whose parliamentary representation sparked a heated political spat over betrayal. (5,4)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Look at your own record': Stalin responds to Rahul Gandhi's 'betrayal' charge against DMK - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/politics/mk-stalin-rahul-gandhi-betrayal-charge-dmk-delimitation-tamil-nadu-seats-20053685.htm",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MOON"
+        },
+        {
+          "word": "2D",
+          "guess": "YOGI"
+        },
+        {
+          "word": "3A",
+          "guess": "TORONTO"
+        },
+        {
+          "word": "5A",
+          "guess": "JHINGAN"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MOON"
+        },
+        {
+          "word": "2D",
+          "guess": "YOGI"
+        },
+        {
+          "word": "3A",
+          "guess": "TORONTO"
+        },
+        {
+          "word": "4D",
+          "guess": "BHARAT"
+        },
+        {
+          "word": "7D",
+          "guess": "RAVI"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MOON"
+        },
+        {
+          "word": "2D",
+          "guess": "YOGI"
+        },
+        {
+          "word": "3A",
+          "guess": "TORONTO"
+        },
+        {
+          "word": "8A",
+          "guess": "TAMILNADU"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

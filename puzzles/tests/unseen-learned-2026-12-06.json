@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-06",
+  "news_date": "2026-12-06",
+  "grid": [
+    "#SALMAN##",
+    "#H######M",
+    "#RANBIR#A",
+    "#E######D",
+    "#Y##A###U",
+    "TALAL###R",
+    "#S##EETHA",
+    "####X###I",
+    "FADNAVIS#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "SALMAN",
+      "clue": "Superstar whose moving performance in Maatrubhumi won emotional reactions from viewers (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan delivers one of his best performances in Maatrubhumi; emotional second half leaves audiences teary-eyed : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/salman-khan-delivers-one-of-his-best-performances-in-maatrubhumi-emotional-second-half-leaves-audiences-teary-eyed",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "SHREYAS",
+      "clue": "India's T20I captain whose IPL pay rose tenfold to ₹26.75 crore (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer turns 32: India’s T20I captain’s IPL pay rose tenfold from ₹2.6 crore to ₹26.75 crore: Check year-wise list",
+        "url": "https://www.livemint.com/sports/cricket-news/shreyas-iyer-turns-32-india-s-t20i-captain-s-ipl-pay-rose-tenfold-from-2-6-crore-to-26-75-crore-check-year-wise-list-11796576300172.html",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "MADURAI",
+      "clue": "City where PM Modi addressed a rally concerning the Thiruparankundram temple row",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM flags conspiracy over Karthigai Deepam lighting, promises lasting solution - Tamil Nadu News",
+        "url": "https://www.indiatoday.in/india/tamil-nadu/story/karthigai-deepam-row-narendra-modi-lasting-solution-thiruparankundram-deepathoon-3055325-2026-12-06",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "RANBIR",
+      "clue": "Actor reuniting with Sanjay Leela Bhansali for the film Love & War (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love & War Teaser: Glimpse Of Ranbir Kapoor, Vicky Kaushal And Alia Bhatt's Film To Drop On December 9?",
+        "url": "https://www.news18.com/movies/bollywood/love-war-teaser-glimpse-of-ranbir-kapoor-vicky-kaushal-and-alia-bhatts-film-to-drop-on-december-9-ws-l-10455354.html",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "ALEXA",
+      "clue": "Smart speaker assistant prompted to play 5 Live Premier League commentaries",
+      "topic": "sports",
+      "source": {
+        "title": "Follow Sunday's Premier League games live - Yahoo Sports",
+        "url": "https://sports.yahoo.com/soccer/articles/sundays-premier-league-games-live-130229918.html",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "TALAL",
+      "clue": "Midfielder whose creative spark helped Chennaiyin fight back against NorthEast United (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "ISL: Chennaiyin FC beat NorthEast United 3-1 to move to fourth",
+        "url": "https://ground.news/article/isl-chennaiyin-fc-beat-northeast-united-3-1-to-move-to-fourth",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "EETHA",
+      "clue": "Shraddha Kapoor dance drama that earned Rs 22 crore worldwide in two days",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha box office collection day 2: Shraddha Kapoor’s film earns Rs 22 cr worldwide, overtakes Salman Khan’s Maatrubhumi",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/eetha-box-office-collection-day-2-shraddha-kapoor-rs-22-cr-salman-khan-maatrubhumi-10993553/lite",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "FADNAVIS",
+      "clue": "Maharashtra Chief Minister who announced the expansion of drought-affected talukas (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Drought-hit talukas rise to 316 in Maharashtra; farm loan waiver scheme to continue: Fadnavis - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/drought-hit-talukas-rise-to-316-in-maharashtra-farm-loan-waiver-scheme-to-continue-fadnavis-20049208.htm",
+        "published_date": "2026-12-06"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "SHREYAS"
+        },
+        {
+          "word": "3A",
+          "guess": "RANBIR"
+        },
+        {
+          "word": "4D",
+          "guess": "ALEXA"
+        },
+        {
+          "word": "5A",
+          "guess": "TALAL"
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "7A",
+          "guess": "FADNAVIS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "SHREYAS"
+        },
+        {
+          "word": "3A",
+          "guess": "RANBIR"
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "7A",
+          "guess": "FADNAVIS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "SHREYAS"
+        },
+        {
+          "word": "2D",
+          "guess": "MADURAI"
+        },
+        {
+          "word": "3A",
+          "guess": "RANBIR"
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "7A",
+          "guess": "FADNAVIS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

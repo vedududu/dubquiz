@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-12",
+  "news_date": "2026-12-12",
+  "grid": [
+    "########D",
+    "###PMMODI",
+    "####A###L",
+    "#T#LYON#J",
+    "#I##A###I",
+    "#W##W#P#T",
+    "VARMA#U##",
+    "#R##T#N##",
+    "#I##IYER#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "DILJIT",
+      "clue": "Popular singer who became the first artist to perform at the cricket stadium in Mullanpur. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Diljit Dosanjh’s Mullanpur Concert: Strict Conditions, Song Restrictions And All You Need To Know",
+        "url": "https://english.mathrubhumi.com/movies-music/music/diljit-dosanjh-to-make-history-at-mullanpurs-pca-stadium-but-with-nearly-70-conditions-x9z8allp",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "PMMODI",
+      "clue": "Indian leader who declared the bilateral economic partnership agreement with Canada was being finalised. (2,4)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-Canada CEPA Nears Finish Line: PM Modi Says Both Countries Finalising Trade Deal",
+        "url": "https://www.timesnownews.com/business-economy/economy/india-canada-cepa-nears-finish-line-pm-modi-says-both-countries-finalising-trade-deal-article-156658227",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "MAYAWATI",
+      "clue": "BSP chief who revived her proposal to carve Uttar Pradesh into four distinct states.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UP Election 2027: Why Mayawati want Uttar Pradesh divided into four states? Here's what she proposed",
+        "url": "https://www.livemint.com/politics/news/up-election-2027-why-mayawati-want-uttar-pradesh-divided-into-four-states-heres-what-she-proposed-11797061211324.html",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "TIWARI",
+      "clue": "Director who could potentially dethrone his own record-holding sporting drama with Ramayana. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Will Ramayana Beat Dangal? Ranbir Kapoor's Film Needs Just Rs 138 Cr To Become India's Highest-Grossing Film",
+        "url": "https://www.news18.com/movies/bollywood/ramayana-box-office-day-38-ranbir-kapoors-film-inches-closer-to-dangal-crosses-rs-1931-cr-worldwide-ws-l-10464037.html",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "LYON",
+      "clue": "Australian spinner who admitted their batters will be glad to avoid his retired rival. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Lyon pays rich tribute to ex-India spinner Ravichandran Ashwin ahead of BGT 2027; ‘our batters will be happy’",
+        "url": "https://www.livemint.com/sports/cricket-news/nathan-lyon-pays-rich-tribute-to-ex-india-spinner-ravichandran-ashwin-ahead-of-bgt-2027-our-batters-will-be-happy-11797042525749.html",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "PUNE",
+      "clue": "City hosting the India International Science Festival across five major research campuses.",
+      "topic": "other",
+      "source": {
+        "title": "‘People engage with science when they can touch, build and question’",
+        "url": "https://indianexpress.com/article/cities/pune/iisf-2027-pune-bric-nccs-director-thomas-pucadyil-interview-science-2047-11003035",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "VARMA",
+      "clue": "Director who obtained an interim injunction against Primeshow Entertainment over sequel claims. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "HanuMan sequel rights dispute: Hyderabad court restrains Primeshow Entertainment from proceeding with HanuMan 2: The Rise of Vanaras : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/amp/news/south-cinema/hanuman-sequel-rights-dispute-hyderabad-court-restrains-primeshow-entertainment-from-proceeding-with-hanuman-2-the-rise-of-vanaras",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "IYER",
+      "clue": "Mumbai batter omitted from the first ODI against Sri Lanka after struggling for runs. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill Confirms Shreyas Iyer Will Be Dropped For 1st ODI Against Sri Lanka",
+        "url": "https://www.thedailyjagran.com/cricket/news/ind-vs-sl-shubman-gill-confirms-major-selection-blow-indian-cricket-team-shreyas-iyer-drop-1st-odi-10339653",
+        "published_date": "2026-12-12"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DILJIT"
+        },
+        {
+          "word": "2A",
+          "guess": "PMMODI"
+        },
+        {
+          "word": "3D",
+          "guess": "MAYAWATI"
+        },
+        {
+          "word": "8A",
+          "guess": "IYER"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DILJIT"
+        },
+        {
+          "word": "2A",
+          "guess": "PMMODI"
+        },
+        {
+          "word": "3D",
+          "guess": "MAYAWATI"
+        },
+        {
+          "word": "4D",
+          "guess": "TIWARI"
+        },
+        {
+          "word": "5A",
+          "guess": "LYON"
+        },
+        {
+          "word": "7A",
+          "guess": "VARMA"
+        },
+        {
+          "word": "8A",
+          "guess": "IYER"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DILJIT"
+        },
+        {
+          "word": "2A",
+          "guess": "PMMODI"
+        },
+        {
+          "word": "3D",
+          "guess": "MAYAWATI"
+        },
+        {
+          "word": "5A",
+          "guess": "LYON"
+        },
+        {
+          "word": "8A",
+          "guess": "IYER"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

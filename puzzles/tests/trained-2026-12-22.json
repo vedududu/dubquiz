@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "trained-2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#HOODA###",
+    "####H###R",
+    "G#BHATT#O",
+    "Y#U#W###H",
+    "A#R#ADANI",
+    "N#G#N###T",
+    "E#E######",
+    "SHREYAS##",
+    "H########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "HOODA",
+      "clue": "Bollywood star venturing into Kannada cinema with the movie Paraak (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top Trending Bollywood Updates for 22 December 2026 - ReadNews.in",
+        "url": "https://readnews.in/top-trending-bollywood-updates-for-22-december-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DHAWAN",
+      "clue": "Actor starring in Yash Raj Films' first horror production, slated for March 2028 (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jim Sarbh joins Varun Dhawan in Yash Raj Films’ first horror film, set for March 2028 release : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/jim-sarbh-joins-varun-dhawan-in-yash-raj-films-first-horror-film-set-for-march-2028-release",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ROHIT",
+      "clue": "Former captain whose return to lead India against Zimbabwe was dropped by cricket administrators (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "Why BCCI dropped plans to bring Rohit Sharma back as India captain for Zimbabwe ODIs: Report reveals",
+        "url": "https://www.cricketnews.com/en/cricket/news/why-bcci-dropped-plans-rohit-sharma-back-india-captain-zimbabwe-odis/9f532d5383eb523bc914b434",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "GYANESH",
+      "clue": "Chief Election Commissioner whose electoral roll revision sparked public demonstration at August Kranti (first name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India Bars Foreign Nationals and OCI Cardholders From Protests: how 9 outlets framed it",
+        "url": "https://newscord.org/article/india-bars-foreign-nationals-and-oci-cardholders-from-protests--Story_20261222_Indiabansforeignersf581db729",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "BHATT",
+      "clue": "Filmmaker teaming up with Anand Pandit to develop an ambitious multi-film horror universe (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Birthday Special: Anand Pandit announces multi-film deal with Vikram Bhatt to develop a horror universe, 1920 – Cold Winter leads the slate 1920 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/birthday-special-anand-pandit-announces-multi-film-deal-with-vikram-bhatt-to-develop-a-horror-universe-1920-cold-winter-leads-the-slate",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "BURGER",
+      "clue": "Fast-food market segment entered by a popular momo restaurant brand",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Wow! Momo enters India's burger market with Drip Burger; mulls ₹50 crore investment to take on McDonald's, Burger King",
+        "url": "https://www.livemint.com/companies/wow-momo-enters-indias-burger-market-with-drip-burger-mulls-50-crore-investment-to-take-on-mcdonalds-burger-king-11797955530058.html",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "ADANI",
+      "clue": "Industrial conglomerate whose port projects in Kerala sparked heated parliamentary debate",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘When you call them, it is okay’: Finance Minister targets Congress in Lok Sabha over Adani projects",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/22/when-you-call-them-it-is-okay-finance-minister-targets-congress-in-lok-sabha-over-adani-projects",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "SHREYAS",
+      "clue": "Indian skipper who fell cheaply after flicking a delivery straight to mid-wicket (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "Axar spins a web, Abhishek goes berserk as India beat Sri Lanka by five wickets",
+        "url": "https://www.onmanorama.com/sports/cricket/2026/12/22/india-vs-sri-lanka-t20-match-report.html",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "5A",
+          "guess": "BHATT"
+        },
+        {
+          "word": "5D",
+          "guess": "BURGER"
+        },
+        {
+          "word": "7A",
+          "guess": "SHREYAS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "HOODA"
+        },
+        {
+          "word": "3D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "5A",
+          "guess": "BHATT"
+        },
+        {
+          "word": "5D",
+          "guess": "BURGER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SARBH"
+        },
+        {
+          "word": "4D",
+          "guess": "GYANESH"
+        },
+        {
+          "word": "5A",
+          "guess": "BHATT"
+        },
+        {
+          "word": "5D",
+          "guess": "BURGER"
+        },
+        {
+          "word": "6A",
+          "guess": "ADANI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

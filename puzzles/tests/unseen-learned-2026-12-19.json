@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-19",
+  "news_date": "2026-12-19",
+  "grid": [
+    "C#####P##",
+    "H#L#S#A##",
+    "U#O#U#N##",
+    "L#ROHIT##",
+    "H#D#A##J#",
+    "AIRINDIA#",
+    "##A#A##W#",
+    "##M####A#",
+    "#NABIN#N#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CHULHA",
+      "clue": "Traditional wood fire setup said to be reduced to ashes in policy slides.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Avengers Will Return, But...’: PM Modi Brings Marvel's ‘Doomsday’ Into Politics To Pitch For BJP",
+        "url": "https://www.news18.com/india/avengers-will-return-but-pm-modi-brings-marvels-doomsday-into-politics-to-pitch-for-bjp-ws-rt-10474753.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "PANT",
+      "clue": "Wicketkeeper who knocked on the ODI door with a blazing century for Delhi. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Rishabh Pant knocks India's ODI door with blazing century for Delhi in Vijay Hazare Trophy 2026-27",
+        "url": "https://khelnow.com/cricket/rishabh-pant-knocks-india-odi-door-with-century-vijay-hazare-trophy-202612",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "LORDRAMA",
+      "clue": "Mythological figure whose life and exile are portrayed by Ranbir Kapoor. (4,4)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office Day 44: Ranbir Kapoor's Film Earns Rs 77 Lakh, Crosses Rs 1,099 Crore In India",
+        "url": "https://www.news18.com/movies/bollywood/ramayana-box-office-day-44-ranbir-kapoors-film-earns-rs-77-lakh-crosses-rs-1099-crore-in-india-ws-l-10474001.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "SUHANA",
+      "clue": "Actress teaming up with her superstar father for their first screen appearance together. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Peak of Bollywood chaos’: Will Shah Rukh Khan's King part 2 clash with Dhurandhar on March 19, 2027?",
+        "url": "https://www.indiatimes.com/trending/peak-of-bollywood-chaos-will-shah-rukh-khans-king-part-2-clash-with-dhurandhar-on-march-19-2027/articleshow/136870937.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "ROHIT",
+      "clue": "Indian batter who added to fielding woes with 16 dropped ODI catches since 2023. (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "Rohit Sharma adds to India's fielding woes: Most dropped catches in ODI since 2023 listed - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/rohit-sharma-adds-indias-fielding-175641975.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "JAWAN",
+      "clue": "Previous blockbuster whose 24-hour advance ticket booking record was overtaken by King.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King advance booking: Shah Rukh Khan film beats Jawan, sells 2.09 lakh tickets, earns Rs 8.34 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-booking-shah-rukh-khan-film-beats-jawan-sells-2-09-lakh-tickets-earns-rs-8-34-cr-11012648",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "AIRINDIA",
+      "clue": "Airline that lodged a police complaint over 2.5 crore rupees in stolen components. (3,5)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Air India aircraft parts worth ₹2.5 crore stolen, Delhi Police registers FIR",
+        "url": "https://www.hindustantimes.com/india-news/air-india-aircraft-parts-worth-rs-2-crore-stolen-delhi-police-registers-fir-101797695689153-amp.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "NABIN",
+      "clue": "BJP chief whose priorities include youth outreach, women leaders and simplicity in power. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP chief Nabin says outreach to youth, building cohort of women leaders, simplicity in power top party priorities",
+        "url": "https://www.thehindu.com/news/national/bjp-chief-nabin-says-outreach-to-youth-building-cohort-of-women-leaders-simplicity-in-power-top-party-priorities/article71835793.ece",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PANT"
+        },
+        {
+          "word": "5A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "6D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "7A",
+          "guess": "AIRINDIA"
+        },
+        {
+          "word": "8A",
+          "guess": "NABIN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PANT"
+        },
+        {
+          "word": "5A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "6D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "7A",
+          "guess": "AIRINDIA"
+        },
+        {
+          "word": "8A",
+          "guess": "NABIN"
+        },
+        {
+          "word": "3D",
+          "guess": "LORDRAMA"
+        },
+        {
+          "word": "4D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CHULHA"
+        },
+        {
+          "word": "2D",
+          "guess": "PANT"
+        },
+        {
+          "word": "5A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "6D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "7A",
+          "guess": "AIRINDIA"
+        },
+        {
+          "word": "8A",
+          "guess": "NABIN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-05",
+  "news_date": "2026-12-05",
+  "grid": [
+    "########U",
+    "########D",
+    "#S#K####T",
+    "SHAHIR##A",
+    "#A#E#U##T",
+    "BRAR#SULE",
+    "#M#A#S##E",
+    "#A###I##R",
+    "##SIRAJ##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "UDTATEER",
+      "clue": "Ayushmann Khurrana film denied certification by the censor board in Nepal (4,4)",
+      "topic": "entertainment",
+      "source": {
+        "title": "EXCLUSIVE: After denying certification to Udta Teer, Nepal censor board awards Salman Khan’s Maatrubhumi an ‘A’ rating; a RARE instance of a film getting different censor ratings in India and Nepal : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-after-denying-certification-to-udta-teer-nepal-censor-board-awards-salman-khans-maatrubhumi-an-a-rating-a-rare-instance-of-a-film-getting-different-censor-ratin",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "SHARMA",
+      "clue": "Former India captain who refocused purely on batting to play the 2027 World Cup (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "'My goal was to play 2027 World Cup': Rohit Sharma opens up on giving up India captaincy, playing as pure batter - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/goal-play-2027-world-cup-174308122.html",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "KHERA",
+      "clue": "Congress MP who denounced the electoral redrawing legislation as a demolition bill (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Demolition bill, every vote was bought’: Congress’s fresh attack on delimitation",
+        "url": "https://www.hindustantimes.com/india-news/congresss-fresh-attack-on-delimitation-bill-pawan-khera-rajya-sabha-mp-demolition-bill-every-vote-was-bought-101796466432738-amp.html",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SHAHIR",
+      "clue": "Malayalam actor starring in a family entertainer filmed in coastal Thoothukudi (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "This page couldn’t load · OTTweek",
+        "url": "https://ottweek.com/news/916-rj-balaji-soubin-shahir-tamil-family-entertainer-shoot-begins-thoothukudi",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "RUSSIA",
+      "clue": "Country visited by an Indian content creator at the invitation of its government",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Social Media Figure Bittu Tabahi Visits Russia and Highlights Cleanliness Contrast with India",
+        "url": "https://www.indianewsnetwork.com/en/social-media-figure-bittu-tabahi-visits-russia-highlights-cleanliness-contrast-india-20261205",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "BRAR",
+      "clue": "Young pace bowler named Player of the Series in New Zealand with nine wickets (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Will Mohammed Siraj feature against Sri Lanka? Pacer likely to return to India's playing XI in upcoming series - Report",
+        "url": "https://www.cricketnews.com/en/cricket/news/mohammed-siraj-sri-lanka-return-india-playing-xi-upcoming-series/7eb17576d52be0f2b29f4dc4",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "SULE",
+      "clue": "Opposition leader who supported the parliamentary package after party demands were accepted (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delimitation Bills Passed: Lok Sabha Could Reach 850",
+        "url": "https://indiax24.com/politics/parliament-passes-delimitation-bill-lok-sabha-850-seats",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "SIRAJ",
+      "clue": "Fast bowler recalled to India's white-ball squads following a Test omission row (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "India pick Siraj for white-ball series against Lanka, Rah...",
+        "url": "https://www.gulftoday.ae/sport/2026/12/05/india-pick-siraj-for-white-ball-series-against-lanka-rahul-replaces-iyer-as-odi-vice-captain",
+        "published_date": "2026-12-05"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "UDTATEER"
+        },
+        {
+          "word": "2D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "5D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "6A",
+          "guess": "BRAR"
+        },
+        {
+          "word": "8A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "UDTATEER"
+        },
+        {
+          "word": "2D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "4A",
+          "guess": "SHAHIR"
+        },
+        {
+          "word": "8A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "UDTATEER"
+        },
+        {
+          "word": "2D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "5D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "7A",
+          "guess": "SULE"
+        },
+        {
+          "word": "3D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

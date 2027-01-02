@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-09",
+  "news_date": "2026-12-09",
+  "grid": [
+    "##FCGOA#S",
+    "###A####U",
+    "###B#B##N",
+    "K#BIHAR#N",
+    "O##N#D##Y",
+    "HYDERABAD",
+    "L##T#L##E",
+    "I#######O",
+    "##KAUSHAL"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "FCGOA",
+      "clue": "Football team that clinched a thrilling 5-3 win in Bhubaneswar. (2,3)",
+      "topic": "sports",
+      "source": {
+        "title": "ISL 2026-27: Chiki’s first half hat-trick powers FC Goa to 5-3 win against Odisha FC - Sportstar",
+        "url": "https://sportstar.thehindu.com/football/indian-football/odisha-vs-fc-goa-score-results-updates-isl-2026-27-goals-chiki-hat-trick-standings-points-table-news/article71796180.ece",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "CABINET",
+      "clue": "Union body approving five-year jail terms for supplying prohibited athletic substances.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India moves towards criminal action on dope suppliers; Cabinet approves amendment to Act - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/india-moves-towards-criminal-action-on-dope-suppliers-cabinet-approves-amendment-to-act-20051699.htm",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SUNNYDEOL",
+      "clue": "Veteran action hero whose upcoming film teaser was blocked on YouTube. (5,4)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sunny Deol’s Suryaa faces legal hurdle as MP High Court blocks teaser release on YouTube: Report : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/sunny-deols-suryaa-faces-legal-hurdle-as-mp-high-court-blocks-teaser-release-on-youtube-report",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "BADAL",
+      "clue": "Late political patriarch whose ninety-ninth birth anniversary was marked at the Moga rally. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SAD-BJP Moga rally: PM Modi launches alliance's push for 2027 Punjab Assembly polls, test renewed partnership - Punjab News",
+        "url": "https://www.indiatoday.in/amp/india/punjab/story/sad-bjp-moga-rally-pm-modi-launches-alliances-push-for-2027-punjab-assembly-polls-test-renewed-partnership-3057302-2026-12-09",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "KOHLI",
+      "clue": "Batter who named Chinnaswamy as his favourite venue despite averaging 29 there in ODIs. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli names ground where he has not scored ODI century and averages 29 as favourite",
+        "url": "https://indianexpress.com/article/sports/cricket/virat-kohli-odi-chinnaswamy-no-century-10998269",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "BIHAR",
+      "clue": "State team set to be led by a fifteen-year-old in the Vijay Hazare Trophy.",
+      "topic": "sports",
+      "source": {
+        "title": "Youngest captains in List A cricket: Vaibhav Sooryavanshi set to create history with Bihar in Vijay Hazare Trophy - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/youngest-captains-list-cricket-vaibhav-152439809.html",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "HYDERABAD",
+      "clue": "Southern metropolis where urban heat hotspots will be mapped locality by locality.",
+      "topic": "other",
+      "source": {
+        "title": "Hyderbad’s heat hotspots to be mapped to identify causes of heat stress",
+        "url": "https://www.newindianexpress.com/states/telangana/2026/Dec/09/hyderbads-heat-hotspots-to-be-mapped-to-identify-causes-of-heat-stress",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "KAUSHAL",
+      "clue": "Actor starring opposite Yami Gautam in the sequel to their heist film. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Birthday Special: Vishal Mishra announces three new film projects; adds Hitman, Jaan Hai Tu Meri and Chor Nikal Ke Bhaga 2 to his lineup 2 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/birthday-special-vishal-mishra-announces-three-new-film-projects-adds-hitman-jaan-hai-tu-meri-and-chor-nikal-ke-bhaga-2-to-his-lineup",
+        "published_date": "2026-12-09"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FCGOA"
+        },
+        {
+          "word": "3D",
+          "guess": "SUNNYDEOL"
+        },
+        {
+          "word": "5D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "6A",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "7A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FCGOA"
+        },
+        {
+          "word": "2D",
+          "guess": "CABINET"
+        },
+        {
+          "word": "3D",
+          "guess": "SUNNYDEOL"
+        },
+        {
+          "word": "4D",
+          "guess": "BADAL"
+        },
+        {
+          "word": "5D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "6A",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "8A",
+          "guess": "KAUSHAL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FCGOA"
+        },
+        {
+          "word": "2D",
+          "guess": "CABINET"
+        },
+        {
+          "word": "3D",
+          "guess": "SUNNYDEOL"
+        },
+        {
+          "word": "4D",
+          "guess": "BADAL"
+        },
+        {
+          "word": "5D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "6A",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

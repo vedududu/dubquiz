@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-18",
+  "news_date": "2026-12-18",
+  "grid": [
+    "KASHYAP##",
+    "#####N###",
+    "##SIRAJ##",
+    "##H##N###",
+    "PRASAD#G#",
+    "##R####O#",
+    "##MASSEY#",
+    "##A####A#",
+    "####KOHLI"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "KASHYAP",
+      "clue": "Filmmaker presenting a self-sourced, self-reliant psychological horror short (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anurag Kashyap-presented horror short Chaar Diwaari to release on December 24",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/anurag-kashyap-presented-horror-short-chaar-diwaari-to-release-on-dec-24-101797573575075.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "ANAND",
+      "clue": "Director helming the action entertainer King starring an ensemble cast (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Runtime Revealed: Shah Rukh Khan's Film Reportedly Gets CBFC Clearance After 22 Seconds Of Cuts",
+        "url": "https://www.news18.com/movies/bollywood/king-runtime-revealed-shah-rukh-khans-film-reportedly-gets-cbfc-clearance-after-22-seconds-of-cuts-10472556.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "SIRAJ",
+      "clue": "Hyderabad pacer brought back into the side who picked up three wickets (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs SL ODIs: Bahutule hints at India trying out different players and combinations",
+        "url": "https://www.thehindu.com/sport/cricket/ind-vs-sl-odis-bahutule-hints-at-india-trying-out-different-players-and-combinations/article71831472.ece",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "SHARMA",
+      "clue": "Indian batter who powered his team with a spectacular 179 (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs SL 3rd ODI: India's Record At Narendra Modi Stadium Ahead Of Series Decider",
+        "url": "https://news.abplive.com/sports/cricket/ind-vs-sl-3rd-odi-india-record-narendra-modi-stadium-series-decider-1880707",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PRASAD",
+      "clue": "Senior leader named to the National Executive Committee alongside Tejasvi Surya (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP appoints Ravi Shankar Prasad, Tejasvi Surya to National Executive Committee",
+        "url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-appoints-ravi-shankar-prasad-tejasvi-surya-to-national-executive-committee/articleshow/136859720.cms",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "GOYAL",
+      "clue": "Commerce minister announcing a huge bilateral investment commitment from Canada (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'India Secures $250 Billion Investment Commitment From Canada Under Trade Pact': Piyush Goyal",
+        "url": "https://www.news18.com/business/economy/india-secures-250-billion-investment-commitment-from-canada-under-trade-pact-10473115.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "MASSEY",
+      "clue": "Actor playing both a calculating hacker and a gentle mountain cafe owner (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Actors Who Owned the Screen: The memorable performances that defined 2026 2026 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/actors-who-owned-the-screen-the-memorable-performances-that-defined-2026",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "KOHLI",
+      "clue": "Record-breaking batter urged by a former Pakistan pacer to reach 100 centuries (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "'You must score 100 centuries': Akhtar urges Virat Kohli to come back to Tests",
+        "url": "https://indianexpress.com/article/sports/cricket/shoaib-akhtar-virat-kohli-test-retirement-100-centuries-11011546",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KASHYAP"
+        },
+        {
+          "word": "3A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "3D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "4A",
+          "guess": "PRASAD"
+        },
+        {
+          "word": "5D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KASHYAP"
+        },
+        {
+          "word": "2D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "4A",
+          "guess": "PRASAD"
+        },
+        {
+          "word": "5D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "6A",
+          "guess": "MASSEY"
+        },
+        {
+          "word": "3D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KASHYAP"
+        },
+        {
+          "word": "4A",
+          "guess": "ADVANI"
+        },
+        {
+          "word": "5D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-19",
+  "news_date": "2026-12-19",
+  "grid": [
+    "A######L#",
+    "SUNNYDEOL",
+    "K######T#",
+    "S####R#U#",
+    "R###BOWS#",
+    "K#P##H###",
+    "#CASPIAN#",
+    "##N##T###",
+    "KOTAK####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "ASKSRK",
+      "clue": "Playful online Q&A session where Shah Rukh Khan sparked buzz about a King sequel (3,3)",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Peak of Bollywood chaos’: Will Shah Rukh Khan's King part 2 clash with Dhurandhar on March 19, 2027?",
+        "url": "https://www.indiatimes.com/trending/peak-of-bollywood-chaos-will-shah-rukh-khans-king-part-2-clash-with-dhurandhar-on-march-19-2027/articleshow/136870937.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "LOTUS",
+      "clue": "Electoral flower symbol invoked to preach political detachment amid power",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP chief Nabin says outreach to youth, building cohort of women leaders, simplicity in power top party priorities",
+        "url": "https://www.thehindu.com/news/national/bjp-chief-nabin-says-outreach-to-youth-building-cohort-of-women-leaders-simplicity-in-power-top-party-priorities/article71835793.ece",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "SUNNYDEOL",
+      "clue": "Action star appearing as Lord Hanuman in the surprise post-credit sequence of Ramayana (5,4)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office Day 44: Ranbir Kapoor's Film Earns Rs 77 Lakh, Crosses Rs 1,099 Crore In India",
+        "url": "https://www.news18.com/movies/bollywood/ramayana-box-office-day-44-ranbir-kapoors-film-earns-rs-77-lakh-crosses-rs-1099-crore-in-india-ws-l-10474001.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "ROHIT",
+      "clue": "Indian batter who dropped sixteen catches in ODIs since 2023 (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "Rohit Sharma adds to India's fielding woes: Most dropped catches in ODI since 2023 listed - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/rohit-sharma-adds-indias-fielding-175641975.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "BOWS",
+      "clue": "Bending gesture Virat Kohli performed to acknowledge Shubman Gill's remarkable century",
+      "topic": "sports",
+      "source": {
+        "title": "WATCH: Virat Kohli Bows To Shubman Gill, Recreates His Century Celebration",
+        "url": "https://news.abplive.com/sports/cricket/virat-kohli-bows-to-shubman-gill-recreates-his-century-celebration-watch-video-1880887",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "PANT",
+      "clue": "Wicketkeeper-batter who hammered 112 off 82 balls for Delhi against Rajasthan (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Rishabh Pant knocks India's ODI door with blazing century for Delhi in Vijay Hazare Trophy 2026-27",
+        "url": "https://khelnow.com/cricket/rishabh-pant-knocks-india-odi-door-with-century-vijay-hazare-trophy-202612",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "CASPIAN",
+      "clue": "Inland sea providing moisture to eastward-moving western disturbances",
+      "topic": "other",
+      "source": {
+        "title": "'Remain Cautious While Travelling': IMD Issues Weather Advisory as Two ‘Intense’ Western Disturbances to Affect Northwest India Next Week",
+        "url": "https://www.republicworld.com/india/remain-cautious-while-travelling-imd-issues-weather-advisory-as-two-intense-western-disturbances-to-affect-northwest-india-next-week-2026-12-19-143705",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "KOTAK",
+      "clue": "Private lender cleared by the central bank to acquire nearly ten percent of IndusInd Bank",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal",
+        "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "5A",
+          "guess": "BOWS"
+        },
+        {
+          "word": "6D",
+          "guess": "PANT"
+        },
+        {
+          "word": "8A",
+          "guess": "KOTAK"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ASKSRK"
+        },
+        {
+          "word": "3A",
+          "guess": "SUNNYDEOL"
+        },
+        {
+          "word": "4D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "5A",
+          "guess": "BOWS"
+        },
+        {
+          "word": "6D",
+          "guess": "PANT"
+        },
+        {
+          "word": "8A",
+          "guess": "KOTAK"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "LOTUS"
+        },
+        {
+          "word": "4D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "5A",
+          "guess": "BOWS"
+        },
+        {
+          "word": "6D",
+          "guess": "PANT"
+        },
+        {
+          "word": "8A",
+          "guess": "KOTAK"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

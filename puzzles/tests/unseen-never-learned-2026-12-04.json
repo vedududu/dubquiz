@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-04",
+  "news_date": "2026-12-04",
+  "grid": [
+    "######B##",
+    "S#N###A#F",
+    "HUANG#L#A",
+    "L#I###A#R",
+    "O#DOSANJH",
+    "K#U#I###A",
+    "A###R###N",
+    "####A####",
+    "#BORJA###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "BALAN",
+      "clue": "Actress shooting her final schedule in Hampi seventeen years after the release of Paa (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "As Paa completes 17 years, Vidya Balan shoots final schedule of R. Balki’s Tamil debut in Hampi 17 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/as-paa-completes-17-years-vidya-balan-shoots-final-schedule-of-r-balkis-tamil-debut-in-hampi",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "SHLOKA",
+      "clue": "Sanskrit verse about honouring women that accompanied the Prime Minister's celebratory post",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Women will take charge of key decisions': PM Modi after Rajya Sabha clears reservation bills",
+        "url": "https://m.economictimes.com/news/politics-and-nation/women-will-take-charge-of-key-decisions-pm-modi-after-rajya-sabha-clears-reservation-bills/articleshow/136438133.cms",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "NAIDU",
+      "clue": "Andhra Pradesh chief minister who joined the visiting Prime Minister for a public roadshow (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi in Tirupati highlights: PM Modi, Andhra CM offer prayers at Sri Venkateswara Swamy Temple in Tirumala",
+        "url": "https://www.hindustantimes.com/india-news/delimitation-row-live-updates-pm-modi-andhra-tirupati-visit-india-bloc-congress-dmk-ncpsp-lok-sabha-rift-rahul-gandhi-101796356358926.html",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "FARHAN",
+      "clue": "Actor starring as Param Vir Chakra awardee Major Shaitan Singh Bhati in 120 Bahadur (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Farhan Akhtar starrer 120 Bahadur wins TWO awards at Asian Academy Creative Awards 2025; Tetsuo Nagata honoured for Best Cinematography 120 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/farhan-akhtar-starrer-120-bahadur-wins-two-awards-at-asian-academy-creative-awards-2025-tetsuo-nagata-honoured-for-best-cinematography",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "HUANG",
+      "clue": "Chip giant executive questioned by American lawmakers over alleged AI technology smuggling (last name)",
+      "topic": "other",
+      "source": {
+        "title": "Amazon will close its India Kindle store in February 2027, shifting ebook purchases to its US platform",
+        "url": "https://www.indiatoday.in/india/video/amazon-to-close-india-kindle-store-in-february-2027-ytvd-3054159-2026-12-04",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "DOSANJH",
+      "clue": "Punjabi superstar bringing his nationwide stadium tour to eager crowds in Lucknow (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Diljit Dosanjh All Set to Perform in Lucknow Tomorrow as AURA India Tour Continues",
+        "url": "https://punjabimania.com/post/diljit-dosanjh-all-set-to-perform-in-lucknow-tomorrow-as-aura-india-tour-continues",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "SIRAJ",
+      "clue": "Pacer selected for both white-ball squads following public uproar over his Test omission (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "India pick Siraj for white-ball series against Sri Lanka",
+        "url": "https://supersport.com/cricket/news/a1fbae08-5e82-4d10-9dc0-d91991d87ace/india-pick-siraj-for-white-ball-series-against-sri-lanka",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "BORJA",
+      "clue": "Bengaluru FC attacker who struck twice inside the opening ten minutes at Kalinga Stadium (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "ISL 2026-27: Bengaluru FC extend their winning streak after win against Odisha FC",
+        "url": "https://khelnow.com/football/indian-football-isl-2026-27-bengaluru-fc-vs-odisha-fc-match-report",
+        "published_date": "2026-12-04"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BALAN"
+        },
+        {
+          "word": "3D",
+          "guess": "REDDY"
+        },
+        {
+          "word": "4D",
+          "guess": "FARHAN"
+        },
+        {
+          "word": "6A",
+          "guess": "DOSANJH"
+        },
+        {
+          "word": "7D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "8A",
+          "guess": "BORJA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BALAN"
+        },
+        {
+          "word": "4D",
+          "guess": "FARHAN"
+        },
+        {
+          "word": "6A",
+          "guess": "DOSANJH"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BALAN"
+        },
+        {
+          "word": "3D",
+          "guess": "NAIDU"
+        },
+        {
+          "word": "4D",
+          "guess": "FARHAN"
+        },
+        {
+          "word": "6A",
+          "guess": "DOSANJH"
+        },
+        {
+          "word": "7D",
+          "guess": "YADAV"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

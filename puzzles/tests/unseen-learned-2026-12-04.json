@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-04",
+  "news_date": "2026-12-04",
+  "grid": [
+    "YASH##C##",
+    "#M##IYER#",
+    "#A####N##",
+    "#L#SAMSON",
+    "#A#I##U#A",
+    "#P#R##S#I",
+    "BALAN###D",
+    "#U#J####U",
+    "#L#######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "YASH",
+      "clue": "Star who produced and featured in the epic adaptation alongside Ranbir.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana box office collection day 30: Ranbir Kapoor, Yash film slows down as Maatrubhumi, Eetha hit screens",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/ramayana-box-office-collection-day-30-ranbir-kapoor-yash-film-shows-signs-of-slowing-as-maatrubhumi-eetha-hit-screens-101796397806799-amp.html",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "AMALAPAUL",
+      "clue": "Actress cast in a key role in the pan-Indian vampire thriller Half. (5,4)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Half Teaser Out: Ranjith Sajeev’s Malayalam vampire action thriller set for five-language release in January : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/south-cinema/half-teaser-out-ranjith-sajeevs-malayalam-vampire-action-thriller-set-for-five-language-release-in-january",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "CENSUS",
+      "clue": "Delayed 2021 headcount exercise tied to women's legislative representation in earlier reform.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The Political Game Behind Women's Reservation - Rediff.com India News",
+        "url": "https://m.rediff.com/news/column/the-political-game-behind-womens-reservation/20261204.htm",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "IYER",
+      "clue": "India ODI vice-captain whose recent batting slump put his number four spot under pressure. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Ishan Kishan ahead of Shreyas Iyer: India to field wicket-keeper batter at No. 4 in upcoming Sri Lanka ODI series - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/ishan-kishan-ahead-shreyas-iyer-043407254.html",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "SAMSON",
+      "clue": "Indian wicketkeeper dropped from the twenty-over squad after a golden duck against Delhi. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Samson, Kuldeep OUT; Shahbaz, Prabhsimran IN: All Changes To India's T20I Squad",
+        "url": "https://www.news18.com/cricket/samson-kuldeep-out-shahbaz-prabhsimran-in-all-changes-to-indias-t20i-squad-10453365.html",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "SIRAJ",
+      "clue": "Fast bowler named in white-ball squads after his test exclusion caused an uproar. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "India pick Siraj for white-ball series against Sri Lanka",
+        "url": "https://supersport.com/cricket/news/a1fbae08-5e82-4d10-9dc0-d91991d87ace/india-pick-siraj-for-white-ball-series-against-sri-lanka",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "NAIDU",
+      "clue": "Andhra Pradesh chief minister who joined the Prime Minister on a Tirupati roadshow. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi in Tirupati highlights: PM Modi, Andhra CM offer prayers at Sri Venkateswara Swamy Temple in Tirumala",
+        "url": "https://www.hindustantimes.com/india-news/delimitation-row-live-updates-pm-modi-andhra-tirupati-visit-india-bloc-congress-dmk-ncpsp-lok-sabha-rift-rahul-gandhi-101796356358926.html",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BALAN",
+      "clue": "Actress reuniting with director Balki in Hampi on Paa's seventeenth anniversary. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "As Paa completes 17 years, Vidya Balan shoots final schedule of R. Balki’s Tamil debut in Hampi 17 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/as-paa-completes-17-years-vidya-balan-shoots-final-schedule-of-r-balkis-tamil-debut-in-hampi",
+        "published_date": "2026-12-04"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "IYER"
+        },
+        {
+          "word": "5A",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "5D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "6D",
+          "guess": "BAGAN"
+        },
+        {
+          "word": "7A",
+          "guess": "BALAN"
+        },
+        {
+          "word": "1A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "YASH"
+        },
+        {
+          "word": "2D",
+          "guess": "AISHWARYA"
+        },
+        {
+          "word": "4A",
+          "guess": "IYER"
+        },
+        {
+          "word": "5A",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "5D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "7A",
+          "guess": "BALAN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "4A",
+          "guess": "IYER"
+        },
+        {
+          "word": "5A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "6D",
+          "guess": "NAIDU"
+        },
+        {
+          "word": "7A",
+          "guess": "BALAN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

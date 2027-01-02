@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-learned-2026-12-15",
+  "news_date": "2026-12-15",
+  "grid": [
+    "TARIFF###",
+    "###Y#####",
+    "TIGER####",
+    "O##R#####",
+    "S####D#S#",
+    "SHAHRUKH#",
+    "#####N#A#",
+    "#####K#H#",
+    "#KOHLI###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "TARIFF",
+      "clue": "Seventeen per cent import levy announced by Washington that drew criticism.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress takes a swipe at Modi govt over ‘opaque’ US trade deal",
+        "url": "https://www.nationalheraldindia.com/politics/congress-takes-a-swipe-at-narendra-modi-government-over-opaque-us-trade-deal",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "IYER",
+      "clue": "Middle-order batter seeking to prove a point after losing the ODI vice-captaincy. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Mohammed Siraj & Shreyas Iyer In, Gurnoor Brar & Ishan Kishan Out? India's Probable XI For 2nd ODI",
+        "url": "https://www.news18.com/cricket/mohammed-siraj-gurnoor-brar-ishan-kishan-out-indias-probable-xi-for-2nd-odi-ws-l-10467980.html",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "TIGER",
+      "clue": "Lead star featured sharply suited with a gun on a film poster. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hitman release date preponed: Tiger Shroff starrer to arrive in theatres on February 19, 2027 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/hitman-release-date-preponed-tiger-shroff-starrer-to-arrive-in-theatres-on-february-19-2027",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "TOSS",
+      "clue": "Pre-match coin flip scheduled thirty minutes before play starts in Bengaluru.",
+      "topic": "sports",
+      "source": {
+        "title": "Bengaluru weather forecast for India vs. Sri Lanka: Chances of rain, average temperatures for 2nd ODI",
+        "url": "https://www.sportingnews.com/in/cricket/news/bengaluru-weather-forecast-india-sri-lanka-chances-rain-temperatures-2nd-odi/905f9af8b0c81ee74c3e9dce",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "DUNKI",
+      "clue": "Past Bollywood release that allowed a sixteen-day gap before reaching cinemas.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan: King trailer drops today, 9 days before release; why does Bollywood wait for so long unlike Hollywood?",
+        "url": "https://www.livemint.com/entertainment/shah-rukh-khan-king-trailer-drops-today-9-days-before-release-why-does-bollywood-wait-for-so-long-unlike-hollywood-11797311007078.html",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "SHAH",
+      "clue": "Union minister who compared his party's state government to Angad's foot. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UP elections 2027: BJP government in Uttar Pradesh like Angad's foot, says Amit Shah",
+        "url": "https://www.deccanherald.com/india/uttar-pradesh/bjp-unshakable-like-angads-foot-certain-to-retain-power-in-uttar-pradesh-in-2027-amit-shah-4255070",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SHAHRUKH",
+      "clue": "Superstar whose intense trailer avatar earned high praise from industry peers. (4,4)",
+      "topic": "entertainment",
+      "source": {
+        "title": "King trailer: Karan Johar calls Shah Rukh Khan’s film ‘beyond blockbuster’; RGV says ‘answer to South films’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-film-king-trailer-karan-johar-ram-gopal-varma-atlee-reactions-11007133",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "KOHLI",
+      "clue": "Senior batter whose hundred celebration drew questions about dressing-room trust. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "'Why Is Virat Kohli Gesturing Like That?': India Warned Of 'Mistrust' In Dressing Room",
+        "url": "https://www.news18.com/cricket/why-is-virat-kohli-gesturing-like-that-india-warned-of-mistrust-in-dressing-room-ws-l-10468322.html",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IYER"
+        },
+        {
+          "word": "3D",
+          "guess": "TOSS"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAHRUKH"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "TIGER"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6A",
+          "guess": "SHAHRUKH"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TARIFF"
+        },
+        {
+          "word": "2D",
+          "guess": "IYER"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

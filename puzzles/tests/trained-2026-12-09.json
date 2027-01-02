@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "trained-2026-12-09",
+  "news_date": "2026-12-09",
+  "grid": [
+    "U#####C##",
+    "T#BIRLA##",
+    "E#I###B##",
+    "KOHLI#I##",
+    "A#A###N##",
+    "R#R#S#E##",
+    "###SHETTY",
+    "####A####",
+    "ABUDHABI#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "UTEKAR",
+      "clue": "Director whose musical drama about a Lavani performer crossed forty crore net. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Box Office Day 5: Shraddha Kapoor's Film Picks Up Pace On First Tuesday, Crosses Rs 40 Crore",
+        "url": "https://www.news18.com/movies/bollywood/eetha-box-office-day-5-shraddha-kapoors-film-picks-up-pace-on-first-tuesday-crosses-rs-40-crore-10458999.html",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "CABINET",
+      "clue": "Union body approving five-year jail terms for supplying prohibited athletic substances.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India moves towards criminal action on dope suppliers; Cabinet approves amendment to Act - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/india-moves-towards-criminal-action-on-dope-suppliers-cabinet-approves-amendment-to-act-20051699.htm",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "BIRLA",
+      "clue": "Parliamentary speaker who received a formal letter requesting inquiry into voting records. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Is it because we are born in Dalit community’: Chandra Shekhar Azad counters Rahul over ‘traitor’ remark",
+        "url": "https://www.hindustantimes.com/india-news/is-it-because-we-are-born-in-dalit-community-chandra-shekhar-azad-counters-rahul-over-traitor-remark-101796826140078.html",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "BIHAR",
+      "clue": "State team set to be led by a fifteen-year-old in the Vijay Hazare Trophy.",
+      "topic": "sports",
+      "source": {
+        "title": "Youngest captains in List A cricket: Vaibhav Sooryavanshi set to create history with Bihar in Vijay Hazare Trophy - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/youngest-captains-list-cricket-vaibhav-152439809.html",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "KOHLI",
+      "clue": "Batter who named Chinnaswamy as his favourite venue despite averaging 29 there in ODIs. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli names ground where he has not scored ODI century and averages 29 as favourite",
+        "url": "https://indianexpress.com/article/sports/cricket/virat-kohli-odi-chinnaswamy-no-century-10998269",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "SHAH",
+      "clue": "Home minister who defended the prime minister's visit to Thirupparankundram. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Karthigai Deepam row: Amit Shah backs PM Modi's Thirupparankundram visit",
+        "url": "https://www.deccanherald.com/india/karthigai-deepam-row-amit-shah-backs-pm-modis-visit-to-thirupparankundram-in-tamil-nadu-4247199",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "SHETTY",
+      "clue": "Director who wrapped Golmaal 5 shooting and announced a December trailer release. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "It’s a wrap! Rohit Shetty concludes Golmaal 5 shoot, announces December 18 trailer release ahead of January 2027 debut : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/its-a-wrap-rohit-shetty-concludes-golmaal-5-shoot-announces-december-18-trailer-release-ahead-of-january-2027-debut",
+        "published_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ABUDHABI",
+      "clue": "Capital whose ownership hierarchy faces scrutiny over Manchester City's financial charges. (3,5)",
+      "topic": "sports",
+      "source": {
+        "title": "Man City punishment row erupts as Premier League and EFL clubs disagree",
+        "url": "https://www.express.co.uk/sport/football/2272843/Man-City-punishment-114-charges-EFL",
+        "published_date": "2026-12-09"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "4A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6A",
+          "guess": "SHETTY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "UTEKAR"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "4A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "6A",
+          "guess": "SHETTY"
+        },
+        {
+          "word": "3D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CABINET"
+        },
+        {
+          "word": "3A",
+          "guess": "BIRLA"
+        },
+        {
+          "word": "3D",
+          "guess": "BIHAR"
+        },
+        {
+          "word": "4A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6A",
+          "guess": "SHETTY"
+        },
+        {
+          "word": "7A",
+          "guess": "NEWDELHI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

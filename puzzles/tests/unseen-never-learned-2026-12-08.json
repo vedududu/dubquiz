@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-08",
+  "news_date": "2026-12-08",
+  "grid": [
+    "#PANT#T##",
+    "##Y#A#I##",
+    "BROOM#G##",
+    "##D#IYER#",
+    "##H#L#R##",
+    "##Y#N####",
+    "#LAVANI##",
+    "####D####",
+    "###GUKESH"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "PANT",
+      "clue": "Wicketkeeper-batter eyeing a comeback to India's Test and ODI setups. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "India's Future Cricket Squad Roadmap Revealed",
+        "url": "https://www.linkedin.com/posts/vivek-kumar-mishra-47a56b2b0_major-breaking-news-team-indias-activity-7536082897351401473--Jb8",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "AYODHYA",
+      "clue": "City where Akhilesh Yadav planned to visit the Ram Janmabhoomi temple.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Top News Audio Briefing - 08 Dec 2026, 9 AM",
+        "url": "https://timesofindia.indiatimes.com/top-news-now/top-news-audio-briefing-08-dec-2026-9-am/amp_videoshow/136546859.cms",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "TAMILNADU",
+      "clue": "Southern state where the lighting of the Karthigai Deepam lamp created controversy. (5,4)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Matter pending before SC: Stalin refutes PM Modi's comments on ‘Deepam row’",
+        "url": "https://www.hindustantimes.com/india-news/matter-pending-before-sc-mk-stalin-refutes-pm-narendra-modi-comments-on-deepam-row-tvk-tamil-nadu-joseph-vijay-101796694391668.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "TIGER",
+      "clue": "Action star who resumed filming Lag Ja Gale following an October shooting incident. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lag Ja Gale: Tiger Shroff, Janhvi Kapoor And Lakshya's First Film Together Locks Release Date",
+        "url": "https://www.news18.com/movies/bollywood/lag-ja-gale-tiger-shroff-janhvi-kapoor-and-lakshyas-first-film-together-locks-release-date-ws-l-10458105.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "BROOM",
+      "clue": "Aam Aadmi Party electoral symbol referenced during Modi's political speech in Punjab.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Broom, Hand Conspired': PM Modi Accuses AAP, Congress Of Trying To Block Women’s Reservation",
+        "url": "https://www.news18.com/india/pm-modi-punjab-moga-rally-aap-congress-never-wanted-women-reservation-punjab-polls-2027-ws-l-10457462.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "IYER",
+      "clue": "Batter facing the axe from the ODI team after struggling on bouncy pitches. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer, Mohammed Siraj likely to be dropped from India’s ODI Playing XI vs Sri Lanka - Report",
+        "url": "https://www.livemint.com/sports/cricket-news/shreyas-iyer-mohammed-siraj-likely-to-be-dropped-from-india-s-odi-playing-xi-vs-sri-lanka-report-11796731131951.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "LAVANI",
+      "clue": "Traditional Maharashtrian folk dance form central to the biopic of Vithabai Bhau.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shraddha Kapoor calls Eetha response start of \"Shraddha Kapoor 2.0\"",
+        "url": "https://www.newkerala.com/news/a/shraddha-kapoor-calls-eetha-as-beginning-shraddha-kapoor-394.htm",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "GUKESH",
+      "clue": "Indian grandmaster who cut his World Chess Championship deficit to one point.",
+      "topic": "sports",
+      "source": {
+        "title": "Gukesh vs. Sindarov in Game 12 of World Chess Championship; Shooting Nationals, PVL continue: Indian Sports LIVE, December 8 - ESPN",
+        "url": "https://www.espn.com/espn/story/_/id/50714913/gukesh-vs-sindarov-game-12-world-chess-championship-shooting-nationals-pvl-continue-indian-sports-live-december-8",
+        "published_date": "2026-12-08"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PANT"
+        },
+        {
+          "word": "4D",
+          "guess": "TIGER"
+        },
+        {
+          "word": "5A",
+          "guess": "BROOM"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "8A",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "TIGER"
+        },
+        {
+          "word": "5A",
+          "guess": "BROOM"
+        },
+        {
+          "word": "7A",
+          "guess": "LAVANI"
+        },
+        {
+          "word": "8A",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "1A",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "AYODHYA"
+        },
+        {
+          "word": "3D",
+          "guess": "TAMILNADU"
+        },
+        {
+          "word": "4D",
+          "guess": "TIGER"
+        },
+        {
+          "word": "5A",
+          "guess": "BROOM"
+        },
+        {
+          "word": "8A",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

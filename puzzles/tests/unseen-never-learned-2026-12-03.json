@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-03",
+  "news_date": "2026-12-03",
+  "grid": [
+    "####SIRAJ",
+    "MURMU####",
+    "####H##R#",
+    "VVSLAXMAN",
+    "##H#N##K#",
+    "##R#A##U#",
+    "##O##GILL",
+    "##F######",
+    "INFLATION"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "SIRAJ",
+      "clue": "Hyderabadi pacer whose selection future sparked intense debate before the Sri Lanka series. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Will Gambhir bring Siraj back for Sri Lanka series? - Rediff Cricket",
+        "url": "https://www.rediff.com/cricket/report/will-gambhir-bring-siraj-back-for-sri-lanka-series/20261203.htm",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SUHANA",
+      "clue": "Young actor trained by an assassin played by her father in King. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "6 Bollywood Films Releasing In December: Salman Khan's Maatrubhumi To Shah Rukh Khan’s King",
+        "url": "https://www.filmfare.com/upcoming-movies/6-bollywood-films-releasing-in-december-salman-khans-maatrubhumi-to-shah-rukh-khans-king-87511.amp",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "MURMU",
+      "clue": "President who granted assent to the women's reservation legislative package. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'A Day to Remember': Modi Hails Passage of Women's Quota Bills",
+        "url": "https://ground.news/article/states-begin-process-to-ratify-132nd-constitutional-amendment",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "RAKUL",
+      "clue": "Actor stepping into the demonic role of Supranakha in Ramayana. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranbir Kapoor, Yash-starrer Ramayana crosses $200 million worldwide, becomes fourth highest-grossing Indian film ever",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/ranbir-kapoor-yash-starrer-ramayana-crosses-200-million-worldwide-becomes-fourth-highest-grossing-indian-film-ever-101796293099915-amp.html",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "VVSLAXMAN",
+      "clue": "Batting legend set to step in as India head coach against Zimbabwe. (3,6)",
+      "topic": "sports",
+      "source": {
+        "title": "VVS Laxman Likely To Be Named India Head Coach For Zimbabwe ODI Series",
+        "url": "https://www.news18.com/cricket/vvs-laxman-likely-to-be-named-india-head-coach-for-zimbabwe-odi-series-ws-bklr-10450836.html",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "SHROFF",
+      "clue": "Action hero who bounces back to play a hitman in a new film. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tiger Shroff Turns 'Hitman' In New Film, Sachin B Ravi Directorial's Release Date Announced",
+        "url": "https://www.timesnownews.com/entertainment-news/bollywood/tiger-shroff-turns-hitman-in-new-film-sachin-b-ravi-directorials-release-date-announced-article-156604320/amp",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "GILL",
+      "clue": "Captain who may be rested for the Zimbabwe games to prepare for Australia. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Gambhir to focus on Border-Gavaskar Trophy, Laxman to take charge of Team India for Zimbabwe ODIs",
+        "url": "https://www.news9live.com/sports/cricket-news/gautam-gambhir-border-gavaskar-trophy-vvs-laxman-india-vs-zimbabwe-odi-series-sunil-gavaskar-ind-vs-aus-3030072",
+        "published_date": "2026-12-03"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "INFLATION",
+      "clue": "Rising economic pressure threatening to complicate India's strong growth trajectory.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India’s economy: Strong growth, rising inflation",
+        "url": "https://www.thehindubusinessline.com/multimedia/audio/indias-economy-strong-growth-rising-inflation/article71773781.ece",
+        "published_date": "2026-12-03"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "4A",
+          "guess": "VVSLAXMAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SHROFF"
+        },
+        {
+          "word": "6A",
+          "guess": "GILL"
+        },
+        {
+          "word": "7A",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "1D",
+          "guess": "SUHANA"
+        },
+        {
+          "word": "3D",
+          "guess": "RAKUL"
+        },
+        {
+          "word": "4A",
+          "guess": "VVSLAXMAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SHROFF"
+        },
+        {
+          "word": "6A",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "7A",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "2A",
+          "guess": "MURMU"
+        },
+        {
+          "word": "4A",
+          "guess": "VVSLAXMAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SHROFF"
+        },
+        {
+          "word": "7A",
+          "guess": "INFLATION"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

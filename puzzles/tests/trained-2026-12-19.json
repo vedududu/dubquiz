@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-19",
+  "news_date": "2026-12-19",
+  "grid": [
+    "####P####",
+    "####A####",
+    "JAWAN#K#K",
+    "#S##T#O#O",
+    "#K#R##T#H",
+    "#SNOWFALL",
+    "#R#H##K#I",
+    "#K#I#####",
+    "###THEFT#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "PANT",
+      "clue": "Wicketkeeper who knocked on the ODI door with a blazing century for Delhi. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Rishabh Pant knocks India's ODI door with blazing century for Delhi in Vijay Hazare Trophy 2026-27",
+        "url": "https://khelnow.com/cricket/rishabh-pant-knocks-india-odi-door-with-century-vijay-hazare-trophy-202612",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "JAWAN",
+      "clue": "Previous blockbuster whose 24-hour advance ticket booking record was overtaken by King.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King advance booking: Shah Rukh Khan film beats Jawan, sells 2.09 lakh tickets, earns Rs 8.34 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-booking-shah-rukh-khan-film-beats-jawan-sells-2-09-lakh-tickets-earns-rs-8-34-cr-11012648",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "ASKSRK",
+      "clue": "Actor's playful social media question-and-answer session that sparked sequel theories. (3,3)",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Peak of Bollywood chaos’: Will Shah Rukh Khan's King part 2 clash with Dhurandhar on March 19, 2027?",
+        "url": "https://www.indiatimes.com/trending/peak-of-bollywood-chaos-will-shah-rukh-khans-king-part-2-clash-with-dhurandhar-on-march-19-2027/articleshow/136870937.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "KOTAK",
+      "clue": "Private sector lender approved by the central bank to acquire up to 9.99% stake.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal",
+        "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "KOHLI",
+      "clue": "Batter who surpassed Viv Richards to reach 17,000 runs in List-A cricket. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Another day, another record! Virat Kohli surpasses Viv Richards, joins elite 17,000-run club in List-A cricket",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/another-day-another-record-virat-kohli-surpasses-viv-richards-joins-elite-17000-run-club-in-list-a-cricket/amp_articleshow/136878573.cms",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "ROHIT",
+      "clue": "Indian batter who added to fielding woes with 16 dropped ODI catches since 2023. (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "Rohit Sharma adds to India's fielding woes: Most dropped catches in ODI since 2023 listed - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/rohit-sharma-adds-indias-fielding-175641975.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "SNOWFALL",
+      "clue": "Frozen precipitation predicted over the Kashmir Valley during late December.",
+      "topic": "other",
+      "source": {
+        "title": "'Remain Cautious While Travelling': IMD Issues Weather Advisory as Two ‘Intense’ Western Disturbances to Affect Northwest India Next Week",
+        "url": "https://www.republicworld.com/india/remain-cautious-while-travelling-imd-issues-weather-advisory-as-two-intense-western-disturbances-to-affect-northwest-india-next-week-2026-12-19-143705",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "THEFT",
+      "clue": "Crime reported involving aircraft spare parts worth about 2.5 crore rupees.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Air India aircraft parts worth ₹2.5 crore stolen, Delhi Police registers FIR",
+        "url": "https://www.hindustantimes.com/india-news/air-india-aircraft-parts-worth-rs-2-crore-stolen-delhi-police-registers-fir-101797695689153-amp.html",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PANT"
+        },
+        {
+          "word": "2A",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "4D",
+          "guess": "KOTAK"
+        },
+        {
+          "word": "5D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "6D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PANT"
+        },
+        {
+          "word": "2A",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "3D",
+          "guess": "ASKSRK"
+        },
+        {
+          "word": "4D",
+          "guess": "KOTAK"
+        },
+        {
+          "word": "5D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "6D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PANT"
+        },
+        {
+          "word": "2A",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "4D",
+          "guess": "KOTAK"
+        },
+        {
+          "word": "5D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "6D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "8A",
+          "guess": "THEFT"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

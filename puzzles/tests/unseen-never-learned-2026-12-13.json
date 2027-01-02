@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-13",
+  "news_date": "2026-12-13",
+  "grid": [
+    "KING##J##",
+    "A###A#I#K",
+    "P#TORONTO",
+    "I#E#S#N#H",
+    "L#A#E#A#L",
+    "D###N#H#I",
+    "EETHA####",
+    "V###L####",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "KING",
+      "clue": "Action entertainer about a skilled underworld assassin scheduled for a Christmas Eve premiere",
+      "topic": "entertainment",
+      "source": {
+        "title": "King: Will Aryan Khan Make A Cameo Alongside Shah Rukh Khan? Here's What We Know",
+        "url": "https://www.news18.com/movies/bollywood/king-will-aryan-khan-make-a-cameo-alongside-shah-rukh-khan-heres-what-we-know-ws-l-10465203.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "KAPILDEV",
+      "clue": "1983 World Cup winning captain who described Gautam Gambhir's comments as below the belt (5,3)",
+      "topic": "sports",
+      "source": {
+        "title": "India cricket board gags team after Gambhir outburst - Yahoo News Singapore",
+        "url": "https://sg.news.yahoo.com/india-cricket-board-gags-team-140701398.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "JINNAH",
+      "clue": "Partition leader singled out by the Union Home Minister during a speech in Mithilanchal (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Amit Shah targets Congress, RJD; announces revival of two Bihar sugar mills",
+        "url": "https://www.greaterkashmir.com/politics/amit-shah-targets-congress-rjd-announces-revival-of-two-bihar-sugar-mills-12903526",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "ARSENAL",
+      "clue": "Premier League club paired against Bournemouth on BBC Sounds smart speaker commentary",
+      "topic": "sports",
+      "source": {
+        "title": "Follow Sunday's Premier League games live - Yahoo Sports",
+        "url": "https://sports.yahoo.com/soccer/articles/sundays-premier-league-games-live-130936273.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "KOHLI",
+      "clue": "Star batter who celebrated his 56th ODI century by tapping his bat to quieten outside noise (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli surpasses Sachin Tendulkar with 56th ODI ton, repeats bat-and-hand celebration in IND vs SL; check records",
+        "url": "https://www.livemint.com/sports/cricket-news/virat-kohli-surpasses-sachin-tendulkar-with-56th-odi-ton-repeats-bat-and-hand-celebration-in-ind-vs-sl-check-records-11797158915574.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "TORONTO",
+      "clue": "Canadian city where thousands packed Rogers Centre amid demonstrations outside the stadium",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Modi Says Canada-India Trade Deal Is Taking 'Final Shape' At Toronto Rally: how 16 outlets framed it",
+        "url": "https://newscord.org/article/modi-says-canada-india-trade-deal-is-taking-final-shape-at-toronto-rally--Story_20261211_ModiRalliesSupporter1fc5ee7c",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "TEA",
+      "clue": "Packaged beverage sold globally by Tata Consumer Products alongside coffee and foods",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Consumer Products Stock And The Canada India Tariff Shift",
+        "url": "https://finance.yahoo.com/economy/policy/articles/tata-consumer-products-stock-canada-090855088.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "EETHA",
+      "clue": "Shraddha Kapoor musical drama that beat Salman Khan's war film over its second weekend",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maatrubhumi Vs Eetha Box Office Collection Day 10: Salman Khan Film Adds Rs 1.40 Cr; Shradhha Musical Crosses Rs 85 Crore Mark",
+        "url": "https://www.timesnownews.com/entertainment-news/bollywood/maatrubhumi-vs-eetha-box-office-collection-day-10-salman-khan-film-adds-rs-1-40-cr-shradhha-musical-crosses-rs-85-crore-mark-article-156668369",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KAPILDEV"
+        },
+        {
+          "word": "3D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5A",
+          "guess": "TORONTO"
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "JINNAH"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5A",
+          "guess": "TORONTO"
+        },
+        {
+          "word": "5D",
+          "guess": "TEA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

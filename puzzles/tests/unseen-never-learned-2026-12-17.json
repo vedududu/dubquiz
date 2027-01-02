@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "unseen-never-learned-2026-12-17",
+  "news_date": "2026-12-17",
+  "grid": [
+    "A##WAMIQA",
+    "U#G##O###",
+    "SRILANKA#",
+    "T#L##S###",
+    "R#L#GOYAL",
+    "A####O###",
+    "L#PHONEPE",
+    "I########",
+    "AUJLA####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "AUSTRALIA",
+      "clue": "Country India toured in October when the former captain first lost his leadership role",
+      "topic": "sports",
+      "source": {
+        "title": "'A Last Hurdle To Cross': Rohit Sharma Opens Up On His Future And World Cup Hope",
+        "url": "https://www.news18.com/cricket/a-last-hurdle-to-cross-rohit-sharma-opens-up-on-his-future-and-world-cup-hope-ws-klrt-10470831.html",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "WAMIQA",
+      "clue": "Actress cast alongside Emraan Hashmi in the upcoming multi-country spy sequel (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Adivi Sesh birthday special: G2 makers unveil new poster featuring Agent Gopi, announce ‘THUNDER’ glimpse for December 21 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/south-cinema/adivi-sesh-birthday-special-g2-makers-unveil-new-poster-featuring-agent-gopi-announce-thunder-glimpse-for-december-21",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "MONSOON",
+      "clue": "Seasonal rains whose 2027 prospects could improve following cooler equatorial Pacific waters",
+      "topic": "other",
+      "source": {
+        "title": "El Nino may weaken by 2027 as La Nina raises hopes for India's southwest monsoon IMD INCOIS WMO climate change",
+        "url": "https://www.indiatoday.in/amp/science/story/el-nino-retreat-neutral-conditions-la-nina-india-weather-imd-incois-climate-change-3063207-2026-12-17",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "GILL",
+      "clue": "Captain who replaced Sharma fourteen months ago, still awaiting his defining ODI series win (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill, 14 months in, still waiting for his defining ODI series win",
+        "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-14-months-still-waiting-defining-odi-series-win-11010132",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SRILANKA",
+      "clue": "Cricket side bowled out for 301 in Bengaluru, leaving the three-match ODI series tied 1-1 (3,5)",
+      "topic": "sports",
+      "source": {
+        "title": "India vs Sri Lanka: Latest Cricket News, Match Updates and Highlights",
+        "url": "https://hottrendynews.com/india-vs-sri-lanka-2nd-odi-result-rohit-sharma-179-third-odi-2026",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "GOYAL",
+      "clue": "Commerce minister who used a vintage film song reference to mock Opposition critics of trade pacts (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Samajhne wale samajh jaate hain’: Piyush Goyal’s Raj Kapoor reference in dig at Opposition over India’s trade deals",
+        "url": "https://www.hindustantimes.com/india-news/samajhne-wale-samajh-jaate-hain-piyush-goyal-dig-at-opposition-with-a-raj-kapoor-reference-over-india-trade-deals-us-eu-canada-101797482694870-amp.html",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "PHONEPE",
+      "clue": "Walmart-backed competitor fighting for market share in the domestic digital payment sector",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Amazon Pay's India CEO Vikas Bansal resigns: Who is he, why did he step down, and what's next?",
+        "url": "https://www.livemint.com/companies/people/amazon-pays-india-ceo-vikas-bansal-resigns-who-is-he-why-did-he-step-down-and-whats-next-11797496958216.html",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "AUJLA",
+      "clue": "Singer whose Mumbai concert an auto driver was invited to in a viral video clip (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fan invites auto driver to Karan Aujla’s concert in Mumbai, singer reacts to viral video",
+        "url": "https://www.hindustantimes.com/trending/fan-invites-auto-driver-to-karan-aujla-s-concert-in-mumbai-singer-reacts-to-viral-video-101797477426559.html",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "3D",
+          "guess": "MONSOON"
+        },
+        {
+          "word": "4D",
+          "guess": "GILL"
+        },
+        {
+          "word": "5A",
+          "guess": "SRILANKA"
+        },
+        {
+          "word": "6A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "8A",
+          "guess": "AUJLA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "WAMIQA"
+        },
+        {
+          "word": "3D",
+          "guess": "MONSOON"
+        },
+        {
+          "word": "6A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "8A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MONSOON"
+        },
+        {
+          "word": "4D",
+          "guess": "GILL"
+        },
+        {
+          "word": "6A",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "7A",
+          "guess": "PHONEPE"
+        },
+        {
+          "word": "8A",
+          "guess": "AUJLA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
