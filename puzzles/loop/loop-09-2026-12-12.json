@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "loop-9",
+  "news_date": "2026-12-12",
+  "grid": [
+    "#D##A####",
+    "#I#PUNE##",
+    "#L##S###G",
+    "#J##T#C#A",
+    "#IYER#A#M",
+    "#T##A#N#B",
+    "##VALLABH",
+    "####I#D#I",
+    "EETHA#A#R"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "DILJIT",
+      "clue": "Popular singer who became the first artist to perform at the cricket stadium in Mullanpur. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Diljit Dosanjh’s Mullanpur Concert: Strict Conditions, Song Restrictions And All You Need To Know",
+        "url": "https://english.mathrubhumi.com/movies-music/music/diljit-dosanjh-to-make-history-at-mullanpurs-pca-stadium-but-with-nearly-70-conditions-x9z8allp",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "AUSTRALIA",
+      "clue": "Nation whose two-way commerce with India surged, opening doors for mutual investment partnerships.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-Australia trade surges, but investment ties offer bigger opportunity: Philip Green",
+        "url": "https://www.thehindu.com/business/Economy/india-australia-trade-surges-but-investment-ties-offer-bigger-opportunity-philip-green/article71804707.ece",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "PUNE",
+      "clue": "City hosting the India International Science Festival across five major research campuses.",
+      "topic": "other",
+      "source": {
+        "title": "‘People engage with science when they can touch, build and question’",
+        "url": "https://indianexpress.com/article/cities/pune/iisf-2027-pune-bric-nccs-director-thomas-pucadyil-interview-science-2047-11003035",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "GAMBHIR",
+      "clue": "India head coach whose remark about so-called great captains triggered a BCCI advisory. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI asks Virat Kohli to avoid public comments on Gautam Gambhir’s ‘so-called great captains’ remark: Report",
+        "url": "https://www.livemint.com/sports/cricket-news/bcci-asks-virat-kohli-to-avoid-public-comments-on-gautam-gambhir-so-called-great-captains-remark-sl-vs-ind-11797072821658.html",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "CANADA",
+      "clue": "Country nearing the finish line of a major trade deal with India targeting bilateral expansion.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-Canada CEPA Nears Finish Line: PM Modi Says Both Countries Finalising Trade Deal",
+        "url": "https://www.timesnownews.com/business-economy/economy/india-canada-cepa-nears-finish-line-pm-modi-says-both-countries-finalising-trade-deal-article-156658227",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "IYER",
+      "clue": "Mumbai batter omitted from the first ODI against Sri Lanka after struggling for runs. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill Confirms Shreyas Iyer Will Be Dropped For 1st ODI Against Sri Lanka",
+        "url": "https://www.thedailyjagran.com/cricket/news/ind-vs-sl-shubman-gill-confirms-major-selection-blow-indian-cricket-team-shreyas-iyer-drop-1st-odi-10339653",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "VALLABH",
+      "clue": "Finance professor and council member who called for converting signed trade deals into money. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FTA Push: Why Businesses Must Capitalise On New Trade Opportunities",
+        "url": "https://www.timesnownews.com/business-economy/economy/fta-push-why-businesses-must-capitalise-on-new-trade-opportunities-eac-pm-members-article-156660413",
+        "published_date": "2026-12-12"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "EETHA",
+      "clue": "Maharashtra-centric drama that jumped twenty-six percent on its second Friday at the box office.",
+      "topic": "entertainment",
+      "source": {
+        "title": "India Box Office Report – December 11: Eetha JUMPS 26% on second Friday; 37-day-old Ramayana collects DOUBLE of Salman Khans Maatrubhumi : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/amp/news/box-office-special-features/india-box-office-report-december-11-eetha-jumps-26-on-second-friday-37-day-old-ramayana-collects-double-of-salman-khans-maatrubhumi",
+        "published_date": "2026-12-12"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DILJIT"
+        },
+        {
+          "word": "2D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "4D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "5D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "8A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DILJIT"
+        },
+        {
+          "word": "2D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "4D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "5D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "8A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DILJIT"
+        },
+        {
+          "word": "2D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "4D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "5D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "6A",
+          "guess": "IYER"
+        },
+        {
+          "word": "7A",
+          "guess": "VALLABH"
+        },
+        {
+          "word": "8A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

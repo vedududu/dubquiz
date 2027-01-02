@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "loop-5",
+  "news_date": "2026-12-07",
+  "grid": [
+    "#RAMAYANA",
+    "########R",
+    "#FADNAVIS",
+    "###E#P##E",
+    "S#REPO##N",
+    "A##P#O##A",
+    "R##T#R##L",
+    "MODI#V###",
+    "A####A###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "RAMAYANA",
+      "clue": "Nitesh Tiwari mythological epic starring Ranbir Kapoor that surpassed nineteen hundred crore rupees worldwide.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana box office collection day 32: Ranbir Kapoor-starrer second Indian film to earn Rs 1,900 cr worldwide",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/ramayana-box-office-collection-day-32-ranbir-kapoor-rs-1900-cr-salman-maatrubhumi-10994650",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ARSENAL",
+      "clue": "North London club one game away from equalling an unwanted five-match winless streak record.",
+      "topic": "sports",
+      "source": {
+        "title": "Arsenal one game away from equalling unwanted Premier League record that spells danger",
+        "url": "https://www.mirror.co.uk/sport/football/news/arsenal-form-premier-league-record-37951115",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "FADNAVIS",
+      "clue": "Maharashtra Chief Minister who indicated a state cabinet reshuffle is likely after mid-term review. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Maharashtra Cabinet reshuffle likely after two-and-a-half years of Mahayuti government: Fadnavis - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/politics/maharashtra-cabinet-reshuffle-likely-after-two-and-a-half-years-of-mahayuti-government-fadnavis-20049263.htm",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "DEEPTI",
+      "clue": "All-rounder who said the Lord's Test win boosted India's confidence before South Africa clash. (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "\"We want to play our best cricket\": Deepti Sharma says Lord's Test win has boosted India's confidence ahead of South Africa clash",
+        "url": "https://www.tribuneindia.com/news/sports/we-want-to-play-our-best-cricket-deepti-sharma-says-lords-test-win-has-boosted-indias-confidence-ahead-of-south-africa-clash",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "APOORVA",
+      "clue": "Director who claimed in a later-deleted post that his war movie could not mention China. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Couldn’t even mention India, China or soldiers’: Apoorva Lakhia confirms Salman Khan’s Maatrubhumi faced restrictions",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/faced-restrictions-salman-khan-maatrubhumi-confirms-apoorva-lakhia-could-not-mention-india-china-soldiers-10995057",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "SARMA",
+      "clue": "Chief Minister hailing his state's ratification of the electoral reform bill as a landmark development. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bihar Becomes First Indian State To Ratify 132nd Amendment Bill; Assam, MP Follow Suit",
+        "url": "https://www.dynamitenews.com/national/mp-bihar-assam-ratify-132nd-amendment-bill-delimitation-2029-elections",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "REPO",
+      "clue": "Key benchmark lending rate raised by fifty basis points in the central bank's hike.",
+      "topic": "other",
+      "source": {
+        "title": "Economists lift India peak rate forecasts after RBI's jumbo hike - AOL",
+        "url": "https://www.aol.com/articles/economists-lift-india-peak-rate-043944000.html",
+        "published_date": "2026-12-07"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "MODI",
+      "clue": "Prime Minister accused by opposition leaders of executing a long-term lower house power grab. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India's Opposition Calls 50%-Plus Lower House Expansion Modi's Long-Term Power Grab - MK",
+        "url": "https://www.mk.co.kr/en/world/12227522",
+        "published_date": "2026-12-07"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "2D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "3A",
+          "guess": "FADNAVIS"
+        },
+        {
+          "word": "4D",
+          "guess": "DEEPTI"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "2D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "3A",
+          "guess": "FADNAVIS"
+        },
+        {
+          "word": "4D",
+          "guess": "DEEPTI"
+        },
+        {
+          "word": "5D",
+          "guess": "APOORVA"
+        },
+        {
+          "word": "6D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "2D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "3A",
+          "guess": "FADNAVIS"
+        },
+        {
+          "word": "4D",
+          "guess": "DEEPTI"
+        },
+        {
+          "word": "5D",
+          "guess": "APOORVA"
+        },
+        {
+          "word": "6D",
+          "guess": "SARMA"
+        },
+        {
+          "word": "8A",
+          "guess": "MODI"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

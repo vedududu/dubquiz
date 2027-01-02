@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "loop-3",
+  "news_date": "2026-12-05",
+  "grid": [
+    "######E#B",
+    "#UDTATEER",
+    "######T#I",
+    "####ROHIT",
+    "##D#U#A#T",
+    "##H#S###A",
+    "#PASSED#S",
+    "##R#I####",
+    "###SAMSON"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "EETHA",
+      "clue": "Lavani-inspired drama starring Shraddha Kapoor that collected 6.15 crore net on its first day",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Box Office Day 1: Shraddha Kapoor film fails to recreate Stree 2 magic, earns Rs 7.25 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/eetha-box-office-day-1-shraddha-kapoor-film-earns-rs-7-crore-10992448/lite",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BRITTAS",
+      "clue": "Rajya Sabha MP who criticised the Winter Session as effectively having only six working days (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Oppn slams short Winter Session, says Parliament being made 'irrelevant'",
+        "url": "https://www.business-standard.com/politics/oppn-slams-short-winter-session-says-parliament-being-made-irrelevant-126120500305_1.html",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "UDTATEER",
+      "clue": "Ayushmann Khurrana comedy denied film certification in Nepal for its military jokes (4,4)",
+      "topic": "entertainment",
+      "source": {
+        "title": "EXCLUSIVE: After denying certification to Udta Teer, Nepal censor board awards Salman Khan’s Maatrubhumi an ‘A’ rating; a RARE instance of a film getting different censor ratings in India and Nepal : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-after-denying-certification-to-udta-teer-nepal-censor-board-awards-salman-khans-maatrubhumi-an-a-rating-a-rare-instance-of-a-film-getting-different-censor-ratin",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "ROHIT",
+      "clue": "Former captain who refocused on playing purely as a batter to target 2027 (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "'My goal was to play 2027 World Cup': Rohit Sharma opens up on giving up India captaincy, playing as pure batter - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/goal-play-2027-world-cup-174308122.html",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "RUSSIA",
+      "clue": "Nation that invited Indian cleanliness creator Bittu Tabahi to tour its snowy streets",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Social Media Figure Bittu Tabahi Visits Russia and Highlights Cleanliness Contrast with India",
+        "url": "https://www.indianewsnetwork.com/en/social-media-figure-bittu-tabahi-visits-russia-highlights-cleanliness-contrast-india-20261205",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "DHAR",
+      "clue": "Director whose spy franchise starring Ranveer Singh crossed 3,100 crore worldwide (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranveer Singh’s Dhurandhar franchise to return to theatres as a mega marathon on March 19, 2027",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/ranveer-singhs-dhurandhar-franchise-to-return-to-theatres-as-a-mega-marathon-on-march-19-2027-10992802",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "PASSED",
+      "clue": "Approved by Parliament, as the bills raising Lower House strength to 850 were",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delimitation Bills Passed: Lok Sabha Could Reach 850",
+        "url": "https://indiax24.com/politics/parliament-passes-delimitation-bill-lok-sabha-850-seats",
+        "published_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "SAMSON",
+      "clue": "T20 World Cup player of the tournament axed from the national 20-over team (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer Sacked, Sanju Samson Dropped: Top Talking Points From India Squad Announcement For Sri Lanka Series",
+        "url": "https://www.news18.com/cricket/shreyas-iyer-sacked-sanju-samson-dropped-top-talking-points-from-india-squad-announcement-for-sri-lanka-series-ws-l-10453740.html",
+        "published_date": "2026-12-05"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "UDTATEER"
+        },
+        {
+          "word": "4A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "6A",
+          "guess": "PASSED"
+        },
+        {
+          "word": "7A",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "1D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "4D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "3A",
+          "guess": "UDTATEER"
+        },
+        {
+          "word": "4A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "4D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "5D",
+          "guess": "DHAR"
+        },
+        {
+          "word": "6A",
+          "guess": "PASSED"
+        },
+        {
+          "word": "7A",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BRITTAS"
+        },
+        {
+          "word": "4D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "6A",
+          "guess": "PASSED"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

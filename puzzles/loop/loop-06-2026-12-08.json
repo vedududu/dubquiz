@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "loop-6",
+  "news_date": "2026-12-08",
+  "grid": [
+    "########E",
+    "#####S##E",
+    "##CABINET",
+    "###D#R##H",
+    "B#BADAL#A",
+    "O##N#J###",
+    "ROHIT####",
+    "J########",
+    "ALIABHATT"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "EETHA",
+      "clue": "Shraddha Kapoor-starrer that outperformed a rival star's war film on Tuesday.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maatrubhumi box office collection day 5: Salman Khan's film sinks at the box office, earns just ₹2.5 crore on Tuesday",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-box-office-collection-day-5-salman-khans-film-continues-to-struggle-crosses-26-crore-101796735898731-amp.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "SIRAJ",
+      "clue": "Indian fast bowler reportedly set to be shifted out of the ODI starting line-up. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer, Mohammed Siraj likely to be dropped from India’s ODI Playing XI vs Sri Lanka - Report",
+        "url": "https://www.livemint.com/sports/cricket-news/shreyas-iyer-mohammed-siraj-likely-to-be-dropped-from-india-s-odi-playing-xi-vs-sri-lanka-report-11796731131951.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "CABINET",
+      "clue": "Central executive body approving fifty thousand crore rupees for advanced semiconductor incentives.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Politics News: Cabinet Approves Phase II of Semiconductor Policy",
+        "url": "https://newzvia.com/politics-news/cabinet-approves-semiconductor-policy-phase-2",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "ADANI",
+      "clue": "Conglomerate deploying its adjacency strategy to back a massive digital infrastructure project in Telangana.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What's Adani's secret sauce? It never stops at the business it enters",
+        "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/adani-data-centre-investments-whats-adanis-secret-sauce-it-never-stops-at-the-business-it-enters-gautam-adani-telangana-1-lakh-crore-investment-adaniconnex-data-centre-capacity/articleshow/136552742.cms",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "BORJA",
+      "clue": "Spanish striker who scored two quick early goals in the away win against Odisha. (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "Mohun Bagan hosts Bengaluru FC in high-stakes ISL 2026-27 clash - Sportstar",
+        "url": "https://sportstar.thehindu.com/football/indian-football/mohun-bagan-vs-bengaluru-fc-isl-2026-table-toppers-preview/article71792417.ece",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "BADAL",
+      "clue": "Former Punjab chief minister whose hundredth birth anniversary became the focal point of tributes. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Broom, Hand Conspired': PM Modi Accuses AAP, Congress Of Trying To Block Women’s Reservation",
+        "url": "https://www.news18.com/india/pm-modi-punjab-moga-rally-aap-congress-never-wanted-women-reservation-punjab-polls-2027-ws-l-10457462.html",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "ROHIT",
+      "clue": "Indian batter who scored only thirty runs and bagged two ducks against New Zealand. (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "When will Rohit Sharma & Virat Kohli next play for India?",
+        "url": "https://khelnow.com/cricket/rohit-sharma-virat-kohli-next-india-202611",
+        "published_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ALIABHATT",
+      "clue": "Star appearing in a magenta-red outfit in posters for an upcoming war romance. (4,5)",
+      "topic": "entertainment",
+      "source": {
+        "title": "HT Exclusive: Love & War trailer to release on December 10; Ranbir Kapoor, Alia Bhatt, and Vicky Kaushal to attend trailer launch in Mumbai",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/ht-exclusive-love-war-trailer-to-release-on-december-10-ranbir-kapoor-alia-bhatt-and-vicky-kaushal-to-attend-trailer-launch-in-mumbai-101796727544577-amp.html",
+        "published_date": "2026-12-08"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "3A",
+          "guess": "CABINET"
+        },
+        {
+          "word": "4D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "5D",
+          "guess": "BORJA"
+        },
+        {
+          "word": "7A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "8A",
+          "guess": "ALIABHATT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "EETHA"
+        },
+        {
+          "word": "3A",
+          "guess": "CABINET"
+        },
+        {
+          "word": "8A",
+          "guess": "ALIABHATT"
+        },
+        {
+          "word": "2D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "4D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "CABINET"
+        },
+        {
+          "word": "4D",
+          "guess": "ADANI"
+        },
+        {
+          "word": "6A",
+          "guess": "BADAL"
+        },
+        {
+          "word": "8A",
+          "guess": "ALIABHATT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

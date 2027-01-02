@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "loop-2",
+  "news_date": "2026-12-04",
+  "grid": [
+    "####S####",
+    "###KINDLE",
+    "##N#R####",
+    "#BALAN#S#",
+    "##I#J##A#",
+    "##D##Y#M#",
+    "#QUOTA#S#",
+    "#####S#O#",
+    "##KISHAN#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SIRAJ",
+      "clue": "Fast bowler named in white-ball squads after his test exclusion caused an uproar. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "India pick Siraj for white-ball series against Sri Lanka",
+        "url": "https://supersport.com/cricket/news/a1fbae08-5e82-4d10-9dc0-d91991d87ace/india-pick-siraj-for-white-ball-series-against-sri-lanka",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "KINDLE",
+      "clue": "E-book brand whose dedicated Indian storefront faces closure in February 2027.",
+      "topic": "other",
+      "source": {
+        "title": "Amazon will close its India Kindle store in February 2027, shifting ebook purchases to its US platform",
+        "url": "https://www.indiatoday.in/india/video/amazon-to-close-india-kindle-store-in-february-2027-ytvd-3054159-2026-12-04",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "NAIDU",
+      "clue": "Andhra Pradesh chief minister who joined the Prime Minister on a Tirupati roadshow. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi in Tirupati highlights: PM Modi, Andhra CM offer prayers at Sri Venkateswara Swamy Temple in Tirumala",
+        "url": "https://www.hindustantimes.com/india-news/delimitation-row-live-updates-pm-modi-andhra-tirupati-visit-india-bloc-congress-dmk-ncpsp-lok-sabha-rift-rahul-gandhi-101796356358926.html",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "BALAN",
+      "clue": "Actress reuniting with director Balki in Hampi on Paa's seventeenth anniversary. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "As Paa completes 17 years, Vidya Balan shoots final schedule of R. Balki’s Tamil debut in Hampi 17 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/as-paa-completes-17-years-vidya-balan-shoots-final-schedule-of-r-balkis-tamil-debut-in-hampi",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "SAMSON",
+      "clue": "Indian wicketkeeper dropped from the twenty-over squad after a golden duck against Delhi. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Samson, Kuldeep OUT; Shahbaz, Prabhsimran IN: All Changes To India's T20I Squad",
+        "url": "https://www.news18.com/cricket/samson-kuldeep-out-shahbaz-prabhsimran-in-all-changes-to-indias-t20i-squad-10453365.html",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "YASH",
+      "clue": "Star who produced and featured in the epic adaptation alongside Ranbir.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana box office collection day 30: Ranbir Kapoor, Yash film slows down as Maatrubhumi, Eetha hit screens",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/ramayana-box-office-collection-day-30-ranbir-kapoor-yash-film-shows-signs-of-slowing-as-maatrubhumi-eetha-hit-screens-101796397806799-amp.html",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "QUOTA",
+      "clue": "Thirty-three percent legislative reservation for women approved by both houses of Parliament.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Modi Hails Quota and Delimitation Bills as Historic Shift - On Record India",
+        "url": "https://onrecordindia.org/2026/12/pm-modi-womens-quota-delimitation-bills-december-2026",
+        "published_date": "2026-12-04"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "KISHAN",
+      "clue": "Wicketkeeper batter considered ahead of Iyer to bat at number four against Sri Lanka. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Ishan Kishan ahead of Shreyas Iyer: India to field wicket-keeper batter at No. 4 in upcoming Sri Lanka ODI series - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/ishan-kishan-ahead-shreyas-iyer-043407254.html",
+        "published_date": "2026-12-04"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "2A",
+          "guess": "KINDLE"
+        },
+        {
+          "word": "3D",
+          "guess": "BAGAN"
+        },
+        {
+          "word": "4A",
+          "guess": "BALAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "6D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "7A",
+          "guess": "QUOTA"
+        },
+        {
+          "word": "8A",
+          "guess": "KISHAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "2A",
+          "guess": "KINDLE"
+        },
+        {
+          "word": "4A",
+          "guess": "BALAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "6D",
+          "guess": "YASH"
+        },
+        {
+          "word": "7A",
+          "guess": "QUOTA"
+        },
+        {
+          "word": "8A",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "2A",
+          "guess": "KINDLE"
+        },
+        {
+          "word": "3D",
+          "guess": "NAIDU"
+        },
+        {
+          "word": "4A",
+          "guess": "BALAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "7A",
+          "guess": "QUOTA"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

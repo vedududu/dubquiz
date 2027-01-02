@@ -82,7 +82,7 @@ def label(name, puzzle):
     kind = (f"Final {number}" if name.startswith("final-") else f"Learning round {number}" if name.startswith("round-") else
             f"Never learns, round {number}" if name.startswith("baseline-") else "Test, finished creator" if name.startswith("unseen-learned") else
             "Test, never learns" if name.startswith("unseen-never") else "Test, trained model" if name.startswith("trained-") else
-            "Draft" if name.startswith("draft-") else name)
+            f"Trained model, loop round {int(name.split('-')[1])}" if name.startswith("loop-") else "Draft" if name.startswith("draft-") else name)
     return f"{kind}, news of {day.day} {day:%b}"
 
 

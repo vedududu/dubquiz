@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "loop-12",
+  "news_date": "2026-12-15",
+  "grid": [
+    "TRAILER##",
+    "#A####A##",
+    "#M##K#I##",
+    "#E##O#N##",
+    "#SHAH##C#",
+    "#H##L##A#",
+    "####IYER#",
+    "#######G#",
+    "##MONSOON"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "TRAILER",
+      "clue": "Promotional video dropped just nine days before the movie hit theatres.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan: King trailer drops today, 9 days before release; why does Bollywood wait for so long unlike Hollywood?",
+        "url": "https://www.livemint.com/entertainment/shah-rukh-khan-king-trailer-drops-today-9-days-before-release-why-does-bollywood-wait-for-so-long-unlike-hollywood-11797311007078.html",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "RAMESH",
+      "clue": "General secretary who termed the trade agreement opaque in content. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress takes a swipe at Modi govt over ‘opaque’ US trade deal",
+        "url": "https://www.nationalheraldindia.com/politics/congress-takes-a-swipe-at-narendra-modi-government-over-opaque-us-trade-deal",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "RAIN",
+      "clue": "Precipitation with only a tiny chance of interrupting the Bengaluru match.",
+      "topic": "sports",
+      "source": {
+        "title": "Bengaluru weather forecast for India vs. Sri Lanka: Chances of rain, average temperatures for 2nd ODI",
+        "url": "https://www.sportingnews.com/in/cricket/news/bengaluru-weather-forecast-india-sri-lanka-chances-rain-temperatures-2nd-odi/905f9af8b0c81ee74c3e9dce",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "KOHLI",
+      "clue": "Senior batter whose hundred celebration drew questions about dressing-room trust. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "'Why Is Virat Kohli Gesturing Like That?': India Warned Of 'Mistrust' In Dressing Room",
+        "url": "https://www.news18.com/cricket/why-is-virat-kohli-gesturing-like-that-india-warned-of-mistrust-in-dressing-room-ws-l-10468322.html",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "SHAH",
+      "clue": "Union minister who compared his party's state government to Angad's foot. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UP elections 2027: BJP government in Uttar Pradesh like Angad's foot, says Amit Shah",
+        "url": "https://www.deccanherald.com/india/uttar-pradesh/bjp-unshakable-like-angads-foot-certain-to-retain-power-in-uttar-pradesh-in-2027-amit-shah-4255070",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "CARGO",
+      "clue": "Directorial debut sci-fi film set on a spaceship for transitioning souls.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Janhvi Kapoor to star in Arati Kadav’s next thriller, film to go on floors early next year: Report : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/janhvi-kapoor-to-star-in-arati-kadavs-next-thriller-film-to-go-on-floors-early-next-year-report",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "IYER",
+      "clue": "Middle-order batter seeking to prove a point after losing the ODI vice-captaincy. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Mohammed Siraj & Shreyas Iyer In, Gurnoor Brar & Ishan Kishan Out? India's Probable XI For 2nd ODI",
+        "url": "https://www.news18.com/cricket/mohammed-siraj-gurnoor-brar-ishan-kishan-out-indias-probable-xi-for-2nd-odi-ws-l-10467980.html",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "MONSOON",
+      "clue": "Seasonal rains projected to be normal or above normal in 2027.",
+      "topic": "other",
+      "source": {
+        "title": "El Niño conditions to persist till May 2027, India likely to get normal or above-normal monsoon: IMD",
+        "url": "https://www.tribuneindia.com/news/india/el-nino-conditions-to-persist-till-may-2027-india-likely-to-get-normal-or-above-normal-monsoon-imd",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "7A",
+          "guess": "IYER"
+        },
+        {
+          "word": "8A",
+          "guess": "MONSOON"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "4D",
+          "guess": "VIRAT"
+        },
+        {
+          "word": "5A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "6D",
+          "guess": "CARGO"
+        },
+        {
+          "word": "8A",
+          "guess": "MONSOON"
+        },
+        {
+          "word": "7A",
+          "guess": "IYER"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMESH"
+        },
+        {
+          "word": "4D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "7A",
+          "guess": "IYER"
+        },
+        {
+          "word": "8A",
+          "guess": "MONSOON"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

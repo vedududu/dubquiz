@@ -11,8 +11,9 @@ The target is a puzzle where each fan solves 5 or 6 of the 8 words.
 | Never learns | 0.88 words | 20 of 48 |
 | Notebook: the creator changes its own rules after each puzzle | 0.77 words | 20 of 48 |
 | Trained model: predicts who will solve which clue, then picks the 8 | **0.35 words** | **34 of 48** |
+| The same model in a learning loop, starting from nothing | 0.48 words | 31 of 48 |
 
-The trained model is clearly ahead, and it passed the mark we had set before the test: see [Results](#results).
+The trained model is clearly ahead, and it passed the mark we had set before the test. The loop is ahead of the notebook too, but it just missed that mark: see [Results](#results).
 
 **The 3 final puzzles** are in [puzzles/final](puzzles/final), made by the notebook creator from the news of 10 December, 20 December and 1 January. 8 of their 9 scores are on target. The [one-page summary](SUMMARY.md) covers the choices, the results and the weak spots.
 
@@ -77,6 +78,7 @@ Your scores will differ from ours, because the AI writes new clues each time.
 | `python tests/baseline.py --unseen` | Compares the finished creator with the one that never learns, on 4 days not used for learning. Run `learn.py` first. |
 | `python tests/twenty_days.py` | The same comparison on more unseen days. It uses free keys only, and the rules are at the top of the file. |
 | `python tests/trained_twenty_days.py --play` | Lets the trained model pick 8 clues for those days, and the three fans play them. It needs the saved results of the earlier tests, which are not in this repo. |
+| `python learn_model.py` | The learning loop with the trained model: it picks 8 clues, the fans play, and it is trained again, for 16 rounds. Add a date, such as `2027-01-02`, for one more round. It also needs the saved results of the earlier tests. |
 | `python final_run.py 2026-12-10 2026-12-20` | Makes the final puzzles with the finished creator. It refuses days that were used for learning or testing. If Tavily has too little real news for a day, it uses You.com, which needs `YOU_API_KEY`. |
 | `python creator.py 2026-12-30` | Makes one puzzle for one day, without the notebook |
 | `python player.py puzzles/draft-2026-12-30.json` | Lets the three fans play that puzzle |
@@ -98,7 +100,7 @@ Your scores will differ from ours, because the AI writes new clues each time.
 
 Both go into `notebook.json`, which the creator reads before the next puzzle.
 
-**The trained model** is a second way to learn, in `predictor.py`. It looks at every fan and every clue: is the answer in a headline, is it the fan's own topic, how many clue words appear in what the fan read? From the earlier results it learns how likely the fan is to solve that clue. Then it tries 2,000 grids from the day's approved clues and keeps the one where it expects each fan to solve 5 or 6. `learn.py` and the final puzzles do not use it.
+**The trained model** is a second way to learn, in `predictor.py`. It looks at every fan and every clue: is the answer in a headline, is it the fan's own topic, how many clue words appear in what the fan read? From the earlier results it learns how likely the fan is to solve that clue. Then it tries 2,000 grids from the day's approved clues and keeps the one where it expects each fan to solve 5 or 6. `learn_model.py` runs it in a loop, where it is trained again after every puzzle. What it has learned is in `model.json`. `learn.py` and the final puzzles do not use it.
 
 ## Where everything is
 
@@ -116,6 +118,7 @@ The code files sit in the main folder, in the order they run:
 | | `notebook.py` | Turns that into changes for the next puzzle |
 | | **`learn.py`** | **The one command: runs steps 1 to 4 for 5 rounds** |
 | Trained model | `predictor.py` | Predicts which clues each fan will solve, and picks the 8 |
+| | `learn_model.py` | The learning loop with this model |
 | 5. Final | `final_run.py` | The final puzzles, from days the creator has never seen |
 | Helpers | `ai.py` | Talks to Gemini and Groq, and saves every answer |
 | | `check_puzzle.py` | The official checker |
@@ -127,9 +130,11 @@ The code files sit in the main folder, in the order they run:
 | `puzzles/final/` | **The 3 final puzzles** |
 | `puzzles/` | The 5 puzzles from the learning rounds |
 | `puzzles/tests/` | Puzzles made only for the tests |
+| `puzzles/loop/` | The 16 puzzles from the trained model's learning loop |
 | `tests/` | `baseline.py` compares with a creator that never learns. `replay_test.py` checks that the fans' scores are steady. `twenty_days.py` is the bigger test on new days. `trained_model_test.py`, `trained_twenty_days.py` and `learning_curve.py` test the trained model. |
 | `results/` | The reports of all the tests |
 | `improvement_log.md`, `notebook.json` | What `learn.py` writes: the log, and what the creator has learned |
+| `model.json` | What the trained model has learned in its loop, written by `learn_model.py` |
 
 The code is not split into folders on purpose. `learn.py` takes a fingerprint of 11 files to prove that the same code ran in every round, and the improvement log shows it. Moving those files would mean editing them, and the fingerprint would no longer match.
 
@@ -143,6 +148,7 @@ All these files are written by the code.
 - **[twenty_day_test.md](results/twenty_day_test.md): the notebook on 16 more new days.** With more days, its lead became smaller (0.77 against 0.88), and luck alone could explain it.
 - **[trained_model_test.md](results/trained_model_test.md): the first test of the trained model, on 4 days.** It came a little closer than the notebook, but missed the pass mark we had set.
 - **[trained_twenty_days.md](results/trained_twenty_days.md): the trained model on the same 16 days.** This is the table at the top. Luck alone would give its lead over no learning in about 1 of 100 cases, and its lead over the notebook in about 2 of 100. The mark we had set was 5 in 100.
+- **[model_loop.md](results/model_loop.md): the trained model in a learning loop, on the same 16 days.** It started knowing nothing. It was closer than the notebook on 13 of 16 days, but luck alone would give that gap in about 7 of 100 cases, so it did not pass the mark of 5. Rounds 9 to 16 were not better than rounds 1 to 8. The rules were [saved before round 1](https://github.com/vedududu/dubquiz/commit/bf55cc3).
 - **[learning_curve.md](results/learning_curve.md): does the trained model get better with more data?** Yes, while the notebook's averages level off.
 
 **The test on 16 new days was paused once.** The free AI limits ran out after 10 days, and we saw the results so far. The other 6 days were finished the next day. The rules were [saved before it started](https://github.com/vedududu/dubquiz/commit/96379ac) and did not change.

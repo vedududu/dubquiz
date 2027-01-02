@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "loop-11",
+  "news_date": "2026-12-14",
+  "grid": [
+    "F########",
+    "E##V###S#",
+    "INDIGO#E#",
+    "G##J###B#",
+    "E#GAMBHIR",
+    "###N#R###",
+    "####SIRAJ",
+    "#####B###",
+    "####EETHA"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "FEIGE",
+      "clue": "Studio boss who praised RRR as mind-blowing and expressed interest in filming in India. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kevin Feige calls S.S. Rajamouli’s RRR “mind-blowing”, says making a film like it is aspirational for Marvel Studios : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/kevin-feige-calls-s-s-rajamoulis-rrr-mind-blowing-says-making-a-film-like-it-is-aspirational-for-marvel-studios",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "VIJAN",
+      "clue": "Producer whose upcoming horror-comedy feature is scheduled for release on Maha Shivratri. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "BREAKING: Aneet Padda and Dinesh Vijan’s Shakti Shalini to release on March 5, 2027; to clash with Akshay Kumar-Anees Bazmee’s yet-untitled next : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-aneet-padda-and-dinesh-vijans-shakti-shalini-to-release-on-eid-2027",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "SEBI",
+      "clue": "Markets regulator that eased minimum public float requirements for large corporate issuers.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Moneycontrol Pro Panorama: Primary market surge",
+        "url": "https://www.moneycontrol.com/news/business/economy/moneycontrol-pro-panorama-primary-market-surge-14103267.html",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "INDIGO",
+      "clue": "Domestic airline forced to cancel 268 flights after a global cloud outage.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "268 IndiGo flights across India cancelled after airline hit by Microsoft outage",
+        "url": "https://www.hindustantimes.com/india-news/indigo-cancels-268-flights-across-india-cancelled-after-airline-hit-by-microsoft-outage-full-list-indigo-flights-101797213765943-amp.html",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "GAMBHIR",
+      "clue": "National cricket coach whose outspoken remarks at a press conference triggered new media guidelines. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
+        "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "BRIBE",
+      "clue": "Unofficial payoff that a frustrated tech founder sarcastically asked the government to fix.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Fix a bribe rate’: Gurgaon entrepreneur flags alleged graft in passport police verification, sparks online debate",
+        "url": "https://www.livemint.com/news/india/fix-a-bribe-rate-gurgaon-entrepreneur-flags-alleged-graft-in-passport-police-verification-sparks-online-debate-11797251652838.html",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "SIRAJ",
+      "clue": "Experienced bowler tipped to replace Arshdeep Singh to find early movement. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "3 changes India could make for 2nd IND vs SL ODI",
+        "url": "https://khelnow.com/cricket/changes-india-make-2nd-ind-vs-sl-odi-202612",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "EETHA",
+      "clue": "Laxman Utekar directorial that crossed the hundred-crore milestone worldwide in ten days.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shraddha Kapoor's Eetha Crosses Rs 100 Crore Worldwide As Salman Khan's Maatrubhumi Falls Far Behind",
+        "url": "https://bollywoodnewsflash.com/shraddha-kapoors-eetha-crosses-rs-100-crore-worldwide-as-salman-khans-maatrubhumi-falls-far-behind",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FEIGE"
+        },
+        {
+          "word": "4A",
+          "guess": "INDIGO"
+        },
+        {
+          "word": "5A",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "7A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FEIGE"
+        },
+        {
+          "word": "2D",
+          "guess": "VIJAN"
+        },
+        {
+          "word": "4A",
+          "guess": "INDIGO"
+        },
+        {
+          "word": "8A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "6D",
+          "guess": "BRIBE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FEIGE"
+        },
+        {
+          "word": "3D",
+          "guess": "SEBI"
+        },
+        {
+          "word": "4A",
+          "guess": "INDIGO"
+        },
+        {
+          "word": "6D",
+          "guess": "BRIBE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

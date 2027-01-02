@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "loop-13",
+  "news_date": "2026-12-16",
+  "grid": [
+    "DEEPIKA##",
+    "###M#####",
+    "#R#M#####",
+    "#A#OSCARS",
+    "#H#D###A#",
+    "FUMING#N#",
+    "#L###I#E#",
+    "#####L###",
+    "BAGHEL###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "DEEPIKA",
+      "clue": "Actress reportedly resuming shoots in March 2027 after welcoming her daughter. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Deepika Padukone to resume film and ad shoots in March 2027 after welcoming second daughter: Report : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/deepika-padukone-to-resume-film-and-ad-shoots-in-march-2027-after-welcoming-second-daughter-report",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "PMMODI",
+      "clue": "Prime Minister who sent birthday greetings to Union Minister HD Kumaraswamy. (2,4)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM Modi extends birthday wishes to HD Kumaraswamy, lauds efforts in steel, heavy industries sectors",
+        "url": "https://www.thehawk.in/news/india/pm-modi-extends-birthday-wishes-to-hd-kumaraswamy-lauds-efforts-in-steel-heavy-industries-sectors",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "RAHUL",
+      "clue": "Congress politician accused by the BJP of spreading trade deal misinformation. (first name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rahul Gandhi 'perpetual rudali' of Indian politics, spreading misinformation on India-U.S. deal: BJP",
+        "url": "https://www.thehindu.com/news/national/rahul-gandhi-perpetual-rudali-of-indian-politics-spreading-misinformation-on-india-us-deal-bjp/article71821339.ece",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "OSCARS",
+      "clue": "Prestigious film awards whose 2027 visual effects shortlist omitted Ramayana.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Oscars 2027: Ramayana, Gondhal and Angh snubbed by the Academy, miss out on multiple categories",
+        "url": "https://www.pinkvilla.com/cinema/oscars-2027-ramayana-gondhal-and-angh-snubbed-by-the-academy-miss-out-on-multiple-categories-1406956",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "RANE",
+      "clue": "Actor portraying an encounter cop in Ram Gopal Varma's Police Company. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "EXCLUSUVE: Harshvardhan Rane celebrates Police Company shoot wrap with a striking new look on his birthday : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/exclusuve-harshvardhan-rane-celebrates-police-company-shoot-wrap-with-a-striking-new-look-on-his-birthday",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "FUMING",
+      "clue": "Angry mood described among top English clubs over City's recruitment.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League clubs fuming as Man City free to complete 'nonsense' January transfers",
+        "url": "https://www.mirror.co.uk/sport/football/transfer-news/premier-league-clubs-fuming-man-37984370",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "GILL",
+      "clue": "Indian captain who scored a half-century in the second ODI. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "India Create History, Become 1st Team In The World To Win 100 ODIs Against One Opponent",
+        "url": "https://www.news18.com/cricket/india-create-history-become-1st-team-in-the-world-to-win-100-odis-against-one-opponent-10470467.html",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "BAGHEL",
+      "clue": "Former Chhattisgarh chief minister who criticised the Sai government after assembly protests. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After Chhattisgarh assembly breach, resignation calls and sharp pushback follow",
+        "url": "https://www.hindustantimes.com/india-news/after-chhattisgarh-assembly-breach-resignation-calls-and-sharp-pushback-follow-101797420646340.html",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DEEPIKA"
+        },
+        {
+          "word": "3D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "4A",
+          "guess": "OSCARS"
+        },
+        {
+          "word": "5D",
+          "guess": "RANE"
+        },
+        {
+          "word": "7D",
+          "guess": "GILL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DEEPIKA"
+        },
+        {
+          "word": "3D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "4A",
+          "guess": "OSCARS"
+        },
+        {
+          "word": "5D",
+          "guess": "RANE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DEEPIKA"
+        },
+        {
+          "word": "3D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "4A",
+          "guess": "OSCARS"
+        },
+        {
+          "word": "5D",
+          "guess": "RANE"
+        },
+        {
+          "word": "8A",
+          "guess": "BAGHEL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

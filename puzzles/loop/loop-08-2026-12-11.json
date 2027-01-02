@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "loop-8",
+  "news_date": "2026-12-11",
+  "grid": [
+    "KLRAHUL##",
+    "###N#####",
+    "###Y#J###",
+    "TATASONS#",
+    "I##S#H###",
+    "W#VIJAY##",
+    "A##N#R#C#",
+    "R##G###O#",
+    "I#KHARGE#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "KLRAHUL",
+      "clue": "Indian ODI vice-captain expected to miss the Zimbabwe series to prepare for Australia. (2,5)",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI to name new India captain for ZIM ODIs as Test regulars set to prepare for BGT 2027 - Reports",
+        "url": "https://khelnow.com/cricket/bcci-name-new-india-captain-zim-odis-202612",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "ANYASINGH",
+      "clue": "Actress starring alongside Ahan Shetty and Larissa Bonesi in 1920: Cold Winter. (4,5)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anand Pandit and Vikram Bhatt’s 1920: Cold Winter begins filming today, stars Ahan Shetty, Anya Singh and Larissa Bonesi : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/anand-pandit-and-vikram-bhatts-1920-cold-winter-begins-filming-today-stars-ahan-shetty-anya-singh-and-larissa-bonesi",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "JOHAR",
+      "clue": "Filmmaker preparing to direct his eighth project starring Vicky Kaushal and Aneet Padda. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Vicky Kaushal, Aneet Padda To Headline Karan Johar's 8th Directorial? Here's What We Know",
+        "url": "https://www.news18.com/movies/bollywood/vicky-kaushal-aneet-padda-to-headline-karan-johars-8th-directorial-heres-what-we-know-ws-l-10463000.html",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "TATASONS",
+      "clue": "Conglomerate holding firm at the heart of an intense listing and governance row. (4,4)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sitharaman Rejects Rahul's 'Coerced Transfer' Charge, Says It Shows Typical Congress Mindset; What Is Tata Sons IPO Row",
+        "url": "https://www.thedailyjagran.com/india/news/tata-sons-ipo-row-sitharaman-rejects-rahul-coerced-transfer-charge-says-it-shows-typical-congress-mindset-10339517",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "TIWARI",
+      "clue": "Director of the mythological big-budget epic Ramayana co-written with Shridhar Raghavan. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office Day 36: Ranbir Kapoor’s Film Takes Another Hit, Collection Drops To Its Lowest In Weeks",
+        "url": "https://www.news18.com/movies/bollywood/ramayana-box-office-day-36-ranbir-kapoors-film-takes-another-hit-collection-drops-to-its-lowest-in-weeks-ws-l-10462081.html",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "VIJAY",
+      "clue": "Tamil Nadu chief minister mocked by opponents for allegedly dozing off during Oslo celebrations. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "DMK, AIADMK target Tamil Nadu CM Vijay over ‘sleeping peacefully’ at Nobel event in Norway",
+        "url": "https://www.hindustantimes.com/india-news/dmk-aiadmk-target-tamil-nadu-cm-vijay-over-sleeping-peacefully-at-nobel-peace-prize-event-in-norway-101796968007113-amp.html",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 8,
+      "answer": "COE",
+      "clue": "Olympic gold medallist heading the Old Trafford regeneration project clarifying stadium plans. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Facing Premier League relegation, what is future of Manchester United’s new £2 bn stadium? Sebastian Coe clarifies",
+        "url": "https://www.livemint.com/sports/football-news/facing-premier-league-relegation-what-is-the-future-of-manchester-united-s-new-2-bn-stadium-sebastian-coe-clarifies-11796961878560.html",
+        "published_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "KHARGE",
+      "clue": "Congress president preparing the party to select 850 candidates for 2029. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress signals rethink of INDIA bloc after allies back govt Bill",
+        "url": "https://indianexpress.com/article/india/congress-india-bloc-future-after-delimitation-vote-11000648",
+        "published_date": "2026-12-11"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KLRAHUL"
+        },
+        {
+          "word": "2D",
+          "guess": "ANYASINGH"
+        },
+        {
+          "word": "3D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "6D",
+          "guess": "COE"
+        },
+        {
+          "word": "7A",
+          "guess": "CHARGE"
+        },
+        {
+          "word": "5A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "4A",
+          "guess": "TATASONS"
+        },
+        {
+          "word": "4D",
+          "guess": "SHETTY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ANYASINGH"
+        },
+        {
+          "word": "3D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "4D",
+          "guess": "TIWARI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ANYASINGH"
+        },
+        {
+          "word": "3D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "4A",
+          "guess": "TATASONS"
+        },
+        {
+          "word": "5A",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "7A",
+          "guess": "KHARGE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

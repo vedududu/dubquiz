@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "loop-15",
+  "news_date": "2026-12-18",
+  "grid": [
+    "A#KASHYAP",
+    "L#R######",
+    "I#I##A###",
+    "F#S##I#G#",
+    "AKHTAR#O#",
+    "Z#N##L#Y#",
+    "A#A#SIRAJ",
+    "L####N#L#",
+    "#BURGER##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "ALIFAZAL",
+      "clue": "Actor delivering a restrained turn as pre-digital investigator Jayprakash Jatav in Raakh. (3,5)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Actors Who Owned the Screen: The memorable performances that defined 2026 2026 : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/actors-who-owned-the-screen-the-memorable-performances-that-defined-2026",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "KASHYAP",
+      "clue": "Filmmaker who presented the psychological horror short Chaar Diwaari directed by Syed Shadan. (last name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anurag Kashyap-presented horror short Chaar Diwaari to release on December 24",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/anurag-kashyap-presented-horror-short-chaar-diwaari-to-release-on-dec-24-101797573575075.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "KRISHNA",
+      "clue": "Indian bowler holding the best match bowling figures of 4/12 at the stadium. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Narendra Modi Stadium, Ahmedabad pitch report, ODI records and average scores for IND vs. SL 3rd ODI",
+        "url": "https://www.sportingnews.com/in/cricket/news/narendra-modi-stadium-ahmedabad-pitch-report-odi-records-average-scores/a872f21c518bdb4d04ddd01b",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "AIRLINE",
+      "clue": "Aviation venture currently being discussed by the Adani Group and Rakesh Gangwal.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adani Airline Talks, Virtusa IPO, and Sugar Import Plans: Mid-December Update - Paterson",
+        "url": "https://patersoncapital.com/adani-airline-talks-virtusa-ipo-and-sugar-import-plans-mid-december-update",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "GOYAL",
+      "clue": "Union minister who announced a 250 billion dollar investment pact with Canada. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'India Secures $250 Billion Investment Commitment From Canada Under Trade Pact': Piyush Goyal",
+        "url": "https://www.news18.com/business/economy/india-secures-250-billion-investment-commitment-from-canada-under-trade-pact-10473115.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "AKHTAR",
+      "clue": "Former Pakistan fast bowler urging a star batter to reconsider his Test cricket retirement. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "'You must score 100 centuries': Akhtar urges Virat Kohli to come back to Tests",
+        "url": "https://indianexpress.com/article/sports/cricket/shoaib-akhtar-virat-kohli-test-retirement-100-centuries-11011546",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "SIRAJ",
+      "clue": "Hyderabad pacer brought back into the side who took three wickets in Bengaluru. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs SL ODIs: Bahutule hints at India trying out different players and combinations",
+        "url": "https://www.thehindu.com/sport/cricket/ind-vs-sl-odis-bahutule-hints-at-india-trying-out-different-players-and-combinations/article71831472.ece",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "BURGER",
+      "clue": "Fast-food item used by a star's son to describe a predictable Marvel movie.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mahesh Babu’s son Gautam Ghattamaneni reviews Avengers: Doomsday; calls Marvel film a ‘predictable nothing burger’ : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/features/mahesh-babu-son-gautam-ghattamaneni-reviews-avengers-doomsday-calls-marvel-film-a-predictable-nothing-burger",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KASHYAP"
+        },
+        {
+          "word": "2D",
+          "guess": "KRISHNA"
+        },
+        {
+          "word": "4D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "5A",
+          "guess": "AKHTAR"
+        },
+        {
+          "word": "6A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "7A",
+          "guess": "BURGER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ALIFAZAL"
+        },
+        {
+          "word": "2A",
+          "guess": "KASHYAP"
+        },
+        {
+          "word": "4D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "7A",
+          "guess": "BURGER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KASHYAP"
+        },
+        {
+          "word": "4D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "7A",
+          "guess": "BURGER"
+        },
+        {
+          "word": "5A",
+          "guess": "AKHTAR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

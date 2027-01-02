@@ -1,0 +1,17 @@
+{
+  "trained_on": "16 puzzles, 384 results",
+  "weights": {
+    "own topic, answer in the headline": 0.408,
+    "own topic, answer only in the article": 0.948,
+    "other topic, answer in the headline": -0.025,
+    "other topic, answer only in the article": -3.611,
+    "sports fan": 0.318,
+    "entertainment fan": 0.233,
+    "clue words also in the headline": 0.467,
+    "clue words also in what the fan read": 1.884,
+    "length of the answer": 0.342,
+    "how well known": 0.445,
+    "how fun": 0.218,
+    "first or last name asked": -0.064
+  }
+}

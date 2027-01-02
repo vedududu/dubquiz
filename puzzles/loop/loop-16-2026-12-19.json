@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "loop-16",
+  "news_date": "2026-12-19",
+  "grid": [
+    "#KOTAK###",
+    "####T####",
+    "#KOHLI###",
+    "#L##E##J#",
+    "#R##E##A#",
+    "#A#P###W#",
+    "SHRADDHA#",
+    "#U#N###N#",
+    "#LOTUS###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "KOTAK",
+      "clue": "Private sector lender approved by the central bank to acquire up to 9.99% stake.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal",
+        "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ATLEE",
+      "clue": "Filmmaker directing the sci-fi fantasy film starring Allu Arjun and Deepika Padukone.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Deepika Padukone NOT Extending Maternity Leave, To Resume Work On Raaka From January 2027?",
+        "url": "https://www.news18.com/movies/bollywood/deepika-padukone-not-extending-maternity-leave-to-resume-work-on-raaka-from-january-2027-ws-lr-10474662.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "KOHLI",
+      "clue": "Batter who surpassed Viv Richards to reach 17,000 runs in List-A cricket. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Another day, another record! Virat Kohli surpasses Viv Richards, joins elite 17,000-run club in List-A cricket",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/another-day-another-record-virat-kohli-surpasses-viv-richards-joins-elite-17000-run-club-in-list-a-cricket/amp_articleshow/136878573.cms",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "KLRAHUL",
+      "clue": "Wicketkeeper sitting second on the list with 15 dropped catches in ODIs. (2,5)",
+      "topic": "sports",
+      "source": {
+        "title": "Rohit Sharma adds to India's fielding woes: Most dropped catches in ODI since 2023 listed - Yahoo Sports",
+        "url": "https://sports.yahoo.com/cricket/articles/rohit-sharma-adds-indias-fielding-175641975.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "JAWAN",
+      "clue": "Previous blockbuster whose 24-hour advance ticket booking record was overtaken by King.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King advance booking: Shah Rukh Khan film beats Jawan, sells 2.09 lakh tickets, earns Rs 8.34 cr",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-booking-shah-rukh-khan-film-beats-jawan-sells-2-09-lakh-tickets-earns-rs-8-34-cr-11012648",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "PANT",
+      "clue": "Wicketkeeper who knocked on the ODI door with a blazing century for Delhi. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Rishabh Pant knocks India's ODI door with blazing century for Delhi in Vijay Hazare Trophy 2026-27",
+        "url": "https://khelnow.com/cricket/rishabh-pant-knocks-india-odi-door-with-century-vijay-hazare-trophy-202612",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "SHRADDHA",
+      "clue": "Actress portraying Lavani performer Vithabai whose musical film neared 150 crore worldwide. (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Box Office Day 15: Shraddha Kapoor's Film Refuses To Slow Down, Worldwide Collection Nears Rs 150 Crore",
+        "url": "https://www.news18.com/movies/bollywood/eetha-box-office-day-15-shraddha-kapoors-film-refuses-to-slow-down-worldwide-collection-nears-rs-150-crore-ws-l-10473970.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "LOTUS",
+      "clue": "Water-dwelling plant leaf invoked from the Bhagwat Gita to urge detachment from power.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP chief Nabin says outreach to youth, building cohort of women leaders, simplicity in power top party priorities",
+        "url": "https://www.thehindu.com/news/national/bjp-chief-nabin-says-outreach-to-youth-building-cohort-of-women-leaders-simplicity-in-power-top-party-priorities/article71835793.ece",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KOTAK"
+        },
+        {
+          "word": "3A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "5D",
+          "guess": "PANT"
+        },
+        {
+          "word": "3D",
+          "guess": "KLRAHUL"
+        },
+        {
+          "word": "4D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KOTAK"
+        },
+        {
+          "word": "2D",
+          "guess": "ATLEE"
+        },
+        {
+          "word": "3A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "4D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "5D",
+          "guess": "PANT"
+        },
+        {
+          "word": "6A",
+          "guess": "SHRADDHA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KOTAK"
+        },
+        {
+          "word": "3A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "4D",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "5D",
+          "guess": "PANT"
+        },
+        {
+          "word": "6A",
+          "guess": "SHRADDHA"
+        },
+        {
+          "word": "7A",
+          "guess": "LOTUS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "loop-4",
+  "news_date": "2026-12-06",
+  "grid": [
+    "F###P#L#P",
+    "A###U#A#M",
+    "D#R#N#D#M",
+    "N#ALEXA#O",
+    "A#N###K#D",
+    "V#B#KOHLI",
+    "I#I######",
+    "SHREYAS##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "FADNAVIS",
+      "clue": "Maharashtra Chief Minister who announced the expansion of drought-affected talukas (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Drought-hit talukas rise to 316 in Maharashtra; farm loan waiver scheme to continue: Fadnavis - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/drought-hit-talukas-rise-to-316-in-maharashtra-farm-loan-waiver-scheme-to-continue-fadnavis-20049208.htm",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "PUNE",
+      "clue": "City recording an impressive 64.24 percent theatre occupancy for Eetha",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eetha Evening Box Office Update Day 3: Shraddha Kapoor film SMASHES past Rs. 7.78 crores on Sunday; weekend total crosses Rs. 23 crores! : Bollywood News - Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/amp/news/box-office-update/eetha-evening-box-office-update-day-3-shraddha-kapoor-film-smashes-past-rs-7-78-crores-on-sunday-weekend-total-crosses-rs-23-crores",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "LADAKH",
+      "clue": "High-altitude region where cast members faced freezing temperatures while shooting Maatrubhumi",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maatrubhumi actor recalls tough Ladakh shoot of Salman Khan's film, says people were injured and many fainted on set",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-actor-recalls-tough-ladakh-shoot-of-salman-khan-film-says-people-were-injured-and-many-fainted-on-set-101796545193674-amp.html",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "PMMODI",
+      "clue": "Leader who pledged a lasting solution to the Deepathoon controversy in Madurai (2,4)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM flags conspiracy over Karthigai Deepam lighting, promises lasting solution - Tamil Nadu News",
+        "url": "https://www.indiatoday.in/india/tamil-nadu/story/karthigai-deepam-row-narendra-modi-lasting-solution-thiruparankundram-deepathoon-3055325-2026-12-06",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "RANBIR",
+      "clue": "Actor reuniting with Sanjay Leela Bhansali for the film Love & War (first name)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love & War Teaser: Glimpse Of Ranbir Kapoor, Vicky Kaushal And Alia Bhatt's Film To Drop On December 9?",
+        "url": "https://www.news18.com/movies/bollywood/love-war-teaser-glimpse-of-ranbir-kapoor-vicky-kaushal-and-alia-bhatts-film-to-drop-on-december-9-ws-l-10455354.html",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "ALEXA",
+      "clue": "Smart speaker assistant prompted to play 5 Live Premier League commentaries",
+      "topic": "sports",
+      "source": {
+        "title": "Follow Sunday's Premier League games live - Yahoo Sports",
+        "url": "https://sports.yahoo.com/soccer/articles/sundays-premier-league-games-live-130229918.html",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "KOHLI",
+      "clue": "Batter needing one century in the Sri Lanka series to break Sachin Tendulkar's world record (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli Needs 1 Century In India-Sri Lanka ODI Series To Break Sachin Tendulkar's World Record",
+        "url": "https://www.news18.com/cricket/virat-kohli-needs-1-century-in-india-sri-lanka-odi-series-to-break-sachin-tendulkars-world-record-ws-l-10455002.html",
+        "published_date": "2026-12-06"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "SHREYAS",
+      "clue": "India's T20I captain whose IPL pay rose tenfold to ₹26.75 crore (first name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer turns 32: India’s T20I captain’s IPL pay rose tenfold from ₹2.6 crore to ₹26.75 crore: Check year-wise list",
+        "url": "https://www.livemint.com/sports/cricket-news/shreyas-iyer-turns-32-india-s-t20i-captain-s-ipl-pay-rose-tenfold-from-2-6-crore-to-26-75-crore-check-year-wise-list-11796576300172.html",
+        "published_date": "2026-12-06"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FADNAVIS"
+        },
+        {
+          "word": "3D",
+          "guess": "LADAKH"
+        },
+        {
+          "word": "5D",
+          "guess": "RANBIR"
+        },
+        {
+          "word": "6A",
+          "guess": "ALEXA"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "8A",
+          "guess": "SHREYAS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FADNAVIS"
+        },
+        {
+          "word": "2D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "3D",
+          "guess": "LADAKH"
+        },
+        {
+          "word": "5D",
+          "guess": "RANBIR"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "8A",
+          "guess": "SHREYAS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FADNAVIS"
+        },
+        {
+          "word": "3D",
+          "guess": "LADAKH"
+        },
+        {
+          "word": "4D",
+          "guess": "PMMODI"
+        },
+        {
+          "word": "5D",
+          "guess": "RANBIR"
+        },
+        {
+          "word": "7A",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "8A",
+          "guess": "SHREYAS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

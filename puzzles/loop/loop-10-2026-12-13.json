@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "loop-10",
+  "news_date": "2026-12-13",
+  "grid": [
+    "#STALIN##",
+    "#I######J",
+    "#K#GILL#H",
+    "#A#A##U#I",
+    "#N#M##C#N",
+    "#D#B##K#G",
+    "YASH##N#A",
+    "#R#I#MOON",
+    "###R##W##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "STALIN",
+      "clue": "Dravidian party leader who rejected charges of political betrayal over delimitation. (last name)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Look at your own record': Stalin responds to Rahul Gandhi's 'betrayal' charge against DMK - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/politics/mk-stalin-rahul-gandhi-betrayal-charge-dmk-delimitation-tamil-nadu-seats-20053685.htm",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "SIKANDAR",
+      "clue": "Eid release directed by AR Murugadoss that struggled to meet box-office expectations.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maatrubhumi, Tiger 3, Sikandar: How Much Have Salman Khan's Films Earned In Recent Years?",
+        "url": "https://www.news18.com/amp/movies/bollywood/maatrubhumi-tiger-3-sikandar-how-much-have-salman-khans-films-earned-in-recent-years-ws-l-10464854.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "JHINGAN",
+      "clue": "Goa captain whose first-half headed goal helped salvage a thrilling derby draw. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Churchill Brothers and FC Goa share spoils in thrilling ISL 2026-27 season Goa derby",
+        "url": "https://khelnow.com/football/indian-football-isl-churchill-brothers-vs-fc-goa-report",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "GILL",
+      "clue": "Indian captain who pointed out bowling lapses despite dew in the opening defeat. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill Blames Poor Bowling Despite Dew Factor Following India's Loss To Sri Lanka",
+        "url": "https://www.news18.com/cricket/shubman-gill-blames-poor-bowling-despite-dew-factor-following-indias-loss-to-sri-lanka-10465380.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "GAMBHIR",
+      "clue": "Head coach whose sharp post-match outburst triggered a strict media gag. (last name)",
+      "topic": "sports",
+      "source": {
+        "title": "India cricket board gags team after Gambhir outburst - Yahoo News Singapore",
+        "url": "https://sg.news.yahoo.com/india-cricket-board-gags-team-140701398.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "LUCKNOW",
+      "clue": "State capital where meritorious female college students received complimentary scooter keys.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rani Lakshmibai Scooty Yojana: Yogi Adityanath launches free scooty scheme for girl students in UP - CNBC TV18",
+        "url": "https://www.cnbctv18.com/india/rani-lakshmibai-scooty-yojana-up-yogi-adityanath-launch-20053701.htm",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "YASH",
+      "clue": "Star making his Hindi film debut in the mythological adaptation of Ramayana.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Box Office Day 38: Ranbir Kapoor's Film Is Not Done Yet, Just Rs 70 Crore Away From Rs 2,000 Crore",
+        "url": "https://www.news18.com/movies/bollywood/ramayana-box-office-day-38-ranbir-kapoors-film-is-not-done-yet-just-rs-70-crore-away-from-rs-2000-crore-ws-l-10464577.html",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "MOON",
+      "clue": "Celestial body serving as the central theme for ISRO's free student course.",
+      "topic": "other",
+      "source": {
+        "title": "ISRO START 2027 free online course: Students can explore Moon missions, space science; check direct link, eligibility, dates",
+        "url": "https://m.economictimes.com/news/new-updates/isro-start-2027-free-online-course-students-can-explore-moon-missions-space-science-check-direct-link-eligibility-dates/articleshow/136696300.cms",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GILL"
+        },
+        {
+          "word": "3D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "6A",
+          "guess": "MOON"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "STALIN"
+        },
+        {
+          "word": "1D",
+          "guess": "SIKANDAR"
+        },
+        {
+          "word": "3D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "5A",
+          "guess": "YASH"
+        },
+        {
+          "word": "6A",
+          "guess": "MOON"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "STALIN"
+        },
+        {
+          "word": "4D",
+          "guess": "LUCKNOW"
+        },
+        {
+          "word": "6A",
+          "guess": "MOON"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}
