@@ -5,3 +5,13 @@ headless = true                # do not ask for an email address on first start
 
 [browser]
 gatherUsageStats = false       # do not send usage data to Streamlit
+
+[client]
+toolbarMode = "minimal"        # hide the developer buttons
+
+[theme]                        # the look of a comics page
+base = "light"
+primaryColor = "#d6322c"
+backgroundColor = "#ffd23f"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#141010"

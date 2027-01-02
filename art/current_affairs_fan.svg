@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Current affairs fan">
+<g stroke="#141010" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#12a37f" d="M12 122c0-26 20-36 48-36s48 10 48 36z"/>
+<path fill="#8a5631" d="M49 70h22v18q-11 10-22 0z"/>
+<path fill="#fff" d="M44 84l16 14 16-14 6 6-16 18-6-8-6 8-16-18z"/>
+<circle fill="#a06a3f" cx="31" cy="54" r="7"/><circle fill="#a06a3f" cx="89" cy="54" r="7"/>
+<path fill="#a06a3f" d="M33 26h54v28c0 19-12 29-27 29S33 73 33 54z"/>
+<path fill="#d9d6d2" d="M31 46C24 22 42 10 62 12c20-2 34 14 27 34-3-8-7-12-11-14-14 4-28 2-38-2-5 4-7 9-9 16z"/>
+<circle fill="#e7f6ff" cx="47" cy="53" r="10.500"/><circle fill="#e7f6ff" cx="73" cy="53" r="10.500"/><path d="M57.500 52q2.500-2 5 0" fill="none"/>
+</g>
+<circle cx="48" cy="54" r="3.600" fill="#141010"/><circle cx="72" cy="54" r="3.600" fill="#141010"/>
+<path d="M44 70q8-8 16-2 8-6 16 2-8 3-16 0-8 3-16 0z" fill="#d9d6d2" stroke="#141010" stroke-width="3" stroke-linejoin="round"/>
+<path class="smile" d="M53 75q7 6 14 0" fill="none" stroke="#141010" stroke-width="3.500" stroke-linecap="round"/>
+<path class="frown" d="M53 79q7-6 14 0" fill="none" stroke="#141010" stroke-width="3.500" stroke-linecap="round"/>
+<g stroke="#141010" stroke-width="3.500" stroke-linejoin="round"><path fill="#fff" d="M70 92l44-6v36H70z"/><path d="M77 100l29-4" stroke-width="5"/><path d="M77 109h12M77 115h12M95 107l12-1M95 113h12" stroke-width="2.500"/></g>
+</svg>

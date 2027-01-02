@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Sports fan">
+<g stroke="#141010" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#2b7cff" d="M12 122c0-26 20-36 48-36s48 10 48 36z"/>
+<path fill="#b06f3c" d="M49 70h22v18q-11 10-22 0z"/>
+<path fill="#ff8a1f" d="M46 84q14 14 28 0l6 5q-20 20-40 0z"/>
+<circle fill="#c98549" cx="31" cy="53" r="7"/><circle fill="#c98549" cx="89" cy="53" r="7"/>
+<path fill="#c98549" d="M33 40h54v14c0 19-12 29-27 29S33 73 33 54z"/>
+<path fill="#2b7cff" d="M29 42c0-22 14-33 31-33s31 11 31 33z"/>
+<path fill="#1a58c4" d="M29 42c20-5 54-6 72 4 6 4 5 8 0 8-22-6-48-6-72-4z"/>
+<circle fill="#fff" cx="60" cy="25" r="8"/>
+</g>
+<path d="M37 60h11M38 65h9" stroke="#ff8a1f" stroke-width="4" stroke-linecap="round"/><path d="M72 60h11M73 65h9" stroke="#18a558" stroke-width="4" stroke-linecap="round"/>
+<circle cx="49" cy="54" r="3.6" fill="#141010"/><circle cx="71" cy="54" r="3.6" fill="#141010"/>
+<path class="smile" d="M48 67q12 13 24 0z" fill="#fff" stroke="#141010" stroke-width="3.5" stroke-linejoin="round"/>
+<path class="frown" d="M50 75q10-10 20 0" fill="none" stroke="#141010" stroke-width="4" stroke-linecap="round"/>
+<g stroke="#141010" stroke-width="4"><circle cx="99" cy="98" r="14" fill="#d6322c"/><path d="M93 86q9 11 3 25" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="3 3"/></g>
+</svg>

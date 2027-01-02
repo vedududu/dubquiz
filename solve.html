@@ -1,0 +1,299 @@
+<!doctype html>
+<!-- The crossword you can solve yourself. play_screen.py puts one puzzle into it, where it says PUZZLE_DATA.
+     Everything happens in the browser: no AI, and nothing is saved or sent. -->
+<html lang="en">
+<meta charset="utf-8">
+<title>Solve the crossword</title>
+<style>
+:root{--ink:#141010;--paper:#fff;--sun:#ffd23f;--sky:#cfe6ff;--red:#d6322c;--good:#8fe3ae;--bad:#ffb3a8;--soft:#5b5350;
+  --loud:"Arial Black","Segoe UI Black",Impact,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;padding:6px 10px 12px 6px;font:16px/1.45 "Trebuchet MS","Segoe UI",Arial,sans-serif;color:var(--ink);overflow:hidden}
+.panel{background:var(--paper);border:4px solid var(--ink);box-shadow:7px 7px 0 var(--ink);padding:16px}
+svg{display:block;width:100%;height:auto;overflow:visible}.smile,.sad .frown{display:inline}.frown,.sad .smile{display:none}
+
+/* The track above the puzzle: your pencil moves one step for every word you solve */
+#track{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;padding:8px 18px;margin-bottom:22px}
+#track b,.lane b{font:20px/1 var(--loud);white-space:nowrap}
+.road{position:relative;height:54px;--step:calc((100% - 54px)/8)}
+.road::before{content:"";position:absolute;inset:auto 0 9px;height:14px;border:3px solid var(--ink);border-radius:9px;background:repeating-linear-gradient(90deg,var(--sun) 0 14px,#fff 14px 28px)}
+.face{position:absolute;bottom:4px;left:calc(var(--step)*var(--at,0));width:54px;transition:left .9s cubic-bezier(.3,1.5,.5,1)}
+
+main{display:grid;grid-template-columns:minmax(0,470px) minmax(0,1fr);gap:26px;align-items:start}
+#now{position:relative;min-height:74px;margin:0 0 20px;padding:10px 14px;border:3px solid var(--ink);border-radius:16px;background:var(--sky);font-weight:700}
+#now::after{content:"";position:absolute;left:34px;bottom:-15px;width:22px;height:22px;background:var(--sky);border:solid var(--ink);border-width:0 3px 3px 0;transform:skewX(28deg) rotate(45deg)}
+#grid{display:grid;grid-template:repeat(9,minmax(0,1fr))/repeat(9,minmax(0,1fr));gap:3px;background:var(--ink);border:4px solid var(--ink);aspect-ratio:1}
+.square{position:relative}
+.square small{position:absolute;top:2px;left:4px;font-size:11px;font-weight:700;line-height:1;pointer-events:none}
+.square input{width:100%;height:100%;border:0;border-radius:0;padding:7px 0 0;text-align:center;font:22px/1 var(--loud);color:var(--ink);background:var(--paper);text-transform:uppercase;caret-color:transparent;cursor:pointer}
+.square.word input{background:var(--sky)}
+.square.got input{background:var(--good)}
+.square.wrong input,.square.missed input{background:var(--bad)}
+.square input:focus{outline:0;background:var(--sun)}
+.pop{animation:pop .45s}
+@keyframes pop{40%{transform:scale(1.22) rotate(-4deg);z-index:2}}
+#play{position:relative}
+#burst{position:absolute;z-index:5;left:50%;top:52%;width:250px;margin:-90px 0 0 -125px;pointer-events:none;animation:burst 1s forwards}
+#burst text{font:34px var(--loud);text-anchor:middle}
+@keyframes burst{0%{transform:scale(0) rotate(-25deg)}25%{transform:scale(1.15) rotate(-8deg)}35%,75%{transform:scale(1) rotate(-8deg);opacity:1}100%{transform:scale(1.1) rotate(-8deg);opacity:0}}
+
+#buttons{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+button{font:inherit;color:inherit;cursor:pointer}
+#buttons button{padding:9px 14px;border:3px solid var(--ink);border-radius:12px;background:var(--paper);box-shadow:3px 3px 0 var(--ink);font-weight:700}
+#buttons button:hover:enabled{background:var(--sun)}
+#buttons button:active{translate:3px 3px;box-shadow:none}
+#buttons button:disabled{opacity:.45;cursor:default}
+#buttons #finish{background:var(--red);color:#fff}#buttons #finish:hover{background:#b3241f}
+button:focus-visible,a:focus-visible{outline:4px solid #2b7cff;outline-offset:2px}
+#message{min-height:1.5em;margin:0;font-weight:700}
+.help,.note{color:var(--soft);font-size:14px;margin:6px 0 0}
+h2{font:22px/1.1 var(--loud);margin:0 0 6px}
+ul{list-style:none;margin:0 0 18px;padding:0}
+.clue{display:block;width:100%;text-align:left;border:3px solid transparent;border-radius:12px;padding:6px 10px;background:none}
+.clue:hover{background:#fff1bd}.clue.now{background:var(--sky);border-color:var(--ink)}
+.done .clue{background:#d9f7e3}.done .clue::before{content:"✓ ";font-weight:700;color:#0b7a4b}
+.after{margin:2px 12px 10px;font-size:14px}.after a{color:#0d4fb8}
+
+/* The race at the end */
+#scores{background:var(--sun);margin-bottom:24px}
+.lane{display:grid;grid-template-columns:118px 1fr 62px;gap:12px;align-items:center;font-weight:700}
+.lane.you span{color:#a11d18}
+#scores .said{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+#scores .said p{margin:0;padding:5px 11px;background:#fff;border:3px solid var(--ink);border-radius:14px;font-size:14px}
+#scores .note{color:var(--ink);margin-top:12px}
+.confetti{position:fixed;z-index:9;top:-20px;width:11px;height:16px;border:2px solid var(--ink);animation:fall 2.6s linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(760px) rotate(620deg);opacity:.2}}
+[hidden]{display:none!important}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}.panel{padding:12px}.lane{grid-template-columns:88px 1fr 56px;font-size:14px}.square input{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.confetti,#burst{display:none}}
+</style>
+
+<div id="track" class="panel"><b>You</b><div class="road"><div class="face" id="pencil"></div></div><b id="count">0 of 8</b></div>
+<main>
+  <section id="play" class="panel">
+    <p id="now" aria-live="polite"></p>
+    <div id="grid"></div>
+    <div id="buttons">
+      <button id="check">Check my letters</button>
+      <button id="hint">Hint: show the headline</button>
+      <button id="finish">Finish and show answers</button>
+      <button id="again" hidden>Start again</button>
+    </div>
+    <p id="message" role="status"></p>
+    <p class="help" id="help">Type to fill a square. Arrow keys move, Enter goes to the next clue, and Space switches between across and down.</p>
+  </section>
+  <section>
+    <div id="scores" class="panel" hidden></div>
+    <div class="panel"><h2>Across</h2><ul id="across"></ul><h2>Down</h2><ul id="down"></ul></div>
+  </section>
+</main>
+
+<script>
+const puzzle = PUZZLE_DATA;
+const $ = id => document.getElementById(id);
+const make = (tag, className, text = "") => Object.assign(document.createElement(tag), {className, textContent: text});
+
+// Each word gets the list of squares it covers, for example ["0-0", "0-1", ...] for a word in the top row.
+for (const w of puzzle.words)
+  w.squares = [...w.answer].map((_, i) => w.direction === "down" ? `${w.row - 1 + i}-${w.col - 1}` : `${w.row - 1}-${w.col - 1 + i}`);
+const words = ["across", "down"].flatMap(d => puzzle.words.filter(w => w.direction === d).sort((a, b) => parseInt(a.id) - parseInt(b.id)));
+const inputs = {};              // "row-col" -> the box you type in
+const hinted = new Set();       // the clues where the headline was shown
+let solved = new Set();         // the words where every letter is right
+let current = words[0], finished = false;
+
+// ---------- Draw the grid and the clues ----------
+$("pencil").innerHTML = puzzle.art.you;      // our own drawing, from the art folder
+puzzle.grid.forEach((row, r) => [...row].forEach((letter, c) => {
+  const box = make("div", letter === "#" ? "" : "square");
+  $("grid").append(box);
+  if (letter === "#") return;
+  const starts = words.find(w => w.squares[0] === `${r}-${c}`);
+  if (starts) box.append(make("small", "", String(parseInt(starts.id))));
+  const input = make("input", "");
+  Object.assign(input, {autocomplete: "off", spellcheck: false, ariaLabel: `Row ${r + 1}, column ${c + 1}`});
+  input.dataset.at = `${r}-${c}`;
+  input.dataset.letter = letter;
+  inputs[input.dataset.at] = input;
+  box.append(input);
+}));
+for (const w of words) {
+  const item = make("li", ""), button = make("button", "clue", `${parseInt(w.id)}. ${clueText(w)}`);
+  button.onclick = () => choose(w, true);
+  w.item = item;
+  item.append(button);
+  $(w.direction).append(item);
+}
+
+function clueText(w) {          // names already show their letters, like (4,5), so only add a count where it is missing
+  return /\(\d[\d,]*\)/.test(w.clue) ? w.clue : `${w.clue} (${w.answer.length})`;
+}
+
+// ---------- Moving around ----------
+function choose(w, jump = false) {
+  current = w;
+  for (const [at, input] of Object.entries(inputs)) input.parentNode.classList.toggle("word", w.squares.includes(at));
+  for (const other of words) other.item.firstChild.classList.toggle("now", other === w);
+  $("now").textContent = `${parseInt(w.id)} ${w.direction}: ${clueText(w)}`;
+  $("hint").disabled = finished || hinted.has(w);
+  if (jump) inputs[w.squares.find(at => !inputs[at].value) || w.squares[0]].focus();
+}
+const wordsAt = at => words.filter(w => w.squares.includes(at));
+function step(input, by) {      // move along the current word
+  const next = current.squares[current.squares.indexOf(input.dataset.at) + by];
+  if (next) inputs[next].focus();
+  return next;
+}
+function arrow(input, down, right) {
+  let [r, c] = input.dataset.at.split("-").map(Number);
+  do { r += down; c += right; } while (r >= 0 && r < 9 && c >= 0 && c < 9 && !inputs[`${r}-${c}`]);
+  const next = inputs[`${r}-${c}`];
+  if (!next) return;
+  const along = wordsAt(next.dataset.at).find(w => w.direction === (down ? "down" : "across"));
+  if (along) choose(along);
+  next.focus();
+}
+function turn(input) {          // switch between across and down where two words cross
+  const other = wordsAt(input.dataset.at).find(w => w !== current);
+  if (other) choose(other);
+}
+
+const ARROWS = {ArrowUp: [-1, 0], ArrowDown: [1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1]};
+for (const input of Object.values(inputs)) {
+  input.onmousedown = () => { if (document.activeElement === input) turn(input); };
+  input.onfocus = () => { if (!current.squares.includes(input.dataset.at)) choose(wordsAt(input.dataset.at)[0]); };
+  input.oninput = () => {
+    const letters = input.value.toUpperCase().replace(/[^A-Z]/g, "");
+    input.value = letters.slice(-1);
+    input.parentNode.classList.remove("wrong");
+    $("message").textContent = "";
+    update();
+    if (solved.size === words.length) finish();
+    else if (input.value) step(input, 1);
+  };
+  input.onkeydown = event => {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    if (ARROWS[event.key]) arrow(input, ...ARROWS[event.key]);
+    else if (event.key === " ") turn(input);
+    else if (event.key === "Enter") choose(words[(words.indexOf(current) + 1) % words.length], true);
+    else if (event.key === "Backspace" && !input.value && !finished) {
+      const back = step(input, -1);
+      if (back) { inputs[back].value = ""; inputs[back].parentNode.classList.remove("wrong"); update(); }
+    }
+    else return;
+    event.preventDefault();
+  };
+}
+
+// After every letter: which words are right now? A newly solved word pops, and the pencil takes a step.
+function update() {
+  const before = solved;
+  solved = new Set(words.filter(w => w.squares.every(at => inputs[at].value === inputs[at].dataset.letter)));
+  for (const [at, input] of Object.entries(inputs)) input.parentNode.classList.toggle("got", wordsAt(at).some(w => solved.has(w)));
+  for (const w of words) w.item.classList.toggle("done", solved.has(w));
+  $("pencil").style.setProperty("--at", solved.size);
+  $("count").textContent = `${solved.size} of ${words.length}`;
+  for (const w of solved) if (!before.has(w)) celebrate(w);
+}
+
+// ---------- The fun parts ----------
+const SHOUTS = ["POW!", "BAM!", "ZAP!", "YES!", "BOOM!", "WOW!"];
+function celebrate(w) {
+  w.squares.forEach((at, i) => {
+    const box = inputs[at].parentNode;
+    box.style.animationDelay = `${i * 50}ms`;
+    box.classList.add("pop");
+    setTimeout(() => box.classList.remove("pop"), 500 + i * 50);
+  });
+  const points = Array.from({length: 28}, (_, i) => {          // a star shape: long and short points in turn
+    const far = i % 2 ? 62 : 96, turn = i * Math.PI / 14;
+    return `${125 + 1.25 * far * Math.cos(turn)},${90 + .85 * far * Math.sin(turn)}`;
+  }).join(" ");
+  $("burst")?.remove();
+  const burst = make("div", "");
+  burst.id = "burst";
+  burst.innerHTML = `<svg viewBox="0 0 250 180" aria-hidden="true"><polygon points="${points}" fill="#ffd23f" stroke="#141010" stroke-width="5" stroke-linejoin="round"/>
+    <text x="125" y="103" fill="#d6322c" stroke="#141010" stroke-width="6" paint-order="stroke">${SHOUTS[words.indexOf(w) % SHOUTS.length]}</text></svg>`;
+  $("play").append(burst);
+  setTimeout(() => burst.remove(), 1050);
+}
+function confetti() {
+  const colours = ["#d6322c", "#ffd23f", "#2b7cff", "#12a37f", "#ff4f8b", "#fff"];
+  for (let i = 0; i < 70; i++) {
+    const bit = make("i", "confetti");
+    Object.assign(bit.style, {left: `${Math.random() * 100}%`, background: colours[i % 6], animationDelay: `${Math.random() * .9}s`});
+    document.body.append(bit);
+    setTimeout(() => bit.remove(), 3700);
+  }
+}
+
+// ---------- The buttons ----------
+$("check").onclick = () => {
+  const wrong = Object.values(inputs).filter(i => i.value && i.value !== i.dataset.letter);
+  for (const input of wrong) input.parentNode.classList.add("wrong");
+  const filled = Object.values(inputs).some(i => i.value);
+  $("message").textContent = !filled ? "Fill in some letters first." : wrong.length ? `${wrong.length} wrong, marked in red.` : "No wrong letters so far.";
+};
+$("hint").onclick = () => {
+  hinted.add(current);
+  current.item.append(make("p", "after", `Headline: ${current.title}`));
+  choose(current, true);
+};
+$("finish").onclick = finish;
+$("again").onclick = () => location.reload();
+
+function finish() {
+  if (finished) return;
+  finished = true;
+  for (const [at, input] of Object.entries(inputs)) {
+    input.value = input.dataset.letter;
+    input.readOnly = true;
+    input.parentNode.classList.remove("wrong", "word");
+    if (!wordsAt(at).some(w => solved.has(w))) input.parentNode.classList.add("missed");
+  }
+  for (const w of words) showAnswer(w);
+  showScores();
+  for (const id of ["check", "hint", "finish", "now", "help", "track"]) $(id).hidden = true;
+  $("again").hidden = false;
+  $("message").textContent = `You solved ${solved.size} of ${words.length}. Green is solved, red is missed.`;
+  document.activeElement.blur();
+  if (solved.size >= 5) confetti();
+}
+function showAnswer(w) {
+  const names = [...(solved.has(w) ? ["you"] : []), ...puzzle.fans.filter(f => f.solved.includes(w.id)).map(f => f.name.toLowerCase())];
+  const line = make("p", "after");
+  const link = make("a", "", "Read the story");
+  Object.assign(link, {href: /^https?:/.test(w.url) ? w.url : "#", target: "_blank", rel: "noopener noreferrer"});
+  line.append(make("b", "", w.answer), `. Solved by: ${names.join(", ") || "nobody"}. `, link);
+  w.item.append(line);
+}
+function showScores() {
+  const fans = puzzle.fans.map(f => ({...f, count: f.solved.length}));
+  const beaten = fans.filter(f => solved.size > f.count).length, level = fans.filter(f => solved.size === f.count).length;
+  const title = !fans.length ? `You solved ${solved.size} of ${words.length}` : beaten === fans.length ? "You beat all three fans!" :
+    beaten ? `You beat ${beaten} of ${fans.length} fans` : level ? `You drew with ${level} of ${fans.length} fans` : "The fans win this one";
+  $("scores").append(make("h2", "", title));
+  const said = make("div", "said");
+  for (const racer of [{name: "You", key: "you", count: solved.size}, ...fans]) {
+    const lane = make("div", `lane ${racer.key}`), road = make("div", "road"), face = make("div", `face${racer.gave_up || racer.count < 5 ? " sad" : ""}`);
+    face.innerHTML = puzzle.art[racer.key];
+    road.append(face);
+    lane.append(make("span", "", racer.name), road, make("b", "", `${racer.count} of ${words.length}`));
+    $("scores").append(lane);
+    setTimeout(() => face.style.setProperty("--at", racer.count), 350);        // wait a moment, so that you see them run
+    if (racer.gave_up) said.append(make("p", "", `${racer.name}: "I missed ${racer.gives_up_after} in a row, so I gave up."`));
+  }
+  $("scores").append(said);
+  const hints = [...solved].filter(w => hinted.has(w)).length;
+  const note = fans.length ? "This is not an equal contest. The fans had just read that day's news, but they could not see crossing letters." : "The fans have not played this one yet.";
+  $("scores").append(make("p", "note", (hints ? `You used the headline for ${hints} of yours. ` : "") + note));
+  $("scores").hidden = false;
+}
+choose(current);
+
+// Make the frame around this page as tall as the page. Skip it while the other tab is open, when the width is 0.
+new ResizeObserver(() => {
+  if (window.frameElement && innerWidth) frameElement.style.height = `${Math.ceil(document.body.getBoundingClientRect().height)}px`;
+}).observe(document.body);
+</script>
+</html>

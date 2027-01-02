@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="You">
+<g stroke="#141010" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#ffe3b8" d="M34 42L60 4l26 38z"/><path fill="#141010" d="M52 16l8-12 8 12q-8 5-16 0z"/>
+<path fill="#ffcf24" d="M34 42q6.500 8 13 0 6.500 8 13 0 6.500 8 13 0 6.500 8 13 0v56H34z"/>
+<path fill="#f2b200" stroke="none" d="M74 47q6 5 10-2v51H74z"/>
+<path fill="#c9ccd1" d="M34 92h52v12H34z"/><path fill="#ff7c93" d="M34 104h52v6q0 10-10 10H44q-10 0-10-10z"/>
+<path d="M34 70Q18 70 14 56M86 70q16 0 20-16" fill="none"/>
+</g>
+<circle cx="50" cy="62" r="4" fill="#141010"/><circle cx="70" cy="62" r="4" fill="#141010"/><circle cx="43" cy="71" r="4" fill="#ff9d3b"/><circle cx="77" cy="71" r="4" fill="#ff9d3b"/>
+<path class="smile" d="M51 71q9 12 18 0z" fill="#d6322c" stroke="#141010" stroke-width="3.500" stroke-linejoin="round"/>
+<path class="frown" d="M52 79q8-8 16 0" fill="none" stroke="#141010" stroke-width="4" stroke-linecap="round"/>
+</svg>
