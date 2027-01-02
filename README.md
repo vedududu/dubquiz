@@ -32,7 +32,7 @@ pip install -r requirements.txt
 Solve a puzzle yourself, then compare your score with the three fans:
 
 ```
-streamlit run play_screen.py
+streamlit run play_screen.py --server.address localhost
 ```
 
 Then open http://localhost:8501. The second tab shows every guess each fan made. The page only reads saved files, so it costs nothing.
