@@ -1,25 +1,23 @@
 # A news crossword that learns from its players
 
-Vedant Thakur, crossword assignment for dubdub. Code: [github.com/vedududu/dubquiz](https://github.com/vedududu/dubquiz)
+Vedant Thakur, crossword assignment. Play it: [dubquiz-vedu.streamlit.app](https://dubquiz-vedu.streamlit.app/). Code: [github.com/vedududu/dubquiz](https://github.com/vedududu/dubquiz)
 
-dubdub ships many quizzes a day, and people cannot test each one first. Here, three AI fans test every puzzle, and the creator learns from what they missed.
+dubdub ships many quizzes a day. Here, three AI fans test every puzzle first, and the creator learns from what they missed.
 
 ## Did it improve?
 
 Yes, with the trained model. The target is 5 or 6 of 8 words for each fan. I built two ways to learn and tested them against never learning, on the same 16 new days.
 
 - **Notebook:** the creator changes its own rules after each puzzle. The one command runs this for 5 rounds.
-- **Trained model:** it learns from 624 earlier results how likely each fan is to solve a clue. Then it picks the best 8 of the notebook creator's clues. **Duolingo inspired this:** its Birdbrain model predicts how likely a learner is to get an exercise right.
+- **Trained model:** it learns from 624 earlier results how likely each fan is to solve a clue. Then it picks the best 8 of the notebook creator's clues. **Duolingo inspired this:** its Birdbrain model predicts a learner's chance on each exercise.
 
-![The three ways on the same 16 new days. Scores on target: never learns 20 of 48, notebook 20, trained model 34. Average distance from the target: 0.88, 0.77 and 0.35 words.](results/three_ways.svg)
+![Running total of scores on target over the same 16 new days. Trained model 34 of 48, notebook 20, never learns 20.](results/three_ways.svg)
 
-**The notebook helps only a little**, and that could be luck. In its 5 rounds it only tied with no learning. **The trained model is the real gain.** Luck would give its lead over the notebook 2 times in 100. I had set the mark at 5 ([all results](https://github.com/vedududu/dubquiz/blob/main/results/trained_twenty_days.md)).
+**The notebook helps only a little.** Its fans ended 0.77 words from the target on average, against 0.88 with no learning, and that could be luck. In its 5 rounds it only tied. **The trained model is the real gain,** at 0.35 words. Luck would give its lead over the notebook 2 times in 100. I had set the mark at 5 ([all results](https://github.com/vedududu/dubquiz/blob/main/results/trained_twenty_days.md)).
 
-**In a learning loop,** the model starts from nothing and trains again after each puzzle. It got 31 of 48 and beat the notebook on 13 of 16 days, but luck would give that gap 7 times in 100, so it missed my mark. Later rounds were not better ([every round](https://github.com/vedududu/dubquiz/blob/main/results/model_loop.md)).
+**In a loop,** the model starts from nothing and retrains after each puzzle. It got 31 of 48 and beat the notebook on 13 of 16 days. But luck would give that gap 7 times in 100, so it missed my mark, and later rounds were no better ([every round](https://github.com/vedududu/dubquiz/blob/main/results/model_loop.md)).
 
-I paused the main test after 10 of the 16 days, at the free AI limits, and saw the results so far. The rules did not change. An earlier 4-day test of the model [missed its mark](https://github.com/vedududu/dubquiz/blob/main/results/trained_model_test.md).
-
-The notebook creator made the 3 final puzzles before this. 8 of 9 scores are on target (5/6/3, 5/6/6, 6/6/6). I ran the 5 rounds twice, because the first run showed [two bugs](https://github.com/vedududu/dubquiz#results).
+I paused the main test after 10 of the 16 days, at the free AI limits, and saw the results so far. The rules did not change. An earlier 4-day test of the model [missed its mark](https://github.com/vedududu/dubquiz/blob/main/results/trained_model_test.md). The notebook creator made the 3 final puzzles before this. 8 of 9 scores are on target (5/6/3, 5/6/6, 6/6/6). I ran the 5 rounds twice, because the first run showed [two bugs](https://github.com/vedududu/dubquiz#results).
 
 ## What the notebook learned from two kinds of misses
 

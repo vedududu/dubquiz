@@ -1,47 +1,62 @@
-"""Draws the chart in the one-page summary from the saved puzzles. No AI requests.
+"""Draws the graph in the one-page summary from the saved puzzles. No AI requests.
 
 Run it:   python tests/draw_results.py
 Result:   results/three_ways.svg
 """
 import json
 import sys
+from itertools import accumulate
 from pathlib import Path
 
 HERE = Path(__file__).parent.parent               # the project folder
-DAYS = [f"2026-12-{n:02}" for n in range(3, 20) if n != 10]      # the 16 new days of the 20-day test
+DAYS = [f"2026-12-{n:02}" for n in range(19, 2, -1) if n != 10]      # the 16 new days, in the order they were tested
 WAYS = [("Never learns", "unseen-never-learned", "#8d8580"), ("Notebook", "unseen-learned", "#2b7cff"), ("Trained model", "trained", "#d6322c")]
-WIDTH, HEIGHT, LEFT, GAP, BAR = 720, 112, 108, 46, 15
+WIDTH, HEIGHT, LEFT, RIGHT, TOP, BOTTOM, MOST = 720, 170, 24, 540, 47, 150, 36
 
 
 def results(name):
-    """(scores on target, average distance from 5 or 6) over the 16 days."""
-    scores = [p["words_solved"] for day in DAYS for p in json.loads((HERE / "puzzles" / "tests" / f"{name}-{day}.json").read_text(encoding="utf-8"))["plays"]]
-    assert len(scores) == 3 * len(DAYS)
-    return sum(5 <= s <= 6 for s in scores), sum(max(5 - s, 0) + max(s - 6, 0) for s in scores) / len(scores)
+    """(running total of scores on target, average distance from 5 or 6) over the 16 days."""
+    days = [[p["words_solved"] for p in json.loads((HERE / "puzzles" / "tests" / f"{name}-{day}.json").read_text(encoding="utf-8"))["plays"]] for day in DAYS]
+    assert all(len(scores) == 3 for scores in days)
+    total = [0, *accumulate(sum(5 <= s <= 6 for s in scores) for scores in days)]
+    return total, sum(max(5 - s, 0) + max(s - 6, 0) for scores in days for s in scores) / (3 * len(DAYS))
 
 
-def panel(x, width, title, note, values, longest, show):
-    """One group of bars, starting at x. longest is the value of a full-width bar."""
-    out = [f'<text x="{x}" y="14" class="title">{title}</text><text x="{x + width}" y="14" class="note" text-anchor="end">{note}</text>']
-    for row, (value, (_, _, colour)) in enumerate(zip(values, WAYS)):
-        y, length = 28 + row * 28, (width - 74) * value / longest
-        out.append(f'<path d="M{x} {y}h{length - 4:.1f}q4 0 4 4v{BAR - 8}q0 4 -4 4H{x}z" fill="{colour}"/>'
-                   f'<text x="{x + length + 7:.1f}" y="{y + 12}" class="value">{show(value)}</text>')
-    return out + [f'<line x1="{x}" y1="22" x2="{x}" y2="{HEIGHT - 7}" class="axis"/>']
+def across(day):
+    return LEFT + (RIGHT - LEFT) * day / len(DAYS)
+
+
+def up(score):
+    return BOTTOM - (BOTTOM - TOP) * score / MOST
 
 
 def main():
     found = [results(name) for _, name, _ in WAYS]
-    width = (WIDTH - LEFT - GAP) / 2
-    body = [f'<text x="0" y="{28 + row * 28 + 12}" class="name">{label}</text>' for row, (label, _, _) in enumerate(WAYS)]
-    body += panel(LEFT, width, "Scores on target", "more is better", [hits for hits, _ in found], 48, lambda v: f"{v} of 48")
-    body += panel(LEFT + width + GAP, width, "Distance from the target", "less is better", [miss for _, miss in found], 1, lambda v: f"{v:.2f} words")
+    never, notebook, trained = [total for total, _ in found]
+    assert all(t > max(a, b) for t, a, b in list(zip(trained, never, notebook))[4:]) and never[-1] == notebook[-1]    # the title and the end labels say this
+
+    body = ['<text x="0" y="14" class="title">After day 3, the trained model pulled ahead</text>',
+            '<text x="0" y="32" class="note">Running total of scores on target, out of 48. Each day adds up to 3. Nothing is retrained between these days.</text>']
+    for (label, _, colour), x in zip(WAYS, (428, 528, 612)):
+        body.append(f'<line x1="{x}" y1="10" x2="{x + 14}" y2="10" stroke="{colour}" stroke-width="3" stroke-linecap="round"/><text x="{x + 20}" y="14">{label}</text>')
+    for score in range(0, MOST + 1, 12):
+        body.append(f'<line x1="{LEFT}" y1="{up(score):.1f}" x2="{RIGHT}" y2="{up(score):.1f}" stroke="{"#e4e0dd" if score else "#77706b"}"/>'
+                    f'<text x="{LEFT - 6}" y="{up(score) + 4:.1f}" class="note" text-anchor="end">{score}</text>')
+    body += [f'<text x="{across(day):.1f}" y="{HEIGHT - 5}" class="note" text-anchor="middle">Day {day}</text>' for day in range(1, 17, 3)]
+    for (_, _, colour), (total, _) in zip(WAYS, found):
+        points = " ".join(f"{across(day):.1f},{up(score):.1f}" for day, score in enumerate(total))
+        body.append(f'<polyline points="{points}" fill="none" stroke="{colour}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>')
+    for score, label, colour in ((trained[-1], "Trained model", WAYS[2][2]), (notebook[-1], "Notebook, never learns", WAYS[1][2])):
+        body.append(f'<circle cx="{RIGHT}" cy="{up(score):.1f}" r="4.5" fill="{colour}" stroke="#fff" stroke-width="2"/>'
+                    f'<text x="{RIGHT + 11}" y="{up(score) + 4:.1f}" class="end">{score} {label}</text>')
+
+    words = "; ".join(f"{label}: {total[-1]} of 48 scores on target" for (label, _, _), (total, _) in zip(WAYS, found))
     (HERE / "results" / "three_ways.svg").write_text("\n".join([
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-label="'
-        + "; ".join(f"{label}: {hits} of 48 scores on target, {miss:.2f} words from the target" for (label, _, _), (hits, miss) in zip(WAYS, found)) + '">',
-        "<style>text{font:12.5px 'Segoe UI',Arial,sans-serif;fill:#1c1c1c}.name,.title,.value{font-weight:600}.note{font-size:11.5px;fill:#5d5551}.axis{stroke:#1c1c1c}</style>",
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-label="Running total over 16 days. {words}">',
+        "<style>text{font:12px 'Segoe UI',Arial,sans-serif;fill:#1c1c1c}.title{font-size:15px;font-weight:700}.note{font-size:11.5px;fill:#5d5551}.end{font-weight:600}</style>",
         f'<rect width="{WIDTH}" height="{HEIGHT}" fill="#fff"/>', *body, "</svg>", ""]), encoding="utf-8")
-    print([(label, hits, round(miss, 2)) for (label, _, _), (hits, miss) in zip(WAYS, found)])
+    for (label, _, _), (total, miss) in zip(WAYS, found):
+        print(f"{label:14}{miss:.2f}  {total}")
 
 
 if __name__ == "__main__":

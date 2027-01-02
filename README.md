@@ -4,6 +4,8 @@ Two AI agents. The **creator** turns one day's news into a 9x9 crossword with 8 
 
 The target is a puzzle where each fan solves 5 or 6 of the 8 words.
 
+**Play it in your browser:** [dubquiz-vedu.streamlit.app](https://dubquiz-vedu.streamlit.app/). Solve a puzzle, then see if you beat the three fans. If the page is asleep, press the button to wake it.
+
 **Does the learning help?** We compared two ways of learning with a creator that never learns, on the same 16 new days:
 
 | | Average distance from the target | Scores on target |
@@ -17,7 +19,7 @@ The trained model is clearly ahead, and it passed the mark we had set before the
 
 **The 3 final puzzles** are in [puzzles/final](puzzles/final), made by the notebook creator from the news of 10 December, 20 December and 1 January. 8 of their 9 scores are on target. The [one-page summary](SUMMARY.md) covers the choices, the results and the weak spots.
 
-## Look at it without any keys
+## Run the page on your own computer, without any keys
 
 You need Python 3.12.
 
